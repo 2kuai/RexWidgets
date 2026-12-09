@@ -294,7 +294,7 @@ async function updateTheater() {
 
 // 分类：豆瓣端点 -> 输出字段
 const MOVIE_CATEGORIES = [
-  { endpoint: 'in_theaters', key: 'now_playing', label: '正在热映' },
+  { endpoint: 'in_theaters', key: 'now_playing', label: '正在热映', city: '杭州' },
   { endpoint: 'coming_soon', key: 'coming_soon', label: '即将上映' }
 ];
 const CINEMA_DATA_FILE = path.join(DATA_DIR, 'cinema-movies.json');
@@ -327,7 +327,7 @@ async function searchTmdbMovie(doubanItem) {
   });
 }
 
-async function fetchDoubanSubjects(endpoint) {
+async function fetchDoubanSubjects(endpoint, city) {
   const allSubjects = [];
   let start = 0;
 
@@ -335,6 +335,7 @@ async function fetchDoubanSubjects(endpoint) {
     const res = await withRetry(`豆瓣 ${endpoint} [${start}]`, () =>
       axios.post(`${DOUBAN_BASE_URL}/${endpoint}`, {
         apikey: DOUBAN_API_KEY,
+        ...(city ? { city } : {}),
         start,
         count: DOUBAN_PAGE_SIZE
       }, {
@@ -365,7 +366,7 @@ async function fetchDoubanSubjects(endpoint) {
 
 async function buildMovieCategory(category) {
   console.log(`开始同步分类：${category.label}（${category.endpoint}）`);
-  const subjects = await fetchDoubanSubjects(category.endpoint);
+  const subjects = await fetchDoubanSubjects(category.endpoint, category.city);
   console.log(`${category.label}：种子 ${subjects.length} 条，开始匹配 TMDB`);
 
   let failed = 0;
