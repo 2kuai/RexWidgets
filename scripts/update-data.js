@@ -295,7 +295,7 @@ async function updateTheater() {
 // 分类：豆瓣端点 -> 输出字段
 const MOVIE_CATEGORIES = [
   { endpoint: 'in_theaters', key: 'now_playing', label: '正在热映', city: '杭州' },
-  { endpoint: 'coming_soon', key: 'coming_soon', label: '即将上映' }
+  { endpoint: 'coming_soon', key: 'coming_soon', label: '即将上映', city: '杭州' }
 ];
 const CINEMA_DATA_FILE = path.join(DATA_DIR, 'cinema-movies.json');
 const DOUBAN_PAGE_SIZE = 100;
