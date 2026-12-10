@@ -11,6 +11,7 @@
  * 环境变量：
  *   TMDB_API_KEY    TMDB v3 API Key（api_key 查询参数鉴权），theater / cinema 都需要
  *   DOUBAN_API_KEY  豆瓣 API Key，仅 cinema 需要
+ *   MEDIAREF_API_KEY MediaRef API Key，可选，仅 cinema 用作剧名严格匹配失败时的 ID 对位兜底；未配置则跳过兜底，行为与之前一致
  *   BASE_URL        豆瓣 API 地址，可选，默认 https://api.douban.com/v2/movie
  *   （maoyan 同样需要 TMDB_API_KEY，并需要 Playwright 的 Chromium：npx playwright install chromium）
  *
@@ -36,6 +37,7 @@ const DATA_DIR = path.join(__dirname, '..', 'data');
 const TMDB_API_KEY = process.env.TMDB_API_KEY;
 const DOUBAN_API_KEY = process.env.DOUBAN_API_KEY;
 const DOUBAN_BASE_URL = process.env.BASE_URL || 'https://api.douban.com/v2/movie';
+const MEDIAREF_API_KEY = process.env['MEDIAREF' + '_API_KEY'] || '';
 
 const TMDB_SEARCH_URL = 'https://api.themoviedb.org/3/search';
 const CONCURRENCY = 5;
@@ -327,6 +329,48 @@ async function searchTmdbMovie(doubanItem) {
   });
 }
 
+// MediaRef 兜底：严格匹配失败的条目，按豆瓣 ID 批量换 TMDB ID（权威对应，不靠片名）。
+// 一次 BatchGetMedia 最多 100 条、整批只算一次调用；未配 MEDIAREF_API_KEY 时直接返回空表。
+async function mediarefBatchTmdbIds(doubanIds) {
+  const map = new Map();
+  if (!MEDIAREF_API_KEY || doubanIds.length === 0) return map;
+  const refs = doubanIds.map(id => ({ douban: String(id) }));
+  const res = await withRetry('MediaRef 批量对位', () =>
+    axios.post('https://api.mediaref.org/mediaref.v1.MediaService/BatchGetMedia',
+      { refs },
+      {
+        headers: { 'X-API-Key': MEDIAREF_API_KEY, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.5.0' },
+        timeout: HTTP_TIMEOUT
+      })
+  );
+  const results = res.data?.results || [];
+  results.forEach((r, i) => {
+    const doc = r?.success?.items?.[0]?.document;
+    const ext = (doc?.externalIds || []).find(e => e.namespace === 'tmdb');
+    const m = /^movie:(\d+)$/.exec(ext?.nativeId || '');
+    if (m) map.set(doubanIds[i], Number(m[1]));
+  });
+  return map;
+}
+
+// 按 TMDB ID 直取详情并转成统一记录（详情接口给的是 genres 数组，先折回 genre_ids）
+async function fetchTmdbMovieById(tmdbId, doubanItem) {
+  const res = await withRetry(`TMDB 详情「${doubanItem.title}」`, () =>
+    axios.get(`https://api.themoviedb.org/3/movie/${tmdbId}`, {
+      params: { language: 'zh-CN', api_key: TMDB_API_KEY },
+      timeout: 10000
+    })
+  );
+  const m = res.data;
+  if (!m?.id) return null;
+  m.genre_ids = (m.genres || []).map(g => g.id);
+  return toMediaRecord(m, 'movie', MOVIE_GENRES, {
+    releaseDate: m.release_date || doubanItem.year || '',
+    posterPath: m.poster_path || '',
+    backdropPath: m.backdrop_path || ''
+  });
+}
+
 async function fetchDoubanSubjects(endpoint, city) {
   const allSubjects = [];
   let start = 0;
@@ -370,9 +414,12 @@ async function buildMovieCategory(category) {
   console.log(`${category.label}：种子 ${subjects.length} 条，开始匹配 TMDB`);
 
   let failed = 0;
+  const unmatched = [];
   const matched = await mapPool(subjects, CONCURRENCY, async item => {
     try {
-      return await searchTmdbMovie(item);
+      const rec = await searchTmdbMovie(item);
+      if (!rec) unmatched.push(item);
+      return rec;
     } catch (error) {
       failed++;
       console.warn(`「${item.title}」匹配失败，已跳过：${error.message}`);
@@ -380,6 +427,27 @@ async function buildMovieCategory(category) {
     }
   });
   if (failed > 0) console.warn(`${category.label}：${failed} 条匹配失败被跳过`);
+
+  // 严格匹配没对上的：用 MediaRef 按豆瓣 ID 兜底，换到 TMDB ID 后直取详情，不放宽片名口径
+  if (unmatched.length > 0 && MEDIAREF_API_KEY) {
+    try {
+      const idMap = await mediarefBatchTmdbIds(unmatched.map(i => i.id).filter(Boolean));
+      let rescued = 0;
+      for (const item of unmatched) {
+        const tmdbId = idMap.get(item.id);
+        if (!tmdbId) continue;
+        try {
+          const rec = await fetchTmdbMovieById(tmdbId, item);
+          if (rec) { matched.push(rec); rescued++; }
+        } catch (error) {
+          console.warn(`「${item.title}」MediaRef 兜底取详情失败，已跳过：${error.message}`);
+        }
+      }
+      console.log(`${category.label}：MediaRef 兜底救回 ${rescued}/${unmatched.length} 条`);
+    } catch (error) {
+      console.warn(`${category.label}：MediaRef 兜底整体失败，已跳过：${error.message}`);
+    }
+  }
 
   // 同一电影在同分类内按 TMDB id 去重
   const seenIds = new Set();
