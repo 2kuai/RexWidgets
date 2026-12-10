@@ -342,7 +342,13 @@ async function mediarefBatchTmdbIds(doubanIds) {
         headers: { 'X-API-Key': MEDIAREF_API_KEY, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.5.0' },
         timeout: HTTP_TIMEOUT
       })
-  );
+  ).catch(error => {
+    // 失败时把响应体片段打进日志，便于区分 Cloudflare 拦截（HTML/1010）与 MediaRef 业务错误（JSON）
+    const body = error.response?.data;
+    const snippet = typeof body === 'string' ? body.slice(0, 200) : JSON.stringify(body || '').slice(0, 200);
+    console.warn(`MediaRef 请求失败 status=${error.response?.status || '?'} body=${snippet}`);
+    throw error;
+  });
   const results = res.data?.results || [];
   results.forEach((r, i) => {
     const doc = r?.success?.items?.[0]?.document;
