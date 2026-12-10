@@ -11,7 +11,7 @@
  * 环境变量：
  *   TMDB_API_KEY    TMDB v3 API Key（api_key 查询参数鉴权），theater / cinema 都需要
  *   DOUBAN_API_KEY  豆瓣 API Key，仅 cinema 需要
- *   MEDIAREF_API_KEY MediaRef API Key，可选，仅 cinema 用作剧名严格匹配失败时的 ID 对位兜底；未配置则跳过兜底，行为与之前一致
+ *   MEDIAREF_API_KEY MediaRef API Key，可选，仅 cinema 用：先按豆瓣 ID 查权威映射直达 TMDB，无映射才走片名严格搜索；未配置则全量走搜索，行为与之前一致
  *   BASE_URL        豆瓣 API 地址，可选，默认 https://api.douban.com/v2/movie
  *   （maoyan 同样需要 TMDB_API_KEY，并需要 Playwright 的 Chromium：npx playwright install chromium）
  *
@@ -329,33 +329,36 @@ async function searchTmdbMovie(doubanItem) {
   });
 }
 
-// MediaRef 兜底：严格匹配失败的条目，按豆瓣 ID 批量换 TMDB ID（权威对应，不靠片名）。
-// 一次 BatchGetMedia 最多 100 条、整批只算一次调用；未配 MEDIAREF_API_KEY 时直接返回空表。
+// MediaRef 权威映射：按豆瓣 ID 批量换 TMDB ID（ID 级对位，不靠片名猜）。
+// 一次 BatchGetMedia 最多 100 条、整批只算一次调用，超量自动分片；未配 MEDIAREF_API_KEY 时直接返回空表。
 async function mediarefBatchTmdbIds(doubanIds) {
   const map = new Map();
   if (!MEDIAREF_API_KEY || doubanIds.length === 0) return map;
-  const refs = doubanIds.map(id => ({ douban: String(id) }));
-  const res = await withRetry('MediaRef 批量对位', () =>
-    axios.post('https://api.mediaref.org/mediaref.v1.MediaService/BatchGetMedia',
-      { refs },
-      {
-        headers: { 'X-API-Key': MEDIAREF_API_KEY, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.5.0' },
-        timeout: HTTP_TIMEOUT
-      })
-  ).catch(error => {
-    // 失败时把响应体片段打进日志，便于区分 Cloudflare 拦截（HTML/1010）与 MediaRef 业务错误（JSON）
-    const body = error.response?.data;
-    const snippet = typeof body === 'string' ? body.slice(0, 200) : JSON.stringify(body || '').slice(0, 200);
-    console.warn(`MediaRef 请求失败 status=${error.response?.status || '?'} body=${snippet}`);
-    throw error;
-  });
-  const results = res.data?.results || [];
-  results.forEach((r, i) => {
-    const doc = r?.success?.items?.[0]?.document;
-    const ext = (doc?.externalIds || []).find(e => e.namespace === 'tmdb');
-    const m = /^movie:(\d+)$/.exec(ext?.nativeId || '');
-    if (m) map.set(doubanIds[i], Number(m[1]));
-  });
+  for (let start = 0; start < doubanIds.length; start += 100) {
+    const batch = doubanIds.slice(start, start + 100);
+    const refs = batch.map(id => ({ douban: String(id) }));
+    const res = await withRetry('MediaRef 批量对位', () =>
+      axios.post('https://api.mediaref.org/mediaref.v1.MediaService/BatchGetMedia',
+        { refs },
+        {
+          headers: { 'X-API-Key': MEDIAREF_API_KEY, 'Content-Type': 'application/json', 'User-Agent': 'curl/8.5.0' },
+          timeout: HTTP_TIMEOUT
+        })
+    ).catch(error => {
+      // 失败时把响应体片段打进日志，便于区分 Cloudflare 拦截（HTML/1010）与 MediaRef 业务错误（JSON）
+      const body = error.response?.data;
+      const snippet = typeof body === 'string' ? body.slice(0, 200) : JSON.stringify(body || '').slice(0, 200);
+      console.warn(`MediaRef 请求失败 status=${error.response?.status || '?'} body=${snippet}`);
+      throw error;
+    });
+    const results = res.data?.results || [];
+    results.forEach((r, i) => {
+      const doc = r?.success?.items?.[0]?.document;
+      const ext = (doc?.externalIds || []).find(e => e.namespace === 'tmdb');
+      const m = /^movie:(\d+)$/.exec(ext?.nativeId || '');
+      if (m) map.set(batch[i], Number(m[1]));
+    });
+  }
   return map;
 }
 
@@ -417,14 +420,37 @@ async function fetchDoubanSubjects(endpoint, city) {
 async function buildMovieCategory(category) {
   console.log(`开始同步分类：${category.label}（${category.endpoint}）`);
   const subjects = await fetchDoubanSubjects(category.endpoint, category.city);
-  console.log(`${category.label}：种子 ${subjects.length} 条，开始匹配 TMDB`);
+  console.log(`${category.label}：种子 ${subjects.length} 条，开始对位 TMDB`);
+
+  // 先问 MediaRef 要权威映射（豆瓣 ID -> TMDB ID）：有映射的按 ID 直取详情，最准；
+  // 没映射的再走 TMDB 片名严格搜索；两条路都落空才丢弃。
+  // MediaRef 未配 key 或整体失败时映射为空表，全量走搜索（即现在 Cloudflare 拦截下的实际状态）。
+  let idMap = new Map();
+  if (MEDIAREF_API_KEY) {
+    try {
+      idMap = await mediarefBatchTmdbIds(subjects.map(i => i.id).filter(Boolean));
+      console.log(`${category.label}：MediaRef 映射命中 ${idMap.size}/${subjects.length} 条`);
+    } catch (error) {
+      console.warn(`${category.label}：MediaRef 映射整体失败，全部改走 TMDB 搜索：${error.message}`);
+    }
+  }
 
   let failed = 0;
-  const unmatched = [];
+  let viaMediaRef = 0;
+  let viaSearch = 0;
   const matched = await mapPool(subjects, CONCURRENCY, async item => {
+    const tmdbId = idMap.get(item.id);
+    if (tmdbId) {
+      try {
+        const rec = await fetchTmdbMovieById(tmdbId, item);
+        if (rec) { viaMediaRef++; return rec; }
+      } catch (error) {
+        console.warn(`「${item.title}」按 MediaRef 映射取详情失败，改走 TMDB 搜索：${error.message}`);
+      }
+    }
     try {
       const rec = await searchTmdbMovie(item);
-      if (!rec) unmatched.push(item);
+      if (rec) viaSearch++;
       return rec;
     } catch (error) {
       failed++;
@@ -433,27 +459,7 @@ async function buildMovieCategory(category) {
     }
   });
   if (failed > 0) console.warn(`${category.label}：${failed} 条匹配失败被跳过`);
-
-  // 严格匹配没对上的：用 MediaRef 按豆瓣 ID 兜底，换到 TMDB ID 后直取详情，不放宽片名口径
-  if (unmatched.length > 0 && MEDIAREF_API_KEY) {
-    try {
-      const idMap = await mediarefBatchTmdbIds(unmatched.map(i => i.id).filter(Boolean));
-      let rescued = 0;
-      for (const item of unmatched) {
-        const tmdbId = idMap.get(item.id);
-        if (!tmdbId) continue;
-        try {
-          const rec = await fetchTmdbMovieById(tmdbId, item);
-          if (rec) { matched.push(rec); rescued++; }
-        } catch (error) {
-          console.warn(`「${item.title}」MediaRef 兜底取详情失败，已跳过：${error.message}`);
-        }
-      }
-      console.log(`${category.label}：MediaRef 兜底救回 ${rescued}/${unmatched.length} 条`);
-    } catch (error) {
-      console.warn(`${category.label}：MediaRef 兜底整体失败，已跳过：${error.message}`);
-    }
-  }
+  console.log(`${category.label}：MediaRef 直达 ${viaMediaRef} 条，TMDB 搜索命中 ${viaSearch} 条`);
 
   // 同一电影在同分类内按 TMDB id 去重
   const seenIds = new Set();
