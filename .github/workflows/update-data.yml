@@ -36,6 +36,7 @@ jobs:
       TZ: Asia/Shanghai
       TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
       DOUBAN_API_KEY: ${{ secrets.DOUBAN_API_KEY }}
+      MEDIAREF_API_KEY: ${{ secrets.MEDIAREF_API_KEY }}
       BASE_URL: ${{ secrets.BASE_URL }}
 
     steps:
