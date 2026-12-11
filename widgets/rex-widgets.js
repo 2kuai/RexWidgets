@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 + 影院热映 + 网播热度 + 综艺热度，数据每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.4',
+  version: '1.4.5',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -130,8 +130,8 @@ var WidgetMetadata = {
       cacheDuration: 43200,
       params: [
         {
-          name: 'status',
-          title: '类别',
+          name: 'releaseStatus',
+          title: '上映状态',
           type: 'enumeration',
           enumOptions: [
             { title: '正在热映', value: 'now_playing' },
@@ -238,7 +238,9 @@ async function getMovies(params = {}) {
   const data = await Utils.fetchData(params.githubProxy, CINEMA_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  const list = data[params.status || params.sort || 'now_playing'] || [];
+  const rawStatus = params.releaseStatus || params.status || params.sort || 'now_playing';
+  const section = { '正在热映': 'now_playing', '即将上映': 'coming_soon', comingSoon: 'coming_soon', nowPlaying: 'now_playing' }[rawStatus] || rawStatus;
+  const list = data[section] || data.now_playing || [];
   const filtered = Utils.filterNoPoster(list, params.hideNoPoster === 'true');
   return Utils.sortList(filtered, params.sort_by);
 }
