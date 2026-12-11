@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 · 影院热映 · 网播热度 · 综艺热度，豆瓣/猫眼榜单 + TMDB 匹配，每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.7',
+  version: '1.4.8',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -20,7 +20,7 @@ var WidgetMetadata = {
   modules: [
     {
       title: '悬疑剧场',
-      description: '迷雾 / 白夜 / X 剧场悬疑剧，豆瓣豆列 + TMDB 匹配，正在热播与即将上线每日更新',
+      subtitle: '迷雾 / 白夜 / X 剧场悬疑剧，豆瓣豆列 + TMDB 匹配，正在热播与即将上线每日更新',
       functionName: 'getSuspenseTheater',
       cacheDuration: 43200,
       params: [
@@ -59,7 +59,7 @@ var WidgetMetadata = {
     },
     {
       title: '网播热度',
-      description: '猫眼网播热度榜 + TMDB 匹配，可按平台筛选，每日更新',
+      subtitle: '猫眼网播热度榜 + TMDB 匹配，可按平台筛选，每日更新',
       functionName: 'getMaoyanHeat',
       cacheDuration: 43200,
       params: [
@@ -90,7 +90,7 @@ var WidgetMetadata = {
     },
     {
       title: '综艺热度',
-      description: '猫眼综艺热度榜 + TMDB 匹配，可按平台筛选，每日更新',
+      subtitle: '猫眼综艺热度榜 + TMDB 匹配，可按平台筛选，每日更新',
       functionName: 'getMaoyanVarietyHeat',
       cacheDuration: 43200,
       params: [
@@ -121,7 +121,7 @@ var WidgetMetadata = {
     },
     {
       title: '影院热映',
-      description: '豆瓣正在热映 / 即将上映 + TMDB 匹配，每日更新',
+      subtitle: '豆瓣正在热映 / 即将上映 + TMDB 匹配，每日更新',
       functionName: 'getMovies',
       cacheDuration: 43200,
       params: [
