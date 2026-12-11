@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 + 影院热映 + 网播热度 + 综艺热度，数据每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.3',
+  version: '1.4.4',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -130,8 +130,8 @@ var WidgetMetadata = {
       cacheDuration: 43200,
       params: [
         {
-          name: 'sort',
-          title: '类型',
+          name: 'status',
+          title: '类别',
           type: 'enumeration',
           enumOptions: [
             { title: '正在热映', value: 'now_playing' },
@@ -147,15 +147,6 @@ var WidgetMetadata = {
             { title: '热度最高', value: 'popularity' },
             { title: '发布时间', value: 'time' },
             { title: '评分最高', value: 'rating' }
-          ]
-        },
-        {
-          name: 'hideReRelease',
-          title: '隐藏重映',
-          type: 'enumeration',
-          enumOptions: [
-            { title: '关闭', value: 'false' },
-            { title: '开启', value: 'true' }
           ]
         }
       ]
@@ -198,17 +189,6 @@ const Utils = {
   filterNoPoster(list, enabled) {
     if (!enabled) return list;
     return list.filter(item => item?.posterPath);
-  },
-
-  // 「隐藏重映」开关：releaseDate 是 TMDB 的原始首映日期，早于今年 1 月 1 日的
-  // 视为重映/老片（资料馆、艺联重映都属此类）；日期解析不了的保留，不误杀
-  filterReRelease(list, enabled) {
-    if (!enabled) return list;
-    const cutoff = new Date(new Date().getFullYear(), 0, 1).getTime();
-    return list.filter(item => {
-      const t = Date.parse(item?.releaseDate);
-      return Number.isNaN(t) || t >= cutoff;
-    });
   },
 
   sortList(list, sortBy) {
@@ -258,8 +238,8 @@ async function getMovies(params = {}) {
   const data = await Utils.fetchData(params.githubProxy, CINEMA_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  const list = data[params.sort || 'now_playing'] || [];
-  const filtered = Utils.filterReRelease(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.hideReRelease === 'true');
+  const list = data[params.status || params.sort || 'now_playing'] || [];
+  const filtered = Utils.filterNoPoster(list, params.hideNoPoster === 'true');
   return Utils.sortList(filtered, params.sort_by);
 }
 
