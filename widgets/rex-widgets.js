@@ -4,17 +4,9 @@ var WidgetMetadata = {
   description: '悬疑剧场 + 影院热映 + 网播热度 + 综艺热度，数据每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.5',
+  version: '1.4.6',
   requiredVersion: '0.0.1',
   globalParams: [
-    {
-      name: 'githubProxy',
-      title: 'GitHub 加速源',
-      type: 'input',
-      placeholders: [
-        { title: 'ghproxy', value: 'https://ghproxy.net/' }
-      ]
-    },
     {
       name: 'hideNoPoster',
       title: '隐藏无封面资源',
@@ -131,7 +123,7 @@ var WidgetMetadata = {
       params: [
         {
           name: 'releaseStatus',
-          title: '上映状态',
+          title: '状态',
           type: 'enumeration',
           enumOptions: [
             { title: '正在热映', value: 'now_playing' },
@@ -159,19 +151,21 @@ const CINEMA_DATA_URL = 'https://raw.githubusercontent.com/2kuai/RexWidgets/main
 const MAOYAN_DATA_URL = 'https://raw.githubusercontent.com/2kuai/RexWidgets/main/data/maoyan-web-heat.json';
 
 const Utils = {
-  emptyTips: [{ id: 'empty', type: 'text', title: '⚠️ 加载失败', description: '请检查网络或配置 GitHub 加速' }],
+  emptyTips: [{ id: 'empty', type: 'text', title: '⚠️ 加载失败', description: '请检查网络后重试' }],
 
-  // 失败返回 null（旧版返回 emptyTips 数组，调用方误当数据处理会静默出错）
-  async fetchData(proxy, dataUrl) {
-    const url = `${proxy || ''}${dataUrl}`;
-    try {
-      const resp = await Widget.http.get(url);
-      const data = resp?.data;
-      return data && typeof data === 'object' && !Array.isArray(data) ? data : null;
-    } catch (e) {
-      console.error(`[Error] ${url}: ${e.message}`);
-      return null;
+  // 先直连 GitHub，失败自动走默认加速源 ghproxy；都失败返回 null
+  // （旧版失败返回 emptyTips 数组，调用方误当数据处理会静默出错）
+  async fetchData(dataUrl) {
+    for (const url of [dataUrl, `https://ghproxy.net/${dataUrl}`]) {
+      try {
+        const resp = await Widget.http.get(url);
+        const data = resp?.data;
+        if (data && typeof data === 'object' && !Array.isArray(data)) return data;
+      } catch (e) {
+        console.error(`[Error] ${url}: ${e.message}`);
+      }
     }
+    return null;
   },
 
   // 同一部剧可能同时出现在多个剧场豆列里，合并时按 TMDB id 去重
@@ -212,7 +206,7 @@ const Utils = {
  * 数据由 GitHub Actions 每日抓取豆列 + TMDB 匹配生成，见 scripts/update-data.js（theater）
  */
 async function getSuspenseTheater(params = {}) {
-  const data = await Utils.fetchData(params.githubProxy, THEATER_DATA_URL);
+  const data = await Utils.fetchData(THEATER_DATA_URL);
   if (!data) return Utils.emptyTips;
 
   const section = params.status || 'aired';
@@ -235,7 +229,7 @@ async function getSuspenseTheater(params = {}) {
  * 见 scripts/update-data.js（cinema）
  */
 async function getMovies(params = {}) {
-  const data = await Utils.fetchData(params.githubProxy, CINEMA_DATA_URL);
+  const data = await Utils.fetchData(CINEMA_DATA_URL);
   if (!data) return Utils.emptyTips;
 
   const rawStatus = params.releaseStatus || params.status || params.sort || 'now_playing';
@@ -251,7 +245,7 @@ async function getMovies(params = {}) {
  * 见 scripts/update-data.js（maoyan）。默认顺序即榜单名次（热度写入 popularity）
  */
 async function getMaoyanBoard(params, category) {
-  const data = await Utils.fetchData(params.githubProxy, MAOYAN_DATA_URL);
+  const data = await Utils.fetchData(MAOYAN_DATA_URL);
   if (!data) return Utils.emptyTips;
 
   const boards = data[category] || {};
