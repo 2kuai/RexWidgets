@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 · 影院热映 · 网播热度 · 综艺热度，豆瓣/猫眼榜单 + TMDB 匹配，每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.9',
+  version: '1.4.10',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -245,16 +245,47 @@ async function getMovies(params = {}) {
 
 /**
  * 网播热度 / 综艺热度（两个模块共用同一份数据）
- * 数据由 GitHub Actions 每日以猫眼网播热度榜为种子 + TMDB 匹配生成，
- * 见 scripts/update-data.js（maoyan）。默认顺序即榜单名次（热度写入 popularity）
+ * 数据由 GitHub Actions 每小时以猫眼网播热度榜为种子 + TMDB 匹配生成，
+ * 见 scripts/update-data.js（maoyan）。默认顺序即榜单名次；
+ * popularity 为 TMDB 原值，猫眼热度在 heat 字段，并零宽编码进 description（见下）。
  */
+
+// 热度零宽编码：Rex 宿主下发到首页 HTML 模块时只保留标准字段，heat 会被丢掉，
+// 故把热度编进 description 携带：round(heat*100) 转 13 位三进制（定宽补零），
+// 0/1/2 分别映射 U+200B/U+200C/U+200D，插在简介第一个字之后
+// （防尾部截断，也防首尾 trim 误删）。解码：取简介中连续零宽字符段，
+// 按同一映射还原三进制数再除以 100。数据源不改，只在模块返回前编码。
+const HEAT_ZW_DIGITS = ['\u200B', '\u200C', '\u200D'];
+const HEAT_ZW_WIDTH = 13;
+
+function encodeHeatIntoDescription(item) {
+  const heat = parseFloat(item && item.heat);
+  if (!Number.isFinite(heat)) return item;
+  const desc = String(item.description || '').replace(/[\u200B\u200C\u200D]/g, '');
+  let value = Math.round(heat * 100);
+  const max = Math.pow(3, HEAT_ZW_WIDTH) - 1;
+  if (value < 0) value = 0;
+  if (value > max) value = max;
+  let encoded = '';
+  for (let i = 0; i < HEAT_ZW_WIDTH; i++) {
+    encoded = HEAT_ZW_DIGITS[value % 3] + encoded;
+    value = Math.floor(value / 3);
+  }
+  const chars = Array.from(desc);
+  const description = chars.length
+    ? chars[0] + encoded + chars.slice(1).join('')
+    : '。' + encoded + '暂无简介';
+  return { ...item, description };
+}
+
 async function getMaoyanBoard(params, category) {
   const data = await Utils.fetchData(MAOYAN_DATA_URL);
   if (!data) return Utils.emptyTips;
 
   const boards = data[category] || {};
   const list = boards[params.platform || 'all'] || [];
-  return Utils.sortList(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.sort_by);
+  const encoded = list.map(encodeHeatIntoDescription);
+  return Utils.sortList(Utils.filterNoPoster(encoded, params.hideNoPoster === 'true'), params.sort_by);
 }
 
 async function getMaoyanHeat(params = {}) {
