@@ -3,11 +3,11 @@ run-name: Update widget data (${{ inputs.target || 'scheduled' }})
 
 on:
   schedule:
-    # 04:00 UTC 生成悬疑剧场，18:00 UTC 生成院线电影，15:50 UTC（北京 23:50）生成猫眼网播热度
+    # 04:00 UTC 生成悬疑剧场，18:00 UTC 生成院线电影，每小时 :50 生成猫眼网播热度（准实时）
     # （由 Resolve target 步骤按触发时间区分）
     - cron: "0 4 * * *"
     - cron: "0 18 * * *"
-    - cron: "50 15 * * *"
+    - cron: "50 * * * *"
   workflow_dispatch:
     inputs:
       target:
@@ -54,7 +54,7 @@ jobs:
             echo "target=${{ inputs.target }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "0 18 * * *" ]; then
             echo "target=cinema" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "50 15 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "50 * * * *" ]; then
             echo "target=maoyan" >> "$GITHUB_OUTPUT"
           else
             echo "target=theater" >> "$GITHUB_OUTPUT"
