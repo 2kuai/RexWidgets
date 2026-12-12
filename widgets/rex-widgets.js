@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 · 影院热映 · 网播热度 · 综艺热度，豆瓣/猫眼榜单 + TMDB 匹配，每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.8',
+  version: '1.4.9',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -61,7 +61,7 @@ var WidgetMetadata = {
       title: '网播热度',
       subtitle: '猫眼网播热度榜 + TMDB 匹配，可按平台筛选，每日更新',
       functionName: 'getMaoyanHeat',
-      cacheDuration: 43200,
+      cacheDuration: 1800,
       params: [
         {
           name: 'platform',
@@ -92,7 +92,7 @@ var WidgetMetadata = {
       title: '综艺热度',
       subtitle: '猫眼综艺热度榜 + TMDB 匹配，可按平台筛选，每日更新',
       functionName: 'getMaoyanVarietyHeat',
-      cacheDuration: 43200,
+      cacheDuration: 1800,
       params: [
         {
           name: 'platform',
