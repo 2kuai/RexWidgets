@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '悬疑剧场 · 影院热映 · 网播热度 · 综艺热度，豆瓣/猫眼榜单 + TMDB 匹配，每日自动更新',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.10',
+  version: '1.4.11',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -247,35 +247,21 @@ async function getMovies(params = {}) {
  * 网播热度 / 综艺热度（两个模块共用同一份数据）
  * 数据由 GitHub Actions 每小时以猫眼网播热度榜为种子 + TMDB 匹配生成，
  * 见 scripts/update-data.js（maoyan）。默认顺序即榜单名次；
- * popularity 为 TMDB 原值，猫眼热度在 heat 字段，并零宽编码进 description（见下）。
+ * popularity 为 TMDB 原值，猫眼热度在 heat 字段，并明文借道 durationText/description（见下）。
  */
 
-// 热度零宽编码：Rex 宿主下发到首页 HTML 模块时只保留标准字段，heat 会被丢掉，
-// 故把热度编进 description 携带：round(heat*100) 转 13 位三进制（定宽补零），
-// 0/1/2 分别映射 U+200B/U+200C/U+200D，插在简介第一个字之后
-// （防尾部截断，也防首尾 trim 误删）。解码：取简介中连续零宽字符段，
-// 按同一映射还原三进制数再除以 100。数据源不改，只在模块返回前编码。
-const HEAT_ZW_DIGITS = ['\u200B', '\u200C', '\u200D'];
-const HEAT_ZW_WIDTH = 13;
-
-function encodeHeatIntoDescription(item) {
-  const heat = parseFloat(item && item.heat);
-  if (!Number.isFinite(heat)) return item;
-  const desc = String(item.description || '').replace(/[\u200B\u200C\u200D]/g, '');
-  let value = Math.round(heat * 100);
-  const max = Math.pow(3, HEAT_ZW_WIDTH) - 1;
-  if (value < 0) value = 0;
-  if (value > max) value = max;
-  let encoded = '';
-  for (let i = 0; i < HEAT_ZW_WIDTH; i++) {
-    encoded = HEAT_ZW_DIGITS[value % 3] + encoded;
-    value = Math.floor(value / 3);
-  }
-  const chars = Array.from(desc);
-  const description = chars.length
-    ? chars[0] + encoded + chars.slice(1).join('')
-    : '。' + encoded + '暂无简介';
-  return { ...item, description };
+// 热度明文借道测试（2026-12-12）：零宽编码待真机验证，先用明文测字段穿透——
+// durationText（TMDB 剧集列表一般没有此字段，最不容易被宿主覆写，卡片上不显示杂字）
+// + description 开头兜底（确认简介是否被 TMDB 数据覆写）。HTML 卡不用动，
+// 看卡上/详情里哪个字段出现了「热度 N」，就知道哪条道通。数据源不改。
+function encodeHeatIntoItem(item) {
+  const heat = Math.round(parseFloat(item && (item.heat ?? item.popularity)) || 0);
+  if (!heat) return item;
+  return {
+    ...item,
+    durationText: `热度 ${heat}`,
+    description: `热度 ${heat} · ${String(item.description || '')}`
+  };
 }
 
 async function getMaoyanBoard(params, category) {
@@ -284,7 +270,7 @@ async function getMaoyanBoard(params, category) {
 
   const boards = data[category] || {};
   const list = boards[params.platform || 'all'] || [];
-  const encoded = list.map(encodeHeatIntoDescription);
+  const encoded = list.map(encodeHeatIntoItem);
   return Utils.sortList(Utils.filterNoPoster(encoded, params.hideNoPoster === 'true'), params.sort_by);
 }
 
