@@ -20,7 +20,7 @@
  *   - 写盘前经 lib/data-contract.js 校验字段契约，校验不过不落盘。
  *   - maoyan 的种子来自猫眼网播热度榜（剧集 / 综艺两类）：接口带 H5guard 签名校验，只能借
  *     Playwright 页面内请求取数；热度取明文字段 barValue（currHeat 是字体
- *     混淆的展示串，不用），写入统一契约的 popularity 并另存 heat 字段；
+ *     混淆的展示串，不用），只写 heat 字段；popularity 保留 TMDB 原值（2026-12-12 用户要求）；
  *     单个榜单整体失败时保留上一版该榜单，全部失败才让整轮失败。
  */
 import axios from 'axios';
@@ -535,8 +535,8 @@ async function buildMaoyanBoard(platform, rawList) {
         unmatched++;
         return null;
       }
-      // 热度写入 popularity（模块按热度排序即按猫眼热度），同时保留 heat 原始字段
-      return { ...record, popularity: heat, heat };
+      // popularity 用 TMDB 原值，猫眼热度只写 heat；默认顺序即榜单名次
+      return { ...record, heat };
     } catch (error) {
       console.warn(`${platform.name}「${name}」匹配失败，已跳过：${error.message}`);
       return null;
