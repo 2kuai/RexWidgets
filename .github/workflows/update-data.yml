@@ -2,12 +2,6 @@ name: Update Widget Data
 run-name: Update widget data (${{ inputs.target || 'scheduled' }})
 
 on:
-  schedule:
-    # 04:00 UTC 生成悬疑剧场，18:00 UTC 生成院线电影，每小时 :50 生成猫眼网播热度（准实时）
-    # （由 Resolve target 步骤按触发时间区分）
-    - cron: "0 4 * * *"
-    - cron: "0 18 * * *"
-    - cron: "50 * * * *"
   workflow_dispatch:
     inputs:
       target:
