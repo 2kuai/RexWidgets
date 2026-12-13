@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.13',
+  version: '1.4.14',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -19,22 +19,49 @@ var WidgetMetadata = {
   ],
   modules: [
     {
-      title: '悬疑剧场',
-      subtitle: '迷雾、白夜、X 剧场在播与待播悬疑剧',
-      functionName: 'getSuspenseTheater',
+      title: '迷雾剧场',
+      subtitle: '爱奇艺迷雾剧场在播与待播悬疑剧',
+      functionName: 'getMistTheater',
       cacheDuration: 43200,
       params: [
         {
-          name: 'platformId',
-          title: '剧场',
+          name: 'sort_by',
+          title: '排序',
           type: 'enumeration',
           enumOptions: [
-            { title: '全部剧场', value: 'all' },
-            { title: '迷雾剧场', value: '迷雾剧场' },
-            { title: '白夜剧场', value: '白夜剧场' },
-            { title: 'X剧场', value: 'X剧场' }
+            { title: '默认排序', value: 'default' },
+            { title: '热度最高', value: 'popularity' },
+            { title: '发布时间', value: 'time' },
+            { title: '评分最高', value: 'rating' }
           ]
-        },
+        }
+      ]
+    },
+    {
+      title: '白夜剧场',
+      subtitle: '优酷白夜剧场在播与待播悬疑剧',
+      functionName: 'getWhiteNightTheater',
+      cacheDuration: 43200,
+      params: [
+        {
+          name: 'sort_by',
+          title: '排序',
+          type: 'enumeration',
+          enumOptions: [
+            { title: '默认排序', value: 'default' },
+            { title: '热度最高', value: 'popularity' },
+            { title: '发布时间', value: 'time' },
+            { title: '评分最高', value: 'rating' }
+          ]
+        }
+      ]
+    },
+    {
+      title: 'X剧场',
+      subtitle: '腾讯视频 X 剧场在播与待播悬疑剧',
+      functionName: 'getXTheater',
+      cacheDuration: 43200,
+      params: [
         {
           name: 'sort_by',
           title: '排序',
@@ -200,27 +227,30 @@ const Utils = {
  * 悬疑剧场
  * 数据由 GitHub Actions 每日抓取豆列 + TMDB 匹配生成，见 scripts/update-data.js（theater）
  */
-async function getSuspenseTheater(params = {}) {
+async function getTheaterBoard(params, platformId) {
   const data = await Utils.fetchData(THEATER_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  // 不再分状态：已播 + 待播全部返回，durationText 标记区分（卡片按此分栏）
+  // 不分状态：已播 + 待播全部返回，durationText 标记区分（卡片按此分栏）
   const tag = (items, label) => (items || []).map(item => ({ ...item, durationText: label }));
-  let list;
-  if (!params.platformId || params.platformId === 'all') {
-    const keys = Object.keys(data).filter(k => k !== 'last_updated');
-    list = Utils.dedupe([
-      ...keys.flatMap(k => tag(data[k]?.aired, '正在热播')),
-      ...keys.flatMap(k => tag(data[k]?.upcoming, '即将上线'))
-    ]);
-  } else {
-    list = Utils.dedupe([
-      ...tag(data[params.platformId]?.aired, '正在热播'),
-      ...tag(data[params.platformId]?.upcoming, '即将上线')
-    ]);
-  }
+  const list = Utils.dedupe([
+    ...tag(data[platformId]?.aired, '正在热播'),
+    ...tag(data[platformId]?.upcoming, '即将上线')
+  ]);
 
   return Utils.sortList(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.sort_by);
+}
+
+async function getMistTheater(params = {}) {
+  return getTheaterBoard(params, '迷雾剧场');
+}
+
+async function getWhiteNightTheater(params = {}) {
+  return getTheaterBoard(params, '白夜剧场');
+}
+
+async function getXTheater(params = {}) {
+  return getTheaterBoard(params, 'X剧场');
 }
 
 /**
