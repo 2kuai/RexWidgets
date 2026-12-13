@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.14',
+  version: '1.4.15',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -231,11 +231,10 @@ async function getTheaterBoard(params, platformId) {
   const data = await Utils.fetchData(THEATER_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  // 不分状态：已播 + 待播全部返回，durationText 标记区分（卡片按此分栏）
-  const tag = (items, label) => (items || []).map(item => ({ ...item, durationText: label }));
+  // 不分状态：已播 + 待播全部返回（待播 releaseDate 为空，卡片可据此分栏）
   const list = Utils.dedupe([
-    ...tag(data[platformId]?.aired, '正在热播'),
-    ...tag(data[platformId]?.upcoming, '即将上线')
+    ...(data[platformId]?.aired || []),
+    ...(data[platformId]?.upcoming || [])
   ]);
 
   return Utils.sortList(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.sort_by);
