@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.12',
+  version: '1.4.13',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -24,15 +24,6 @@ var WidgetMetadata = {
       functionName: 'getSuspenseTheater',
       cacheDuration: 43200,
       params: [
-        {
-          name: 'status',
-          title: '状态',
-          type: 'enumeration',
-          enumOptions: [
-            { title: '正在热播', value: 'aired' },
-            { title: '即将上线', value: 'upcoming' }
-          ]
-        },
         {
           name: 'platformId',
           title: '剧场',
@@ -213,15 +204,20 @@ async function getSuspenseTheater(params = {}) {
   const data = await Utils.fetchData(THEATER_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  const section = params.status || 'aired';
+  // 不再分状态：已播 + 待播全部返回，durationText 标记区分（卡片按此分栏）
+  const tag = (items, label) => (items || []).map(item => ({ ...item, durationText: label }));
   let list;
   if (!params.platformId || params.platformId === 'all') {
-    list = Object.keys(data)
-      .filter(k => k !== 'last_updated')
-      .flatMap(k => data[k]?.[section] || []);
-    list = Utils.dedupe(list);
+    const keys = Object.keys(data).filter(k => k !== 'last_updated');
+    list = Utils.dedupe([
+      ...keys.flatMap(k => tag(data[k]?.aired, '正在热播')),
+      ...keys.flatMap(k => tag(data[k]?.upcoming, '即将上线'))
+    ]);
   } else {
-    list = data[params.platformId]?.[section] || [];
+    list = Utils.dedupe([
+      ...tag(data[params.platformId]?.aired, '正在热播'),
+      ...tag(data[params.platformId]?.upcoming, '即将上线')
+    ]);
   }
 
   return Utils.sortList(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.sort_by);
