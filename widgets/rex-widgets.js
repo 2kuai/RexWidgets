@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.20',
+  version: '1.4.21',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -24,6 +24,17 @@ var WidgetMetadata = {
       functionName: 'getTheater',
       cacheDuration: 43200,
       params: [
+        {
+          name: 'theater',
+          title: '剧场',
+          type: 'enumeration',
+          enumOptions: [
+            { title: '全部剧场', value: 'all' },
+            { title: '迷雾剧场', value: '迷雾剧场' },
+            { title: '白夜剧场', value: '白夜剧场' },
+            { title: 'X剧场', value: 'X剧场' }
+          ]
+        },
         {
           name: 'sort_by',
           title: '排序',
@@ -215,7 +226,8 @@ async function getTheater(params = {}) {
 
   // 三剧场合并：已播 + 待播全部返回（待播 releaseDate 为空，卡片可据此分栏），
   // 跨剧场重复的剧按 TMDB id 去重，保留先出现的（迷雾 > 白夜 > X）
-  const list = Utils.dedupe(Object.keys(THEATER_MARKERS).flatMap(theaterName =>
+  const selected = THEATER_MARKERS[params.theater] ? [params.theater] : Object.keys(THEATER_MARKERS);
+  const list = Utils.dedupe(selected.flatMap(theaterName =>
     tagTheaterItems([
       ...(data[theaterName]?.aired || []),
       ...(data[theaterName]?.upcoming || [])
