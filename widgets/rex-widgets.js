@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.17',
+  version: '1.4.18',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -19,47 +19,9 @@ var WidgetMetadata = {
   ],
   modules: [
     {
-      title: '迷雾剧场',
-      subtitle: '爱奇艺迷雾剧场在播与待播悬疑剧',
-      functionName: 'getMistTheater',
-      cacheDuration: 43200,
-      params: [
-        {
-          name: 'sort_by',
-          title: '排序',
-          type: 'enumeration',
-          enumOptions: [
-            { title: '默认排序', value: 'default' },
-            { title: '热度最高', value: 'popularity' },
-            { title: '发布时间', value: 'time' },
-            { title: '评分最高', value: 'rating' }
-          ]
-        }
-      ]
-    },
-    {
-      title: '白夜剧场',
-      subtitle: '优酷白夜剧场在播与待播悬疑剧',
-      functionName: 'getWhiteNightTheater',
-      cacheDuration: 43200,
-      params: [
-        {
-          name: 'sort_by',
-          title: '排序',
-          type: 'enumeration',
-          enumOptions: [
-            { title: '默认排序', value: 'default' },
-            { title: '热度最高', value: 'popularity' },
-            { title: '发布时间', value: 'time' },
-            { title: '评分最高', value: 'rating' }
-          ]
-        }
-      ]
-    },
-    {
-      title: 'X剧场',
-      subtitle: '腾讯视频 X 剧场在播与待播悬疑剧',
-      functionName: 'getXTheater',
+      title: '悬疑剧场',
+      subtitle: '迷雾 / 白夜 / X 三大悬疑剧场在播与待播',
+      functionName: 'getTheater',
       cacheDuration: 43200,
       params: [
         {
@@ -224,32 +186,43 @@ const Utils = {
 };
 
 /**
- * 悬疑剧场
- * 数据由 GitHub Actions 每日抓取豆列 + TMDB 匹配生成，见 scripts/update-data.js（theater）
+ * 悬疑剧场（迷雾 / 白夜 / X 合并为一个模块）
+ * 数据由 GitHub Actions 每日抓取豆列 + TMDB 匹配生成，见 scripts/update-data.js（theater）。
+ *
+ * description 首行编码剧场归属：不可见标识符 + 剧场名，换行后为真实简介。
+ *   迷雾剧场：\u200b迷雾剧场\n{简介}
+ *   白夜剧场：\u200c白夜剧场\n{简介}
+ *   X剧场：   \u2061X剧场\n{简介}
+ * 卡片脚本解析首行即可分剧场，简介取首行之后的部分。
  */
-async function getTheaterBoard(params, platformId) {
+const THEATER_MARKERS = {
+  '迷雾剧场': '\u200b',
+  '白夜剧场': '\u200c',
+  'X剧场': '\u2061'
+};
+
+function tagTheaterItems(items, theaterName) {
+  const marker = THEATER_MARKERS[theaterName] || '';
+  return items.map(item => ({
+    ...item,
+    description: `${marker}${theaterName}\n${item.description || ''}`
+  }));
+}
+
+async function getTheater(params = {}) {
   const data = await Utils.fetchData(THEATER_DATA_URL);
   if (!data) return Utils.emptyTips;
 
-  // 不分状态：已播 + 待播全部返回（待播 releaseDate 为空，卡片可据此分栏）
-  const list = Utils.dedupe([
-    ...(data[platformId]?.aired || []),
-    ...(data[platformId]?.upcoming || [])
-  ]);
+  // 三剧场合并：已播 + 待播全部返回（待播 releaseDate 为空，卡片可据此分栏），
+  // 跨剧场重复的剧按 TMDB id 去重，保留先出现的（迷雾 > 白夜 > X）
+  const list = Utils.dedupe(Object.keys(THEATER_MARKERS).flatMap(theaterName =>
+    tagTheaterItems([
+      ...(data[theaterName]?.aired || []),
+      ...(data[theaterName]?.upcoming || [])
+    ], theaterName)
+  ));
 
   return Utils.sortList(Utils.filterNoPoster(list, params.hideNoPoster === 'true'), params.sort_by);
-}
-
-async function getMistTheater(params = {}) {
-  return getTheaterBoard(params, '迷雾剧场');
-}
-
-async function getWhiteNightTheater(params = {}) {
-  return getTheaterBoard(params, '白夜剧场');
-}
-
-async function getXTheater(params = {}) {
-  return getTheaterBoard(params, 'X剧场');
 }
 
 /**
