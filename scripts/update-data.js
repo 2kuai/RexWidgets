@@ -304,8 +304,8 @@ const DOUBAN_PAGE_SIZE = 100;
 // TMDB 没封面时用豆瓣封面兜底；搜不到或不匹配就丢弃，不放宽。
 const doubanDetailCache = new Map();
 
-// 豆瓣详情：列表接口不带大陆上映日期与想看人数，匹配成功后按条目 id 多请求一次。
-// 失败返回空对象，上层回退 TMDB 日期、想看 0，不拖垮条目。
+// 豆瓣详情：列表接口不带大陆上映日期，匹配成功后按条目 id 多请求一次。
+// 失败返回空对象，mainlandPubdate 留空，不拖垮条目。
 function fetchDoubanDetail(doubanId) {
   if (!doubanId) return Promise.resolve({});
   if (doubanDetailCache.has(doubanId)) return doubanDetailCache.get(doubanId);
@@ -313,12 +313,18 @@ function fetchDoubanDetail(doubanId) {
   const promise = (async () => {
     try {
       const res = await withRetry(`豆瓣详情「${doubanId}」`, () =>
-        axios.get(`${DOUBAN_BASE_URL}/subject/${doubanId}`, {
-          params: { apikey: DOUBAN_API_KEY },
+        axios.post(`${DOUBAN_BASE_URL}/subject/${doubanId}`, {
+          apikey: DOUBAN_API_KEY
+        }, {
           headers: { 'User-Agent': 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X)' },
           timeout: HTTP_TIMEOUT
         })
       );
+      if (!fetchDoubanDetail.logged) {
+        fetchDoubanDetail.logged = true;
+        console.log(`豆瓣详情样例字段：${Object.keys(res.data || {}).join(',')}`);
+        console.log(`豆瓣详情 mainland_pubdate=${res.data?.mainland_pubdate || '(空)'}`);
+      }
       return res.data || {};
     } catch (error) {
       console.warn(`豆瓣详情「${doubanId}」获取失败，按无详情处理：${error.message}`);
@@ -354,7 +360,6 @@ async function searchTmdbMovie(doubanItem) {
   return toMediaRecord(match, 'movie', MOVIE_GENRES, {
     releaseDate: match.release_date || doubanItem.year || '',
     mainlandPubdate: detail.mainland_pubdate || '',
-    wishCount: typeof detail.wish_count === 'number' ? detail.wish_count : 0,
     posterPath: match.poster_path || '',
     backdropPath: match.backdrop_path || ''
   });
