@@ -517,6 +517,39 @@ function searchTmdbTvLoose(title) {
   return promise;
 }
 
+const tmdbLogoCache = new Map();
+
+// 片名 Logo：搜索接口不返回，匹配成功后按 id 多请求一次 images（只用于 maoyan 两榜）。
+// 优先中文 logo，其次英文、无语言；同语言按评分、票数择优。失败或无 logo 返回空串，不拖垮条目。
+function fetchTmdbTitleLogo(tmdbId) {
+  if (tmdbLogoCache.has(tmdbId)) return tmdbLogoCache.get(tmdbId);
+
+  const promise = (async () => {
+    try {
+      const response = await withRetry(`TMDB Logo「${tmdbId}」`, () =>
+        axios.get(`https://api.themoviedb.org/3/tv/${tmdbId}/images`, {
+          params: { include_image_language: 'zh,en,null', api_key: TMDB_API_KEY },
+          timeout: HTTP_TIMEOUT
+        })
+      );
+      const logos = (response.data?.logos || []).filter(logo => logo?.file_path);
+      if (logos.length === 0) return '';
+      const langRank = logo => (logo.iso_639_1 === 'zh' ? 0 : logo.iso_639_1 === 'en' ? 1 : 2);
+      logos.sort((a, b) =>
+        langRank(a) - langRank(b)
+        || (b.vote_average || 0) - (a.vote_average || 0)
+        || (b.vote_count || 0) - (a.vote_count || 0));
+      return logos[0].file_path;
+    } catch (error) {
+      console.warn(`TMDB Logo「${tmdbId}」获取失败，按无 logo 处理：${error.message}`);
+      return '';
+    }
+  })();
+
+  tmdbLogoCache.set(tmdbId, promise);
+  return promise;
+}
+
 // 一个榜单：以榜单条目为种子做 TMDB 匹配（全等优先、剥后缀兜底），输出统一契约记录（保持榜单名次序）
 async function buildMaoyanBoard(platform, rawList) {
   let unmatched = 0;
@@ -536,7 +569,8 @@ async function buildMaoyanBoard(platform, rawList) {
         return null;
       }
       // popularity 用 TMDB 原值，猫眼热度只写 heat；默认顺序即榜单名次
-      return { ...record, heat };
+      const titleLogoPath = await fetchTmdbTitleLogo(record.id);
+      return { ...record, heat, titleLogoPath };
     } catch (error) {
       console.warn(`${platform.name}「${name}」匹配失败，已跳过：${error.message}`);
       return null;
