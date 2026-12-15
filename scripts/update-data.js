@@ -437,7 +437,18 @@ async function updateCinema() {
   let successCount = 0;
   for (const category of MOVIE_CATEGORIES) {
     try {
-      data[category.key] = await buildMovieCategory(category);
+      const fresh = await buildMovieCategory(category);
+      const prevList = Array.isArray(previous?.[category.key]) ? previous[category.key] : [];
+      // 零点豆瓣 in_theaters 按当日场次出数、条数会骤降（如 57→15），
+      // 新数据不足上一版一半视为异常：与上一版合并去重，避免榜单被掏空；
+      // 中午数据正常后整表替换，不会残留旧片。
+      if (prevList.length >= 20 && fresh.length < prevList.length / 2) {
+        console.warn(`${category.label}：新数据 ${fresh.length} 条不足上一版 ${prevList.length} 条一半，合并保留上一版条目`);
+        const freshIds = new Set(fresh.map(item => item.id));
+        data[category.key] = [...fresh, ...prevList.filter(item => !freshIds.has(item.id))];
+      } else {
+        data[category.key] = fresh;
+      }
       successCount++;
     } catch (error) {
       console.error(`${category.label} 更新失败：${error.message}`);
