@@ -302,6 +302,34 @@ const DOUBAN_PAGE_SIZE = 100;
 
 // TMDB 严格匹配：只收标题严格一致的（title 全等或 original_title 全等），
 // TMDB 没封面时用豆瓣封面兜底；搜不到或不匹配就丢弃，不放宽。
+const doubanDetailCache = new Map();
+
+// 豆瓣详情：列表接口不带大陆上映日期与想看人数，匹配成功后按条目 id 多请求一次。
+// 失败返回空对象，上层回退 TMDB 日期、想看 0，不拖垮条目。
+function fetchDoubanDetail(doubanId) {
+  if (!doubanId) return Promise.resolve({});
+  if (doubanDetailCache.has(doubanId)) return doubanDetailCache.get(doubanId);
+
+  const promise = (async () => {
+    try {
+      const res = await withRetry(`豆瓣详情「${doubanId}」`, () =>
+        axios.get(`${DOUBAN_BASE_URL}/subject/${doubanId}`, {
+          params: { apikey: DOUBAN_API_KEY },
+          headers: { 'User-Agent': 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X)' },
+          timeout: HTTP_TIMEOUT
+        })
+      );
+      return res.data || {};
+    } catch (error) {
+      console.warn(`豆瓣详情「${doubanId}」获取失败，按无详情处理：${error.message}`);
+      return {};
+    }
+  })();
+
+  doubanDetailCache.set(doubanId, promise);
+  return promise;
+}
+
 async function searchTmdbMovie(doubanItem) {
   const title = doubanItem.title;
   const originalTitle = doubanItem.original_title;
@@ -318,10 +346,14 @@ async function searchTmdbMovie(doubanItem) {
   const match = results.find(m => (m.title == title || m.original_title == originalTitle)) || null;
   if (!match) return null;
 
+  const detail = await fetchDoubanDetail(doubanItem.id);
+
   // 海报只用 TMDB 的：豆瓣图床（doubanio）有防盗链、无 Referer 请求被 418 拦截，
   // 客户端里根本显示不出来，宁可留空（可配合模块的「隐藏无封面资源」全局开关）
+  // releaseDate 优先大陆上映日期（豆瓣 mainland_pubdate），没有再回退 TMDB 全球日期
   return toMediaRecord(match, 'movie', MOVIE_GENRES, {
-    releaseDate: match.release_date || doubanItem.year || '',
+    releaseDate: detail.mainland_pubdate || match.release_date || doubanItem.year || '',
+    wishCount: typeof detail.wish_count === 'number' ? detail.wish_count : 0,
     posterPath: match.poster_path || '',
     backdropPath: match.backdrop_path || ''
   });
