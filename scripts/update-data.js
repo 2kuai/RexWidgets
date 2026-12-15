@@ -302,38 +302,26 @@ const DOUBAN_PAGE_SIZE = 100;
 
 // TMDB 严格匹配：只收标题严格一致的（title 全等或 original_title 全等），
 // TMDB 没封面时用豆瓣封面兜底；搜不到或不匹配就丢弃，不放宽。
-const doubanDetailCache = new Map();
-
-// 豆瓣详情：列表接口不带大陆上映日期，匹配成功后按条目 id 多请求一次。
-// 失败返回空对象，mainlandPubdate 留空，不拖垮条目。
-function fetchDoubanDetail(doubanId) {
-  if (!doubanId) return Promise.resolve({});
-  if (doubanDetailCache.has(doubanId)) return doubanDetailCache.get(doubanId);
-
-  const promise = (async () => {
-    try {
-      const res = await withRetry(`豆瓣详情「${doubanId}」`, () =>
-        axios.post(`${DOUBAN_BASE_URL}/subject/${doubanId}`, {
-          apikey: DOUBAN_API_KEY
-        }, {
-          headers: { 'User-Agent': 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X)' },
-          timeout: HTTP_TIMEOUT
-        })
-      );
-      if (!fetchDoubanDetail.logged) {
-        fetchDoubanDetail.logged = true;
-        console.log(`豆瓣详情样例字段：${Object.keys(res.data || {}).join(',')}`);
-        console.log(`豆瓣详情 mainland_pubdate=${res.data?.mainland_pubdate || '(空)'}`);
-      }
-      return res.data || {};
-    } catch (error) {
-      console.warn(`豆瓣详情「${doubanId}」获取失败，按无详情处理：${error.message}`);
-      return {};
-    }
-  })();
-
-  doubanDetailCache.set(doubanId, promise);
-  return promise;
+// TMDB 按地区上映日期：取中国大陆（CN）最早一条，豆瓣详情不带 mainland_pubdate 只能走这里。
+// 失败返回空串，mainlandPubdate 留空，不拖垮条目。
+async function fetchCnReleaseDate(tmdbId) {
+  try {
+    const res = await withRetry(`TMDB 上映日期「${tmdbId}」`, () =>
+      axios.get(`https://api.themoviedb.org/3/movie/${tmdbId}/release_dates`, {
+        params: { api_key: TMDB_API_KEY },
+        timeout: 10000
+      })
+    );
+    const cn = (res.data?.results || []).find(r => r.iso_3166_1 === 'CN');
+    const dates = (cn?.release_dates || [])
+      .map(d => (d.release_date || '').slice(0, 10))
+      .filter(Boolean)
+      .sort();
+    return dates[0] || '';
+  } catch (error) {
+    console.warn(`TMDB 上映日期「${tmdbId}」获取失败，按无日期处理：${error.message}`);
+    return '';
+  }
 }
 
 async function searchTmdbMovie(doubanItem) {
@@ -352,14 +340,14 @@ async function searchTmdbMovie(doubanItem) {
   const match = results.find(m => (m.title == title || m.original_title == originalTitle)) || null;
   if (!match) return null;
 
-  const detail = await fetchDoubanDetail(doubanItem.id);
+  const mainlandPubdate = await fetchCnReleaseDate(match.id);
 
   // 海报只用 TMDB 的：豆瓣图床（doubanio）有防盗链、无 Referer 请求被 418 拦截，
   // 客户端里根本显示不出来，宁可留空（可配合模块的「隐藏无封面资源」全局开关）
   // releaseDate 保持 TMDB 日期不动；大陆上映日期单独放 mainlandPubdate（不用 releaseDate 承载）
   return toMediaRecord(match, 'movie', MOVIE_GENRES, {
     releaseDate: match.release_date || doubanItem.year || '',
-    mainlandPubdate: detail.mainland_pubdate || '',
+    mainlandPubdate,
     posterPath: match.poster_path || '',
     backdropPath: match.backdrop_path || ''
   });
