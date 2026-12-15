@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.19',
+  version: '1.4.20',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -229,7 +229,7 @@ async function getTheater(params = {}) {
  * 影院热映
  * 数据由 GitHub Actions 每日以豆瓣榜单为种子 + TMDB 严格匹配生成，
  * 见 scripts/update-data.js（cinema）。wishCount 是自定义字段、宿主白名单投影会过滤，
- * 故同时编码进 description 首行：想看 {人数}\n{真实简介}，卡片解析首行取数。
+ * 故同时编码进 description 首行：想看 {人数} · {上映日期}上映\n{真实简介}（日期为 releaseDate，缺失时省略该段），卡片解析首行取数。
  * 分组与名次仍用独立字段透传（group / rank）。
  */
 async function getMovies(params = {}) {
@@ -243,7 +243,7 @@ async function getMovies(params = {}) {
   const sorted = Utils.sortList(filtered, params.sort_by);
   return sorted.map((item, index) => ({
     ...item,
-    description: `想看 ${item.wishCount || 0}\n${item.description || ''}`,
+    description: `想看 ${item.wishCount || 0}${item.releaseDate ? ` · ${item.releaseDate}上映` : ''}\n${item.description || ''}`,
     group: section,
     rank: index + 1
   }));
