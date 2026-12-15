@@ -350,9 +350,10 @@ async function searchTmdbMovie(doubanItem) {
 
   // 海报只用 TMDB 的：豆瓣图床（doubanio）有防盗链、无 Referer 请求被 418 拦截，
   // 客户端里根本显示不出来，宁可留空（可配合模块的「隐藏无封面资源」全局开关）
-  // releaseDate 优先大陆上映日期（豆瓣 mainland_pubdate），没有再回退 TMDB 全球日期
+  // releaseDate 保持 TMDB 日期不动；大陆上映日期单独放 mainlandPubdate（不用 releaseDate 承载）
   return toMediaRecord(match, 'movie', MOVIE_GENRES, {
-    releaseDate: detail.mainland_pubdate || match.release_date || doubanItem.year || '',
+    releaseDate: match.release_date || doubanItem.year || '',
+    mainlandPubdate: detail.mainland_pubdate || '',
     wishCount: typeof detail.wish_count === 'number' ? detail.wish_count : 0,
     posterPath: match.poster_path || '',
     backdropPath: match.backdrop_path || ''
