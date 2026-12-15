@@ -4,7 +4,7 @@ var WidgetMetadata = {
   description: '热门影视榜单，随时查看当下高热度作品',
   author: '两块',
   site: 'https://github.com/2kuai/RexWidgets',
-  version: '1.4.16',
+  version: '1.4.17',
   requiredVersion: '0.0.1',
   globalParams: [
     {
@@ -255,26 +255,9 @@ async function getXTheater(params = {}) {
 /**
  * 影院热映
  * 数据由 GitHub Actions 每日以豆瓣榜单为种子 + TMDB 严格匹配生成，
- * 见 scripts/update-data.js（cinema）。数据源不变，输出时按 Pure.js 猫眼
- * 上游协议编码 description：行首暗标（\u200b 热映 / \u200c 待映）+
- * 首行结构化参数（以「 · 」分隔）+ 行尾 \u2064 名次标记（个数 = 名次），
- * 第二行起为真实简介。无猫眼分/想看/制式数据，首行只写评分、上映日、类型。
+ * 见 scripts/update-data.js（cinema）。description 保持真实简介不做编码，
+ * 分组与名次用独立字段透传（group / rank），由卡片脚本统一处理。
  */
-function encodeCinemaItem(item, section, index) {
-  const mark = section === 'coming_soon' ? '\u200c' : '\u200b';
-  const parts = [];
-  const rating = parseFloat(item.rating) || 0;
-  if (rating > 0) parts.push(`评分 ${rating.toFixed(1)}`);
-  const dateMatch = String(item.releaseDate || '').match(/^\d{4}-(\d{2})-(\d{2})/);
-  if (dateMatch) parts.push(`${parseInt(dateMatch[1], 10)}月${parseInt(dateMatch[2], 10)}日上映`);
-  const genres = String(item.genreTitle || '').split(',').map(s => s.trim()).filter(Boolean);
-  if (genres.length > 0) parts.push(genres.join('/'));
-
-  const synopsis = String(item.description || '').replace(/[\u200b\u200c\u2061\u2064]/g, '').trim();
-  const firstLine = mark + parts.join(' · ') + '\u2064'.repeat(index + 1);
-  return { ...item, description: synopsis ? `${firstLine}\n${synopsis}` : firstLine };
-}
-
 async function getMovies(params = {}) {
   const data = await Utils.fetchData(CINEMA_DATA_URL);
   if (!data) return Utils.emptyTips;
@@ -284,7 +267,7 @@ async function getMovies(params = {}) {
   const list = data[section] || data.now_playing || [];
   const filtered = Utils.filterNoPoster(list, params.hideNoPoster === 'true');
   const sorted = Utils.sortList(filtered, params.sort_by);
-  return sorted.map((item, index) => encodeCinemaItem(item, section, index));
+  return sorted.map((item, index) => ({ ...item, group: section, rank: index + 1 }));
 }
 
 /**
