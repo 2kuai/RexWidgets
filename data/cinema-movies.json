@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16T04:01:07.109Z",
+  "updated_at": "2026-12-16T16:06:12.155Z",
   "now_playing": [
     {
       "id": 1003596,
       "type": "tmdb",
       "title": "复仇者联盟5",
       "description": "来自三个截然不同宇宙的传奇英雄们，将被推向一场生死对决，并最终直面一股前所未见、足以撼动万物存亡的终极威胁。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
-      "rating": 7.323,
-      "voteCount": 48,
-      "popularity": 771.7777,
+      "rating": 7,
+      "voteCount": 97,
+      "popularity": 707.2722,
       "releaseDate": "2026-12-16",
       "posterPath": "/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "backdropPath": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdropPath": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "mediaType": "movie",
       "genreTitle": "科幻,动作,冒险",
-      "wishCount": 113191
+      "wishCount": 104445
     },
     {
       "id": 1241803,
@@ -23,28 +23,28 @@
       "description": "改编自维克多·雨果同名小说。冉·阿让因偷窃面包服刑19年后获释，决心改过自新，以新身份成为受人尊敬的乡绅。他承诺照顾濒死女工芳汀的女儿珂赛特，却始终遭到警探沙威的追捕。在动荡的革命巴黎，冉·阿让为保护珂赛特而踏上救赎之路。",
       "rating": 7.026,
       "voteCount": 97,
-      "popularity": 28.5667,
+      "popularity": 30.3402,
       "releaseDate": "2026-10-14",
       "posterPath": "/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
       "backdropPath": "/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "mediaType": "movie",
       "genreTitle": "历史,爱情,剧情",
-      "wishCount": 43137
+      "wishCount": 44288
     },
     {
       "id": 1400940,
       "type": "tmdb",
       "title": "泥面人",
       "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
-      "rating": 7.716,
-      "voteCount": 1083,
+      "rating": 7.718,
+      "voteCount": 1088,
       "popularity": 190.823,
       "releaseDate": "2026-10-19",
       "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "mediaType": "movie",
       "genreTitle": "恐怖,惊悚,科幻",
-      "wishCount": 47202
+      "wishCount": 47454
     },
     {
       "id": 1165366,
@@ -59,7 +59,187 @@
       "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "mediaType": "movie",
       "genreTitle": "历史,剧情,战争",
-      "wishCount": 10380
+      "wishCount": 10878
+    },
+    {
+      "id": 1609560,
+      "type": "tmdb",
+      "title": "偷偷藏不住",
+      "description": "　　暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
+      "rating": 6,
+      "voteCount": 1,
+      "popularity": 1.8174,
+      "releaseDate": "2026-12-12",
+      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+      "mediaType": "movie",
+      "genreTitle": "剧情,爱情",
+      "wishCount": 1297
+    },
+    {
+      "id": 1195803,
+      "type": "tmdb",
+      "title": "编个丈夫",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+      "rating": 7.5,
+      "voteCount": 177,
+      "popularity": 29.938,
+      "releaseDate": "2026-01-21",
+      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "mediaType": "movie",
+      "genreTitle": "爱情,奇幻,喜剧",
+      "wishCount": 17451
+    },
+    {
+      "id": 1839745,
+      "type": "tmdb",
+      "title": "西游记之真假美猴王",
+      "description": "讲述了唐僧师徒四人去西天取经途中，悟空偶遇五百年前同自己一起“大闹天宫”的兄弟六耳。六耳希望悟空为当年一战复仇，这使悟空陷入了两难的境地。两人的矛盾愈演愈烈，而这背后似乎隐藏着更大的阴谋。",
+      "rating": 5,
+      "voteCount": 1,
+      "popularity": 1.5671,
+      "releaseDate": "2026-12-05",
+      "posterPath": "/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
+      "backdropPath": "/7z32iiM5N7XsnQh8k6ywVXYBoEs.jpg",
+      "mediaType": "movie",
+      "genreTitle": "动画,奇幻,冒险",
+      "wishCount": 1256
+    },
+    {
+      "id": 1546991,
+      "type": "tmdb",
+      "title": "请不走的门神",
+      "description": "年关将至，债主武争良为追回一笔赛鸽生意的借款，上门讨债，然而对方早已潜逃，只留下还在上小学的姐弟李银秀、李金龙在家。武争良整日围堵在姐弟家中，逼迫二人交代其父亲的下落，不料姐弟俩反给他造成一系列啼笑皆非的麻烦，债主变成了“保姆”。除夕夜，姐弟俩父亲偷偷归家，在矛盾彻底爆发之际，武争良却做出了一个出人意料选择。",
+      "rating": 8,
+      "voteCount": 1,
+      "popularity": 2.0697,
+      "releaseDate": "2026-12-05",
+      "posterPath": "/44oNqC16lky6IU4DJyXTML6RV2O.jpg",
+      "backdropPath": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "wishCount": 2206
+    },
+    {
+      "id": 1376400,
+      "type": "tmdb",
+      "title": "蛛楼",
+      "description": "一种剧毒蜘蛛入侵高层公寓，警方紧急封锁整栋大楼，住户全部被困。公寓管理员赛琳娜熟悉楼宇每一处通道，但她本身极度惧怕蜘蛛。毒虫不断增殖，在墙体与管道间四处猎捕幸存者，她只能凭借对大楼的了解，带领居民在封闭牢笼里拼死求生。",
+      "rating": 6.1,
+      "voteCount": 79,
+      "popularity": 6.9855,
+      "releaseDate": "2026-09-24",
+      "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
+      "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "mediaType": "movie",
+      "genreTitle": "恐怖,惊悚",
+      "wishCount": 3632
+    },
+    {
+      "id": 1563608,
+      "type": "tmdb",
+      "title": "什么意思夫妇",
+      "description": "　　沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。",
+      "rating": 5.8,
+      "voteCount": 4,
+      "popularity": 7.1686,
+      "releaseDate": "2026-10-01",
+      "posterPath": "/uofN38bDaG3qYeLoerXynlVRHRt.jpg",
+      "backdropPath": "/yHmgFcHMxU7xSNKJ8QRf30BTIKL.jpg",
+      "mediaType": "movie",
+      "genreTitle": "剧情,喜剧,爱情",
+      "wishCount": 7587
+    },
+    {
+      "id": 1830911,
+      "type": "tmdb",
+      "title": "雨季诗章",
+      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
+      "rating": 0,
+      "voteCount": 0,
+      "popularity": 0.3375,
+      "releaseDate": "2026-12-16",
+      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
+      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "wishCount": 133
+    },
+    {
+      "id": 1335881,
+      "type": "tmdb",
+      "title": "喜欢了你一整个青春",
+      "description": "高中联考失手的小爱被妈妈安排升读名校「一女中」的夜校部，但即使与日校生共享课室和书桌，成绩上的差距却总让小爱心存距离感，自卑感油然而生。幸好共享书桌的「桌友」敏敏没有因此嫌弃，两人更成为好友，甚至一同喜欢上隔壁学校的资优男生卢克。为了方便走堂，两人经常互换校服，但小爱渐渐舍不得日校生的制服光环，更使用冒牌的一女中身份，瞒着敏敏接近卢克，巨大的谎言坑洞最终变得一发不可收拾。《最乖巧的杀人犯》导演庄景燊延续台湾校园电影浪潮，由新生代演员主演，带领观众重修青春的成长课。",
+      "rating": 6.6,
+      "voteCount": 4,
+      "popularity": 1.0244,
+      "releaseDate": "2025-02-27",
+      "posterPath": "/bGEUwOeVCbHVQFd0hSJLPPvvUHe.jpg",
+      "backdropPath": "/hm2rWgEZJrxHP8gv9Pg6yRhOZFB.jpg",
+      "mediaType": "movie",
+      "genreTitle": "爱情",
+      "wishCount": 1909
+    },
+    {
+      "id": 1423191,
+      "type": "tmdb",
+      "title": "生化危机：爆发夜",
+      "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
+      "rating": 7.5,
+      "voteCount": 2961,
+      "popularity": 71.8281,
+      "releaseDate": "2026-09-16",
+      "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
+      "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "mediaType": "movie",
+      "genreTitle": "恐怖,科幻,冒险",
+      "wishCount": 42714
+    },
+    {
+      "id": 1650345,
+      "type": "tmdb",
+      "title": "指尖谋杀",
+      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "rating": 6,
+      "voteCount": 1,
+      "popularity": 4.9824,
+      "releaseDate": "2026-11-28",
+      "posterPath": "/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "backdropPath": "/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "mediaType": "movie",
+      "genreTitle": "剧情",
+      "wishCount": 1913
+    },
+    {
+      "id": 1843354,
+      "type": "tmdb",
+      "title": "灰耳朵也是勇士",
+      "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
+      "rating": 0,
+      "voteCount": 0,
+      "popularity": 0.3855,
+      "releaseDate": "2026-12-12",
+      "posterPath": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
+      "backdropPath": "",
+      "mediaType": "movie",
+      "genreTitle": "历史,动画,冒险",
+      "wishCount": 160
+    },
+    {
+      "id": 112885,
+      "type": "tmdb",
+      "title": "红衣新娘",
+      "description": "",
+      "rating": 6.86,
+      "voteCount": 25,
+      "popularity": 1.0365,
+      "releaseDate": "1937-10-08",
+      "posterPath": "/y1a34gBh7JnHWV5yL0baeNvOav4.jpg",
+      "backdropPath": "/3kLPIgDSh9gFA7IpYoRoIbZRDcm.jpg",
+      "mediaType": "movie",
+      "genreTitle": "爱情,喜剧,剧情",
+      "wishCount": 163
     },
     {
       "id": 748681,
@@ -92,51 +272,6 @@
       "wishCount": 34220
     },
     {
-      "id": 1609560,
-      "type": "tmdb",
-      "title": "偷偷藏不住",
-      "description": "　　暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
-      "rating": 6,
-      "voteCount": 1,
-      "popularity": 1.8174,
-      "releaseDate": "2026-12-12",
-      "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-      "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
-      "mediaType": "movie",
-      "genreTitle": "剧情,爱情",
-      "wishCount": 1279
-    },
-    {
-      "id": 1195803,
-      "type": "tmdb",
-      "title": "编个丈夫",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-      "rating": 7.506,
-      "voteCount": 172,
-      "popularity": 31.5549,
-      "releaseDate": "2026-01-21",
-      "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "mediaType": "movie",
-      "genreTitle": "爱情,奇幻,喜剧",
-      "wishCount": 17279
-    },
-    {
-      "id": 1839745,
-      "type": "tmdb",
-      "title": "西游记之真假美猴王",
-      "description": "讲述了唐僧师徒四人去西天取经途中，悟空偶遇五百年前同自己一起“大闹天宫”的兄弟六耳。六耳希望悟空为当年一战复仇，这使悟空陷入了两难的境地。两人的矛盾愈演愈烈，而这背后似乎隐藏着更大的阴谋。",
-      "rating": 5,
-      "voteCount": 1,
-      "popularity": 1.5671,
-      "releaseDate": "2026-12-05",
-      "posterPath": "/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
-      "backdropPath": "/7z32iiM5N7XsnQh8k6ywVXYBoEs.jpg",
-      "mediaType": "movie",
-      "genreTitle": "动画,奇幻,冒险",
-      "wishCount": 1240
-    },
-    {
       "id": 1300968,
       "type": "tmdb",
       "title": "饥饿游戏：收获日出",
@@ -165,21 +300,6 @@
       "mediaType": "movie",
       "genreTitle": "剧情,喜剧,家庭",
       "wishCount": 2530
-    },
-    {
-      "id": 1546991,
-      "type": "tmdb",
-      "title": "请不走的门神",
-      "description": "年关将至，债主武争良为追回一笔赛鸽生意的借款，上门讨债，然而对方早已潜逃，只留下还在上小学的姐弟李银秀、李金龙在家。武争良整日围堵在姐弟家中，逼迫二人交代其父亲的下落，不料姐弟俩反给他造成一系列啼笑皆非的麻烦，债主变成了“保姆”。除夕夜，姐弟俩父亲偷偷归家，在矛盾彻底爆发之际，武争良却做出了一个出人意料选择。",
-      "rating": 8,
-      "voteCount": 1,
-      "popularity": 2.0697,
-      "releaseDate": "2026-12-05",
-      "posterPath": "/44oNqC16lky6IU4DJyXTML6RV2O.jpg",
-      "backdropPath": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "wishCount": 2186
     },
     {
       "id": 1603262,
@@ -212,36 +332,6 @@
       "wishCount": 6723
     },
     {
-      "id": 1376400,
-      "type": "tmdb",
-      "title": "蛛楼",
-      "description": "一种剧毒蜘蛛入侵高层公寓，警方紧急封锁整栋大楼，住户全部被困。公寓管理员赛琳娜熟悉楼宇每一处通道，但她本身极度惧怕蜘蛛。毒虫不断增殖，在墙体与管道间四处猎捕幸存者，她只能凭借对大楼的了解，带领居民在封闭牢笼里拼死求生。",
-      "rating": 6.1,
-      "voteCount": 79,
-      "popularity": 6.9855,
-      "releaseDate": "2026-09-24",
-      "posterPath": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "backdropPath": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "mediaType": "movie",
-      "genreTitle": "恐怖,惊悚",
-      "wishCount": 3609
-    },
-    {
-      "id": 1563608,
-      "type": "tmdb",
-      "title": "什么意思夫妇",
-      "description": "　　沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。",
-      "rating": 5.8,
-      "voteCount": 4,
-      "popularity": 7.2278,
-      "releaseDate": "2026-10-01",
-      "posterPath": "/uofN38bDaG3qYeLoerXynlVRHRt.jpg",
-      "backdropPath": "/yHmgFcHMxU7xSNKJ8QRf30BTIKL.jpg",
-      "mediaType": "movie",
-      "genreTitle": "剧情,喜剧,爱情",
-      "wishCount": 7550
-    },
-    {
       "id": 1368337,
       "type": "tmdb",
       "title": "奥德赛",
@@ -255,81 +345,6 @@
       "mediaType": "movie",
       "genreTitle": "冒险,动作,奇幻",
       "wishCount": 149536
-    },
-    {
-      "id": 1830911,
-      "type": "tmdb",
-      "title": "雨季诗章",
-      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
-      "rating": 0,
-      "voteCount": 0,
-      "popularity": 0.3549,
-      "releaseDate": "2026-12-16",
-      "posterPath": "/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
-      "backdropPath": "/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "wishCount": 115
-    },
-    {
-      "id": 1335881,
-      "type": "tmdb",
-      "title": "喜欢了你一整个青春",
-      "description": "高中联考失手的小爱被妈妈安排升读名校「一女中」的夜校部，但即使与日校生共享课室和书桌，成绩上的差距却总让小爱心存距离感，自卑感油然而生。幸好共享书桌的「桌友」敏敏没有因此嫌弃，两人更成为好友，甚至一同喜欢上隔壁学校的资优男生卢克。为了方便走堂，两人经常互换校服，但小爱渐渐舍不得日校生的制服光环，更使用冒牌的一女中身份，瞒着敏敏接近卢克，巨大的谎言坑洞最终变得一发不可收拾。《最乖巧的杀人犯》导演庄景燊延续台湾校园电影浪潮，由新生代演员主演，带领观众重修青春的成长课。",
-      "rating": 6.6,
-      "voteCount": 4,
-      "popularity": 1.0244,
-      "releaseDate": "2025-02-27",
-      "posterPath": "/bGEUwOeVCbHVQFd0hSJLPPvvUHe.jpg",
-      "backdropPath": "/hm2rWgEZJrxHP8gv9Pg6yRhOZFB.jpg",
-      "mediaType": "movie",
-      "genreTitle": "爱情",
-      "wishCount": 1894
-    },
-    {
-      "id": 1423191,
-      "type": "tmdb",
-      "title": "生化危机：爆发夜",
-      "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
-      "rating": 7.52,
-      "voteCount": 2958,
-      "popularity": 71.8281,
-      "releaseDate": "2026-09-16",
-      "posterPath": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-      "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "mediaType": "movie",
-      "genreTitle": "恐怖,科幻,冒险",
-      "wishCount": 42715
-    },
-    {
-      "id": 1650345,
-      "type": "tmdb",
-      "title": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "rating": 6,
-      "voteCount": 1,
-      "popularity": 4.9824,
-      "releaseDate": "2026-11-28",
-      "posterPath": "/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "mediaType": "movie",
-      "genreTitle": "剧情",
-      "wishCount": 1902
-    },
-    {
-      "id": 1843354,
-      "type": "tmdb",
-      "title": "灰耳朵也是勇士",
-      "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
-      "rating": 0,
-      "voteCount": 0,
-      "popularity": 0.3855,
-      "releaseDate": "2026-12-12",
-      "posterPath": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
-      "backdropPath": "",
-      "mediaType": "movie",
-      "genreTitle": "历史,动画,冒险",
-      "wishCount": 160
     },
     {
       "id": 1100099,
@@ -450,21 +465,6 @@
       "mediaType": "movie",
       "genreTitle": "剧情,音乐",
       "wishCount": 677027
-    },
-    {
-      "id": 112885,
-      "type": "tmdb",
-      "title": "红衣新娘",
-      "description": "",
-      "rating": 6.86,
-      "voteCount": 25,
-      "popularity": 1.1367,
-      "releaseDate": "1937-10-08",
-      "posterPath": "/y1a34gBh7JnHWV5yL0baeNvOav4.jpg",
-      "backdropPath": "/3kLPIgDSh9gFA7IpYoRoIbZRDcm.jpg",
-      "mediaType": "movie",
-      "genreTitle": "爱情,喜剧,剧情",
-      "wishCount": 163
     },
     {
       "id": 1477104,
@@ -661,7 +661,7 @@
       "backdropPath": "/nePO44TqPOMSGkg5k5vHBIhi8if.jpg",
       "mediaType": "movie",
       "genreTitle": "剧情",
-      "wishCount": 315
+      "wishCount": 330
     },
     {
       "id": 1863399,
@@ -676,7 +676,7 @@
       "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
       "mediaType": "movie",
       "genreTitle": "悬疑,惊悚,恐怖",
-      "wishCount": 182
+      "wishCount": 189
     },
     {
       "id": 1666330,
@@ -691,22 +691,22 @@
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "剧情,历史",
-      "wishCount": 178
+      "wishCount": 191
     },
     {
       "id": 1170608,
       "type": "tmdb",
       "title": "沙丘3",
       "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
-      "rating": 6.4,
-      "voteCount": 75,
-      "popularity": 444.4001,
+      "rating": 6.82,
+      "voteCount": 103,
+      "popularity": 313.0291,
       "releaseDate": "2026-12-15",
       "posterPath": "/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "mediaType": "movie",
       "genreTitle": "科幻,冒险",
-      "wishCount": 96131
+      "wishCount": 96917
     },
     {
       "id": 1357301,
@@ -715,13 +715,13 @@
       "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 1.3983,
+      "popularity": 1.1914,
       "releaseDate": "2026-12-31",
       "posterPath": "/j94LgEE0i4qNCtPkrkwojDRGWxd.jpg",
       "backdropPath": "/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
       "mediaType": "movie",
       "genreTitle": "喜剧,犯罪",
-      "wishCount": 27601
+      "wishCount": 27666
     },
     {
       "id": 1300926,
@@ -736,7 +736,7 @@
       "backdropPath": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "mediaType": "movie",
       "genreTitle": "冒险,动画,喜剧,家庭,科幻",
-      "wishCount": 3314
+      "wishCount": 3359
     },
     {
       "id": 1858633,
@@ -745,13 +745,13 @@
       "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.8475,
+      "popularity": 0.9273,
       "releaseDate": "2026-12-31",
       "posterPath": "/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
       "backdropPath": "/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
       "mediaType": "movie",
       "genreTitle": "纪录,音乐",
-      "wishCount": 2764
+      "wishCount": 2799
     },
     {
       "id": 1424330,
@@ -766,7 +766,7 @@
       "backdropPath": "/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
       "mediaType": "movie",
       "genreTitle": "动画,动作,剧情",
-      "wishCount": 2409
+      "wishCount": 2519
     },
     {
       "id": 1866931,
@@ -775,13 +775,13 @@
       "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。\r 　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.9245,
+      "popularity": 1.2086,
       "releaseDate": "2026-12-31",
       "posterPath": "/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "剧情,爱情",
-      "wishCount": 1726
+      "wishCount": 1750
     },
     {
       "id": 1710414,
@@ -796,7 +796,7 @@
       "backdropPath": "/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
       "mediaType": "movie",
       "genreTitle": "剧情,爱情",
-      "wishCount": 806
+      "wishCount": 816
     },
     {
       "id": 1674632,
@@ -811,7 +811,7 @@
       "backdropPath": "/h07NK5hOYjczxwDsxWfpNlllzht.jpg",
       "mediaType": "movie",
       "genreTitle": "动作,犯罪",
-      "wishCount": 234
+      "wishCount": 235
     },
     {
       "id": 1858780,
@@ -826,7 +826,7 @@
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "剧情,喜剧,家庭",
-      "wishCount": 161
+      "wishCount": 168
     },
     {
       "id": 1690780,
@@ -835,13 +835,13 @@
       "description": "王牌主持人沈佳（周迅 饰），在耀眼的职业光环背后，个人生活却溃不成军。 一边是长期“缺位”的丈夫（王骁 饰），一边是高压下失语的女儿（文淇 饰），更有性格执拗、正与家族遗传病抗争的父亲（田壮壮 饰）。当名存实亡的婚姻以离婚收场，命运也开了最残酷的玩笑。当记忆开始褪色，沈佳能否在遗忘之前，重新找回自我？那些与家人共同经历的甜酸苦辣，最终还能留下多少痕迹？",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.7921,
+      "popularity": 1.017,
       "releaseDate": "2026-12-24",
       "posterPath": "/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg",
       "backdropPath": "/fK7MN80VwKLKwBNaaswovDzk2xr.jpg",
       "mediaType": "movie",
       "genreTitle": "剧情",
-      "wishCount": 7177
+      "wishCount": 7289
     },
     {
       "id": 1453384,
@@ -850,13 +850,13 @@
       "description": "影片以未来世界为背景，讲述人类与硅基文明的终极对抗。主角小龙集合着全球算力，在虚拟战场“星火城”中突破开发者预设的毁灭程序，以东方哲思催生自由意识的核心剧情引发热议。推介会现场首度曝光“以爱破局”的关键片段，中式古风机甲与超现实主义科幻的视觉设计，展现了独特的东方科幻美学。",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.1564,
+      "popularity": 0.1406,
       "releaseDate": "2027",
       "posterPath": "/qARDFgQAYitKVaM8kCp9VA40Ciy.jpg",
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "动画,科幻,动作",
-      "wishCount": 958
+      "wishCount": 970
     },
     {
       "id": 1260649,
@@ -871,7 +871,7 @@
       "backdropPath": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
       "mediaType": "movie",
       "genreTitle": "冒险,喜剧,奇幻",
-      "wishCount": 6946
+      "wishCount": 7022
     },
     {
       "id": 1866943,
@@ -886,7 +886,7 @@
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "动作,动画",
-      "wishCount": 387
+      "wishCount": 398
     },
     {
       "id": 406997,
@@ -901,7 +901,7 @@
       "backdropPath": "/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
       "mediaType": "movie",
       "genreTitle": "家庭,剧情",
-      "wishCount": 326120
+      "wishCount": 326149
     },
     {
       "id": 1853979,
@@ -910,13 +910,13 @@
       "description": "被“抢”到内蒙古四子王旗“星航小学”上学的肖宇宙，在这里遇到了两个特殊的同学，一位说自己是“航天员的亲人”，一位像“行走的航天百科”。三人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感造出了最神奇航模。多年后他从火星归来，开舱迎接他的竟是……",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.6234,
+      "popularity": 0.7407,
       "releaseDate": "2027-01-19",
       "posterPath": "/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg",
       "backdropPath": "/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg",
       "mediaType": "movie",
       "genreTitle": "奇幻,家庭",
-      "wishCount": 85
+      "wishCount": 87
     },
     {
       "id": 1808980,
@@ -925,13 +925,13 @@
       "description": "这是一部与国际知名作家虹影的生命经历息息相关的纪录片，改编自她的自传《饥饿的女儿》，是虹影的真实经历，通过三代女性之间不可重复的生命往事，来重温重庆这座长江上游城市的记忆，进而思考母女关系、人类的情感与命运在近一个世纪的复杂处境。",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 0.3978,
+      "popularity": 0.4358,
       "releaseDate": "2027-03-08",
       "posterPath": "/r7MVwtPRgYuZYDsFZhfeV8YmrA0.jpg",
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "纪录",
-      "wishCount": 947
+      "wishCount": 955
     },
     {
       "id": 1859832,
@@ -940,13 +940,13 @@
       "description": "影片围绕一次查处虚开发票窝点的联合行动展开，却在此次行动中逐渐牵扯出案件背后的一张神秘关系大网，然而真相揭开的过程中却似乎总有一股看不见的力量操控着这一切...这案件背后还藏着哪些秘密和危险？",
       "rating": 0,
       "voteCount": 0,
-      "popularity": 1.2569,
+      "popularity": 1.4776,
       "releaseDate": "2027-04-17",
       "posterPath": "/7ozLufdNbE7CWstGqcKeBM5Qa2k.jpg",
       "backdropPath": "",
       "mediaType": "movie",
       "genreTitle": "剧情,悬疑,犯罪",
-      "wishCount": 699
+      "wishCount": 705
     }
   ]
 }
