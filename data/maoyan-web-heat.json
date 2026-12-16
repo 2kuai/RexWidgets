@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:46:52.059+08:00",
+  "last_updated": "2026-12-16T18:49:55.346+08:00",
   "tv": {
     "all": [
       {
@@ -15,7 +15,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5971.1
+        "heat": 7111.73
       },
       {
         "id": 304083,
@@ -30,7 +30,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5403.21
+        "heat": 6422.26
       },
       {
         "id": 274660,
@@ -45,7 +45,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 4732.71
+        "heat": 5623.11
       },
       {
         "id": 300451,
@@ -60,7 +60,22 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 4362.9
+        "heat": 5184.95
+      },
+      {
+        "id": 284200,
+        "type": "tmdb",
+        "title": "新聊斋",
+        "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
+        "rating": 9,
+        "voteCount": 2,
+        "popularity": 5.2487,
+        "releaseDate": "2026-12-16",
+        "posterPath": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+        "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 4723.34
       },
       {
         "id": 254480,
@@ -75,7 +90,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 3960.81
+        "heat": 4341.62
       },
       {
         "id": 294498,
@@ -90,7 +105,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 3556.08
+        "heat": 3895.29
       },
       {
         "id": 203483,
@@ -105,7 +120,7 @@
         "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,动作冒险",
-        "heat": 3227.01
+        "heat": 3522.94
       },
       {
         "id": 282326,
@@ -120,7 +135,7 @@
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 2971.55
+        "heat": 3248.37
       },
       {
         "id": 339341,
@@ -135,22 +150,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 2713.64
-      },
-      {
-        "id": 279592,
-        "type": "tmdb",
-        "title": "家在澳门",
-        "description": "陈达年、关心和何家俊等人自幼情同手足，高中毕业后在大湾区开创各自的事业，同来自全国各地的年轻人共同奋斗。陈达年和何家俊共同投身科研事业，合作研发出外骨骼机器人，在全国大赛中一举夺冠。关心执着于追求戏曲梦想，用自己的方式推广中国戏曲，逐渐崭露头角。关文佑致力于将澳门特色药品推广到内地市场，阿胜则不断精进厨艺，实现了成为大厨的人生梦想。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 1.6929,
-        "releaseDate": "2026-12-16",
-        "posterPath": "/fmQXM8iFPp0JmRICcEg3gSTWBLq.jpg",
-        "backdropPath": "",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 2495.49
+        "heat": 2965.36
       }
     ],
     "youku": [
@@ -167,7 +167,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 5554.19
+        "heat": 6600.7
       },
       {
         "id": 254480,
@@ -182,7 +182,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 5042.31
+        "heat": 5990.27
       },
       {
         "id": 292044,
@@ -197,7 +197,7 @@
         "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4325.31
+        "heat": 5111.77
       },
       {
         "id": 279155,
@@ -212,7 +212,7 @@
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3921.55
+        "heat": 4637.74
       },
       {
         "id": 300146,
@@ -227,7 +227,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3530.08
+        "heat": 4170.03
       },
       {
         "id": 261315,
@@ -242,7 +242,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3183.89
+        "heat": 3756.52
       },
       {
         "id": 299952,
@@ -257,22 +257,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2755.91
-      },
-      {
-        "id": 290863,
-        "type": "tmdb",
-        "title": "冬城猎凶",
-        "description": "刑警李豫京（王阳 饰）被借调协助女警岳晴川（万茜 饰）侦办一宗系列儿童拐卖案，竟意外在探查过程中发现了自己13年前经手的一起持械抢劫案的线索，两人携手跨越13年的时间间隔，上演了一段双时间线的硬核追凶故事。",
-        "rating": 7.7,
-        "voteCount": 6,
-        "popularity": 4.8602,
-        "releaseDate": "2026-09-10",
-        "posterPath": "/oCXm0csr9PMkJGOTxDDYduK9AbO.jpg",
-        "backdropPath": "/28u4q3fPzXmbyf3BoiWweUOuuzj.jpg",
-        "mediaType": "tv",
-        "genreTitle": "犯罪",
-        "heat": 2460.31
+        "heat": 3243.69
       },
       {
         "id": 270429,
@@ -287,7 +272,22 @@
         "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑,犯罪",
-        "heat": 2265.27
+        "heat": 2904.97
+      },
+      {
+        "id": 290863,
+        "type": "tmdb",
+        "title": "冬城猎凶",
+        "description": "刑警李豫京（王阳 饰）被借调协助女警岳晴川（万茜 饰）侦办一宗系列儿童拐卖案，竟意外在探查过程中发现了自己13年前经手的一起持械抢劫案的线索，两人携手跨越13年的时间间隔，上演了一段双时间线的硬核追凶故事。",
+        "rating": 7.7,
+        "voteCount": 6,
+        "popularity": 4.8602,
+        "releaseDate": "2026-09-10",
+        "posterPath": "/oCXm0csr9PMkJGOTxDDYduK9AbO.jpg",
+        "backdropPath": "/28u4q3fPzXmbyf3BoiWweUOuuzj.jpg",
+        "mediaType": "tv",
+        "genreTitle": "犯罪",
+        "heat": 2671.1
       },
       {
         "id": 297982,
@@ -302,7 +302,7 @@
         "backdropPath": "/o91jmFILQk1UAqPbpEjT3D3OxoO.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2076.77
+        "heat": 2442.89
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5971.1
+        "heat": 7111.73
       },
       {
         "id": 203483,
@@ -334,7 +334,7 @@
         "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,动作冒险",
-        "heat": 4825.51
+        "heat": 5709.48
       },
       {
         "id": 339341,
@@ -349,7 +349,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 4397.88
+        "heat": 5208.56
       },
       {
         "id": 279592,
@@ -358,13 +358,13 @@
         "description": "陈达年、关心和何家俊等人自幼情同手足，高中毕业后在大湾区开创各自的事业，同来自全国各地的年轻人共同奋斗。陈达年和何家俊共同投身科研事业，合作研发出外骨骼机器人，在全国大赛中一举夺冠。关心执着于追求戏曲梦想，用自己的方式推广中国戏曲，逐渐崭露头角。关文佑致力于将澳门特色药品推广到内地市场，阿胜则不断精进厨艺，实现了成为大厨的人生梦想。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 1.6929,
+        "popularity": 2.4049,
         "releaseDate": "2026-12-16",
         "posterPath": "/fmQXM8iFPp0JmRICcEg3gSTWBLq.jpg",
-        "backdropPath": "",
+        "backdropPath": "/whUrexbr9RGM2F7sE6nBbivpcU5.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4044.33
+        "heat": 4676.51
       },
       {
         "id": 297253,
@@ -379,7 +379,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 3619.2
+        "heat": 4289.58
       },
       {
         "id": 285625,
@@ -394,7 +394,7 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3277.88
+        "heat": 3874.82
       },
       {
         "id": 289080,
@@ -409,7 +409,7 @@
         "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2965.01
+        "heat": 3526.23
       },
       {
         "id": 270431,
@@ -424,7 +424,7 @@
         "backdropPath": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2572.05
+        "heat": 3042.84
       },
       {
         "id": 289078,
@@ -439,7 +439,7 @@
         "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2333.47
+        "heat": 2751.46
       },
       {
         "id": 301489,
@@ -454,7 +454,7 @@
         "backdropPath": "/s9YSQAJtXjimsjBVsqLtJNnIjEs.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情,犯罪",
-        "heat": 2145.96
+        "heat": 2525.73
       }
     ],
     "tencent": [
@@ -471,7 +471,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5856.6
+        "heat": 6960.44
       },
       {
         "id": 274660,
@@ -486,7 +486,22 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5129.82
+        "heat": 6094.32
+      },
+      {
+        "id": 284200,
+        "type": "tmdb",
+        "title": "新聊斋",
+        "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
+        "rating": 9,
+        "voteCount": 2,
+        "popularity": 5.2487,
+        "releaseDate": "2026-12-16",
+        "posterPath": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+        "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 5548.12
       },
       {
         "id": 294498,
@@ -501,7 +516,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 4527.52
+        "heat": 4958.9
       },
       {
         "id": 282326,
@@ -516,7 +531,7 @@
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 4100.33
+        "heat": 4481.88
       },
       {
         "id": 339341,
@@ -531,22 +546,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 3744.47
-      },
-      {
-        "id": 279592,
-        "type": "tmdb",
-        "title": "家在澳门",
-        "description": "陈达年、关心和何家俊等人自幼情同手足，高中毕业后在大湾区开创各自的事业，同来自全国各地的年轻人共同奋斗。陈达年和何家俊共同投身科研事业，合作研发出外骨骼机器人，在全国大赛中一举夺冠。关心执着于追求戏曲梦想，用自己的方式推广中国戏曲，逐渐崭露头角。关文佑致力于将澳门特色药品推广到内地市场，阿胜则不断精进厨艺，实现了成为大厨的人生梦想。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 1.6929,
-        "releaseDate": "2026-12-16",
-        "posterPath": "/fmQXM8iFPp0JmRICcEg3gSTWBLq.jpg",
-        "backdropPath": "",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 3443.1
+        "heat": 4091.4
       },
       {
         "id": 286171,
@@ -561,7 +561,22 @@
         "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3124.81
+        "heat": 3701.7
+      },
+      {
+        "id": 279592,
+        "type": "tmdb",
+        "title": "家在澳门",
+        "description": "陈达年、关心和何家俊等人自幼情同手足，高中毕业后在大湾区开创各自的事业，同来自全国各地的年轻人共同奋斗。陈达年和何家俊共同投身科研事业，合作研发出外骨骼机器人，在全国大赛中一举夺冠。关心执着于追求戏曲梦想，用自己的方式推广中国戏曲，逐渐崭露头角。关文佑致力于将澳门特色药品推广到内地市场，阿胜则不断精进厨艺，实现了成为大厨的人生梦想。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 2.4049,
+        "releaseDate": "2026-12-16",
+        "posterPath": "/fmQXM8iFPp0JmRICcEg3gSTWBLq.jpg",
+        "backdropPath": "/whUrexbr9RGM2F7sE6nBbivpcU5.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 3389.44
       },
       {
         "id": 297253,
@@ -576,7 +591,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 2843.22
+        "heat": 3109
       },
       {
         "id": 299276,
@@ -591,22 +606,7 @@
         "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2575.82
-      },
-      {
-        "id": 275297,
-        "type": "tmdb",
-        "title": "走马上任",
-        "description": "该剧讲述了在民国时期，本是兽医的王老五意外成为伏虎县县长，上任后状况不断一路披荆斩棘的荒诞诙谐故事。剧中以小人物为主角，向观众展现了在民国时期小人物铸就的大时代。",
-        "rating": 7.4,
-        "voteCount": 6,
-        "popularity": 4.0986,
-        "releaseDate": "2026-11-02",
-        "posterPath": "/6CT609w00EyrcUSZ4XFNfZJx19K.jpg",
-        "backdropPath": "/rnv1xmBVexTmObJXWb0NuVsg4y9.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,喜剧",
-        "heat": 2360.97
+        "heat": 2810.37
       }
     ],
     "mgtv": [
@@ -623,7 +623,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5559.69
+        "heat": 6605.01
       },
       {
         "id": 335739,
@@ -638,7 +638,7 @@
         "backdropPath": "/12BF9z7CRTtA2GDNoPt2tuXti7j.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4521.22
+        "heat": 5338.87
       },
       {
         "id": 304452,
@@ -653,7 +653,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3911.34
+        "heat": 4611.81
       },
       {
         "id": 307853,
@@ -668,7 +668,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3580.04
+        "heat": 4220.82
       },
       {
         "id": 318349,
@@ -683,7 +683,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3283.55
+        "heat": 3870.13
       },
       {
         "id": 335024,
@@ -698,7 +698,7 @@
         "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2865.59
+        "heat": 3359.42
       },
       {
         "id": 286988,
@@ -713,22 +713,7 @@
         "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 2566.79
-      },
-      {
-        "id": 295599,
-        "type": "tmdb",
-        "title": "御廷谣",
-        "description": "立志凭科举入仕、改写底层命运的孤女孟廷辉因意外结识微服私访的少年新帝英寡，二人联手铲除沙州官匪，英寡赏识其胆识智谋，暗中助力她赴京赶考。孟廷辉入京后遭科举舞弊构陷，凭智勇自证清白，被英寡破格任命为察闻院主事，清查虎啸帮、晚香阁等黑恶势力，逐步牵出血月会复国阴谋与朝堂权斗。二人从君臣知己渐生情愫，历经身世谜团、朝堂阻力与边境战乱，最终平定叛乱、整肃朝纲，携手共护江山万民。",
-        "rating": 8.179,
-        "voteCount": 14,
-        "popularity": 6.9628,
-        "releaseDate": "2026-07-28",
-        "posterPath": "/v8Giwuf0l0XKoD29kWb9RSxiYku.jpg",
-        "backdropPath": "/qKGSZaLLbfCaoTbE88oOwdAsTm8.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 2126.09
+        "heat": 3013.17
       },
       {
         "id": 331830,
@@ -743,7 +728,22 @@
         "backdropPath": "/qNxDl7QEzq5V0HfskA3xMzLbekg.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1958.13
+        "heat": 2621.74
+      },
+      {
+        "id": 295599,
+        "type": "tmdb",
+        "title": "御廷谣",
+        "description": "立志凭科举入仕、改写底层命运的孤女孟廷辉因意外结识微服私访的少年新帝英寡，二人联手铲除沙州官匪，英寡赏识其胆识智谋，暗中助力她赴京赶考。孟廷辉入京后遭科举舞弊构陷，凭智勇自证清白，被英寡破格任命为察闻院主事，清查虎啸帮、晚香阁等黑恶势力，逐步牵出血月会复国阴谋与朝堂权斗。二人从君臣知己渐生情愫，历经身世谜团、朝堂阻力与边境战乱，最终平定叛乱、整肃朝纲，携手共护江山万民。",
+        "rating": 8.179,
+        "voteCount": 14,
+        "popularity": 6.4493,
+        "releaseDate": "2026-07-28",
+        "posterPath": "/v8Giwuf0l0XKoD29kWb9RSxiYku.jpg",
+        "backdropPath": "/qKGSZaLLbfCaoTbE88oOwdAsTm8.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 2291.26
       },
       {
         "id": 287994,
@@ -752,13 +752,13 @@
         "description": "“磕头机”上的亡魂、被恶犬分尸的男子、凶狠啃噬的鼠群……一张二十年前的油田工人合照成为惊悚的死亡预告。而照片上男人们的孩子们，一群共同长大的油田子弟，却被照片将命运紧紧纠缠，是偶然？是“天谴”？还是一场处心积虑的谋杀？法医秦明这次又该如何刺破迷雾？",
         "rating": 8,
         "voteCount": 1,
-        "popularity": 4.4774,
+        "popularity": 4.4453,
         "releaseDate": "2026-09-22",
         "posterPath": "/y862upNdtW5zu4VT6d0PQxJv5ov.jpg",
         "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
         "mediaType": "tv",
         "genreTitle": "犯罪,悬疑",
-        "heat": 1784.15
+        "heat": 2082.08
       }
     ]
   },
@@ -777,7 +777,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 5995.48
+        "heat": 7140.83
       },
       {
         "id": 301355,
@@ -792,7 +792,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4834.38
+        "heat": 5747.6
       },
       {
         "id": 309100,
@@ -807,7 +807,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4394.49
+        "heat": 5223.93
       },
       {
         "id": 257161,
@@ -822,7 +822,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 4043.29
+        "heat": 4802.03
       },
       {
         "id": 239038,
@@ -837,7 +837,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3306.43
+        "heat": 3923.04
       },
       {
         "id": 309015,
@@ -852,7 +852,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2955.34
+        "heat": 3209.66
       },
       {
         "id": 338938,
@@ -867,7 +867,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2500.82
+        "heat": 2848.58
       }
     ],
     "youku": [
@@ -884,7 +884,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5678.56
+        "heat": 6751.5
       },
       {
         "id": 337555,
@@ -899,7 +899,7 @@
         "backdropPath": "/2aEVE1CH6TNdE5Om2xyhozvXCpK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,纪录片",
-        "heat": 3841.59
+        "heat": 4481.26
       },
       {
         "id": 341991,
@@ -914,7 +914,7 @@
         "backdropPath": "/91TQOsIF532X571wr9WsnBFxYoX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3421.26
+        "heat": 3992.06
       },
       {
         "id": 339557,
@@ -929,7 +929,7 @@
         "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3139.9
+        "heat": 3657.16
       },
       {
         "id": 342697,
@@ -938,13 +938,13 @@
         "description": "潮汕地区创业经营纪实真人秀，七位艺人合伙自营茶饮店，入股接盘逆风创业，真实记录创业艰辛与团队情义。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 1.2745,
+        "popularity": 1.4039,
         "releaseDate": "2026-11-20",
         "posterPath": "/h3NltxoQ0s4mUQZ3fc7Iy1mKvh4.jpg",
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2868.02
+        "heat": 3360.64
       },
       {
         "id": 306845,
@@ -959,7 +959,7 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2628.35
+        "heat": 3087.35
       },
       {
         "id": 341242,
@@ -974,7 +974,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2355.26
+        "heat": 2753.91
       },
       {
         "id": 297509,
@@ -989,7 +989,7 @@
         "backdropPath": "/9kejOOsiuaIlXHTebKIgadlFhSZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1628.47
+        "heat": 1877.4
       }
     ],
     "iqiyi": [
@@ -1006,7 +1006,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5161.85
+        "heat": 6136.35
       },
       {
         "id": 329671,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
         "mediaType": "tv",
         "genreTitle": "脱口秀",
-        "heat": 3477.61
+        "heat": 4168.77
       },
       {
         "id": 300268,
@@ -1036,7 +1036,7 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3124.88
+        "heat": 3687.34
       },
       {
         "id": 255818,
@@ -1051,7 +1051,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2824.57
+        "heat": 3328.52
       },
       {
         "id": 299000,
@@ -1066,7 +1066,7 @@
         "backdropPath": "/7hfb8aTDgbkfkcPYrxTVWbLUNUX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2500.6
+        "heat": 2935.63
       },
       {
         "id": 341535,
@@ -1081,7 +1081,7 @@
         "backdropPath": "/5rVJvrYDFKNekafcbujAknOocsG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2212.87
+        "heat": 2632.01
       },
       {
         "id": 331649,
@@ -1096,7 +1096,7 @@
         "backdropPath": "/rEC1GNGPobyBEHh6ZGpK8DeAtUS.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2032.28
+        "heat": 2387.11
       }
     ],
     "tencent": [
@@ -1113,7 +1113,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 5995.48
+        "heat": 7141.1
       },
       {
         "id": 257161,
@@ -1128,7 +1128,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 4749.33
+        "heat": 5640.77
       },
       {
         "id": 309015,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3762.29
+        "heat": 4428.68
       },
       {
         "id": 106621,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2964.33
+        "heat": 3471.49
       },
       {
         "id": 103147,
@@ -1173,7 +1173,7 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2456.35
+        "heat": 2865.62
       },
       {
         "id": 296202,
@@ -1188,7 +1188,7 @@
         "backdropPath": "/8KjVA97182D6RF1cDl6bE6o7zAz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1737.28
+        "heat": 2020.5
       }
     ],
     "mgtv": [
@@ -1205,7 +1205,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5358.78
+        "heat": 6358.14
       },
       {
         "id": 338938,
@@ -1220,7 +1220,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4760.81
+        "heat": 5422.87
       },
       {
         "id": 326406,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3838.44
+        "heat": 4693.74
       },
       {
         "id": 344323,
@@ -1244,13 +1244,13 @@
         "description": "湖南卫视、芒果TV联合推出的熟人社交轻喜剧旅综，由马思纯、李沁、张晚意三位「花少姐弟」限时组队出发，是国内首档「P人」旅行图鉴。节目延续花少自驾公路质感，没有固定行程，开启一场真正的随机旅行；途中以「游戏决定谁出钱」作为串接旅行的玩法，看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中完成一场说走就走的真实旅行。2026年12月4日起每周五22:00在湖南卫视播出。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 2.7811,
+        "popularity": 2.8447,
         "releaseDate": "2026-12-04",
         "posterPath": "/wDw3qkO0CEHWxaKmBLYathIKtsF.jpg",
         "backdropPath": "/rPqhgq9im3TjHR4ccwC9Ifg107D.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3400.69
+        "heat": 3927.65
       },
       {
         "id": 345379,
@@ -1259,13 +1259,13 @@
         "description": "八位性格迥异的青年化身“宝藏猎人”，每人持有一张不可交易、不可摧毁的“单程车票”。他们在主游戏与一对一挑战中展开实景策略博弈，在竞争、合作与取舍中考验信任、规则意识与互助精神。",
         "rating": 10,
         "voteCount": 1,
-        "popularity": 0.326,
+        "popularity": 0.3829,
         "releaseDate": "2026-12-09",
         "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2793.08
+        "heat": 3019.06
       },
       {
         "id": 339002,
@@ -1280,7 +1280,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2145.2
+        "heat": 2525.21
       }
     ]
   }
