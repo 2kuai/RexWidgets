@@ -464,6 +464,32 @@ async function updateCinema() {
     throw new Error('All movie categories failed to update.');
   }
 
+  // 零点过渡保护：上映日影片会先从 coming_soon 消失、又还没进
+  // in_theaters（如复仇者联盟5），两边都查不到。上一版待映里消失、
+  // 且上映日在近两天到明天之间的，视为刚上映，补进正在热映最前面；
+  // 中午数据正常后整表替换，不会残留。日期用上海时区，容忍 TMDB
+  // 全球上映日与大陆上映日差一两天。
+  const shanghaiToday = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit'
+  }).format(new Date());
+  const shiftDate = (dateText, days) => {
+    const date = new Date(`${dateText}T00:00:00Z`);
+    date.setUTCDate(date.getUTCDate() + days);
+    return date.toISOString().slice(0, 10);
+  };
+  const currentIds = new Set(
+    [...(data.now_playing || []), ...(data.coming_soon || [])].map(item => item.id)
+  );
+  const transitioned = (Array.isArray(previous?.coming_soon) ? previous.coming_soon : [])
+    .filter(item => !currentIds.has(item.id)
+      && item.releaseDate
+      && item.releaseDate >= shiftDate(shanghaiToday, -2)
+      && item.releaseDate <= shiftDate(shanghaiToday, 1));
+  if (transitioned.length > 0) {
+    console.warn(`零点过渡：${transitioned.map(item => item.title).join('、')} 已从待映消失但未进热映，补进正在热映`);
+    data.now_playing = [...transitioned, ...(data.now_playing || [])];
+  }
+
   writeValidatedJson(CINEMA_DATA_FILE, data, {
     label: 'Douban movie lists',
     requiredCollections: MOVIE_CATEGORIES.map(c => [c.key])
