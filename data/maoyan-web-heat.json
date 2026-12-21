@@ -1,22 +1,7 @@
 {
-  "last_updated": "2026-12-22T05:47:37.812+08:00",
+  "last_updated": "2026-12-22T06:47:31.535+08:00",
   "tv": {
     "all": [
-      {
-        "id": 304083,
-        "type": "tmdb",
-        "title": "此刻的生活",
-        "description": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
-        "rating": 6.7,
-        "voteCount": 3,
-        "popularity": 29.8893,
-        "releaseDate": "2026-12-03",
-        "posterPath": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
-        "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 2248.06
-      },
       {
         "id": 284200,
         "type": "tmdb",
@@ -30,7 +15,7 @@
         "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2072.32
+        "heat": 2339.79
       },
       {
         "id": 279405,
@@ -45,7 +30,22 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 1901.18
+        "heat": 2120.29
+      },
+      {
+        "id": 304083,
+        "type": "tmdb",
+        "title": "此刻的生活",
+        "description": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
+        "rating": 6.7,
+        "voteCount": 3,
+        "popularity": 29.8893,
+        "releaseDate": "2026-12-03",
+        "posterPath": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
+        "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 1950.45
       },
       {
         "id": 310818,
@@ -60,7 +60,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1748.49
+        "heat": 1796.6
       },
       {
         "id": 254364,
@@ -75,7 +75,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 1588.21
+        "heat": 1654.82
       },
       {
         "id": 274660,
@@ -90,52 +90,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 1457.12
-      },
-      {
-        "id": 203483,
-        "type": "tmdb",
-        "title": "两京十五日",
-        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
-        "rating": 6.9,
-        "voteCount": 11,
-        "popularity": 43.948,
-        "releaseDate": "2026-11-20",
-        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,动作冒险",
-        "heat": 1314.24
-      },
-      {
-        "id": 254480,
-        "type": "tmdb",
-        "title": "火场追凶",
-        "description": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。",
-        "rating": 8,
-        "voteCount": 1,
-        "popularity": 8.0446,
-        "releaseDate": "2026-12-11",
-        "posterPath": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
-        "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,悬疑",
-        "heat": 1195.78
-      },
-      {
-        "id": 300451,
-        "type": "tmdb",
-        "title": "疾风劲草",
-        "description": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
-        "rating": 6.8,
-        "voteCount": 4,
-        "popularity": 11.5701,
-        "releaseDate": "2026-12-04",
-        "posterPath": "/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
-        "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
-        "mediaType": "tv",
-        "genreTitle": "悬疑,剧情",
-        "heat": 1103.3
+        "heat": 1513.69
       },
       {
         "id": 233970,
@@ -150,7 +105,52 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1014.86
+        "heat": 1349.35
+      },
+      {
+        "id": 300451,
+        "type": "tmdb",
+        "title": "疾风劲草",
+        "description": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
+        "rating": 6.8,
+        "voteCount": 4,
+        "popularity": 11.5701,
+        "releaseDate": "2026-12-04",
+        "posterPath": "/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
+        "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
+        "mediaType": "tv",
+        "genreTitle": "悬疑,剧情",
+        "heat": 1244.35
+      },
+      {
+        "id": 254480,
+        "type": "tmdb",
+        "title": "火场追凶",
+        "description": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。",
+        "rating": 8,
+        "voteCount": 1,
+        "popularity": 8.0446,
+        "releaseDate": "2026-12-11",
+        "posterPath": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
+        "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,悬疑",
+        "heat": 1147.32
+      },
+      {
+        "id": 203483,
+        "type": "tmdb",
+        "title": "两京十五日",
+        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
+        "rating": 6.9,
+        "voteCount": 11,
+        "popularity": 43.948,
+        "releaseDate": "2026-11-20",
+        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,动作冒险",
+        "heat": 1057.93
       }
     ],
     "youku": [
@@ -167,22 +167,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2191.3
-      },
-      {
-        "id": 254480,
-        "type": "tmdb",
-        "title": "火场追凶",
-        "description": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。",
-        "rating": 8,
-        "voteCount": 1,
-        "popularity": 8.0446,
-        "releaseDate": "2026-12-11",
-        "posterPath": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
-        "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,悬疑",
-        "heat": 1937.94
+        "heat": 2283.2
       },
       {
         "id": 300451,
@@ -197,7 +182,22 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 1788.08
+        "heat": 2016.67
+      },
+      {
+        "id": 254480,
+        "type": "tmdb",
+        "title": "火场追凶",
+        "description": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。",
+        "rating": 8,
+        "voteCount": 1,
+        "popularity": 8.0446,
+        "releaseDate": "2026-12-11",
+        "posterPath": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
+        "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,悬疑",
+        "heat": 1859.41
       },
       {
         "id": 300146,
@@ -212,7 +212,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1578.56
+        "heat": 1641.18
       },
       {
         "id": 279155,
@@ -227,7 +227,7 @@
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1448.09
+        "heat": 1510.07
       },
       {
         "id": 292044,
@@ -242,7 +242,7 @@
         "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1328.29
+        "heat": 1380.71
       },
       {
         "id": 261315,
@@ -257,7 +257,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1202.56
+        "heat": 1248.82
       },
       {
         "id": 299952,
@@ -272,7 +272,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1080.57
+        "heat": 1121.56
       },
       {
         "id": 297982,
@@ -287,7 +287,7 @@
         "backdropPath": "/o91jmFILQk1UAqPbpEjT3D3OxoO.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 971.08
+        "heat": 1006.59
       },
       {
         "id": 294990,
@@ -302,7 +302,7 @@
         "backdropPath": "/k3aKIWf48yCKnbCjk2b2Tea32Vk.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 892.31
+        "heat": 924.81
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2233.16
+        "heat": 2297.97
       },
       {
         "id": 310818,
@@ -334,22 +334,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2053.8
-      },
-      {
-        "id": 203483,
-        "type": "tmdb",
-        "title": "两京十五日",
-        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
-        "rating": 6.9,
-        "voteCount": 11,
-        "popularity": 43.948,
-        "releaseDate": "2026-11-20",
-        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,动作冒险",
-        "heat": 1813.29
+        "heat": 2110.32
       },
       {
         "id": 233970,
@@ -364,7 +349,22 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1644.74
+        "heat": 1861.74
+      },
+      {
+        "id": 203483,
+        "type": "tmdb",
+        "title": "两京十五日",
+        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
+        "rating": 6.9,
+        "voteCount": 11,
+        "popularity": 43.948,
+        "releaseDate": "2026-11-20",
+        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,动作冒险",
+        "heat": 1714.54
       },
       {
         "id": 339341,
@@ -379,7 +379,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 1479.51
+        "heat": 1540.3
       },
       {
         "id": 297253,
@@ -394,7 +394,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 1352.44
+        "heat": 1415.58
       },
       {
         "id": 285625,
@@ -409,22 +409,7 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1247.32
-      },
-      {
-        "id": 289078,
-        "type": "tmdb",
-        "title": "我不是大师",
-        "description": "上官诚明全家惨遭天相派设局灭门，他化名潜伏，以牙还牙，以眼还眼，联手身陷泥淖却势要逆天改命的江飞燕，用连环骗局反噬仇敌，一路揭露骗术黑幕，最终瓦解天相派，解救受控者，惩恶扬善终彰善念。\n\n改编自易之小说《我是个算命先生》。",
-        "rating": 5.7,
-        "voteCount": 10,
-        "popularity": 6.2718,
-        "releaseDate": "2026-09-24",
-        "posterPath": "/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
-        "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,悬疑",
-        "heat": 1139.12
+        "heat": 1292.89
       },
       {
         "id": 279592,
@@ -439,7 +424,7 @@
         "backdropPath": "/whUrexbr9RGM2F7sE6nBbivpcU5.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1042.94
+        "heat": 1174.83
       },
       {
         "id": 289080,
@@ -454,129 +439,7 @@
         "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 956.18
-      }
-    ],
-    "tencent": [
-      {
-        "id": 304083,
-        "type": "tmdb",
-        "title": "此刻的生活",
-        "description": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
-        "rating": 6.7,
-        "voteCount": 3,
-        "popularity": 29.8893,
-        "releaseDate": "2026-12-03",
-        "posterPath": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
-        "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 2248.18
-      },
-      {
-        "id": 284200,
-        "type": "tmdb",
-        "title": "新聊斋",
-        "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
-        "rating": 7.6,
-        "voteCount": 5,
-        "popularity": 28.8753,
-        "releaseDate": "2026-12-16",
-        "posterPath": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-        "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,科幻奇幻",
-        "heat": 2072.43
-      },
-      {
-        "id": 274660,
-        "type": "tmdb",
-        "title": "古乐风华录",
-        "description": "混沌初开，乾坤始尊，羽商国培养了精于音律之法的乐师，孕育出化于乐器的乐灵。而有一群叛逆的乐灵出逃羽商国，建立了专属于乐灵的司幽国。双方围绕神谱风华录鏖战多年，势同水火。多年过去，虎落平阳的最强乐师越央央与卧底乐灵少熠这对相爱相杀的宿敌因缘际会，他们在机智互斗中，各持立场与目的，共同踏上集齐圣乐灵、重启神谱风华录的热血之旅。他们经历重重挑战，阅遍世间真情，集结肝胆相照的伙伴，终于寻得真我，却也卷入了阴谋的旋涡……",
-        "rating": 6,
-        "voteCount": 5,
-        "popularity": 25.9947,
-        "releaseDate": "2026-11-29",
-        "posterPath": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
-        "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,科幻奇幻",
-        "heat": 1855.08
-      },
-      {
-        "id": 282326,
-        "type": "tmdb",
-        "title": "兰香如故",
-        "description": "大学士府长孙女沈嘉兰（谭松韵饰）与吏部尚书林昭祥（侯长荣饰）的长孙林锦岐（刘学义饰）订下婚约，然而朝堂风云突变，祖父沈大学士沈其翰（章申饰）被判谋逆之罪，沈家惨遭灭门。林家为自保与沈家退婚，另与御前新贵赵家结亲。沈嘉兰母亲崔氏（柯蓝饰）曾接济过的林家家奴许万全（陈创饰）、薛桂花（郭柯宇饰）夫妇用刚病亡的女儿许兰香替下嘉兰。嘉兰从此顶着许兰香的身份，成为林府的一名三等丫鬟。在艰难的境遇中，兰香没有向命运低头，始终为自己和家人的幸福生活努力着，反抗一切不公与压迫。最终，兰香凭借自己的善良与聪慧，突破阶级身份的束缚，赢得林锦岐倾心的同时也获得了林家上下的信服与尊重，成为林家的当家人，将命运牢牢掌控在自己的手中，为沈家洗刷冤屈、讨回公道。",
-        "rating": 7.618,
-        "voteCount": 17,
-        "popularity": 13.9151,
-        "releaseDate": "2026-09-11",
-        "posterPath": "/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg",
-        "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,家庭",
-        "heat": 1632.54
-      },
-      {
-        "id": 294498,
-        "type": "tmdb",
-        "title": "多喜一家人",
-        "description": "2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇，同时五对子女也开始审视赛家的代际关系，各自直面自己的人生困境。最终，赛家人逐渐懂得，有平等尊严的地方才是家，家人之间的相聚团圆才叫爱。",
-        "rating": 8.5,
-        "voteCount": 2,
-        "popularity": 7.2719,
-        "releaseDate": "2026-11-16",
-        "posterPath": "/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
-        "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,家庭",
-        "heat": 1504.86
-      },
-      {
-        "id": 286171,
-        "type": "tmdb",
-        "title": "尚公主",
-        "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
-        "rating": 6.85,
-        "voteCount": 10,
-        "popularity": 7.4979,
-        "releaseDate": "2026-10-23",
-        "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
-        "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 1371.41
-      },
-      {
-        "id": 339341,
-        "type": "tmdb",
-        "title": "风生水起",
-        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
-        "rating": 9,
-        "voteCount": 1,
-        "popularity": 5.4961,
-        "releaseDate": "2026-11-27",
-        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
-        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
-        "mediaType": "tv",
-        "genreTitle": "悬疑",
-        "heat": 1259.62
-      },
-      {
-        "id": 297253,
-        "type": "tmdb",
-        "title": "伟大的长征",
-        "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
-        "rating": 8,
-        "voteCount": 6,
-        "popularity": 6.8086,
-        "releaseDate": "2026-10-09",
-        "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
-        "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
-        "mediaType": "tv",
-        "genreTitle": "战争政治",
-        "heat": 1151.44
+        "heat": 1077.05
       },
       {
         "id": 289078,
@@ -591,7 +454,129 @@
         "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 1051.09
+        "heat": 987.23
+      }
+    ],
+    "tencent": [
+      {
+        "id": 284200,
+        "type": "tmdb",
+        "title": "新聊斋",
+        "description": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
+        "rating": 7.6,
+        "voteCount": 5,
+        "popularity": 28.8753,
+        "releaseDate": "2026-12-16",
+        "posterPath": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+        "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,科幻奇幻",
+        "heat": 2339.79
+      },
+      {
+        "id": 304083,
+        "type": "tmdb",
+        "title": "此刻的生活",
+        "description": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
+        "rating": 6.7,
+        "voteCount": 3,
+        "popularity": 29.8893,
+        "releaseDate": "2026-12-03",
+        "posterPath": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
+        "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 2113.9
+      },
+      {
+        "id": 274660,
+        "type": "tmdb",
+        "title": "古乐风华录",
+        "description": "混沌初开，乾坤始尊，羽商国培养了精于音律之法的乐师，孕育出化于乐器的乐灵。而有一群叛逆的乐灵出逃羽商国，建立了专属于乐灵的司幽国。双方围绕神谱风华录鏖战多年，势同水火。多年过去，虎落平阳的最强乐师越央央与卧底乐灵少熠这对相爱相杀的宿敌因缘际会，他们在机智互斗中，各持立场与目的，共同踏上集齐圣乐灵、重启神谱风华录的热血之旅。他们经历重重挑战，阅遍世间真情，集结肝胆相照的伙伴，终于寻得真我，却也卷入了阴谋的旋涡……",
+        "rating": 6,
+        "voteCount": 5,
+        "popularity": 25.9947,
+        "releaseDate": "2026-11-29",
+        "posterPath": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
+        "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,科幻奇幻",
+        "heat": 1927.01
+      },
+      {
+        "id": 282326,
+        "type": "tmdb",
+        "title": "兰香如故",
+        "description": "大学士府长孙女沈嘉兰（谭松韵饰）与吏部尚书林昭祥（侯长荣饰）的长孙林锦岐（刘学义饰）订下婚约，然而朝堂风云突变，祖父沈大学士沈其翰（章申饰）被判谋逆之罪，沈家惨遭灭门。林家为自保与沈家退婚，另与御前新贵赵家结亲。沈嘉兰母亲崔氏（柯蓝饰）曾接济过的林家家奴许万全（陈创饰）、薛桂花（郭柯宇饰）夫妇用刚病亡的女儿许兰香替下嘉兰。嘉兰从此顶着许兰香的身份，成为林府的一名三等丫鬟。在艰难的境遇中，兰香没有向命运低头，始终为自己和家人的幸福生活努力着，反抗一切不公与压迫。最终，兰香凭借自己的善良与聪慧，突破阶级身份的束缚，赢得林锦岐倾心的同时也获得了林家上下的信服与尊重，成为林家的当家人，将命运牢牢掌控在自己的手中，为沈家洗刷冤屈、讨回公道。",
+        "rating": 7.618,
+        "voteCount": 17,
+        "popularity": 13.9151,
+        "releaseDate": "2026-09-11",
+        "posterPath": "/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg",
+        "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,家庭",
+        "heat": 1700.08
+      },
+      {
+        "id": 294498,
+        "type": "tmdb",
+        "title": "多喜一家人",
+        "description": "2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇，同时五对子女也开始审视赛家的代际关系，各自直面自己的人生困境。最终，赛家人逐渐懂得，有平等尊严的地方才是家，家人之间的相聚团圆才叫爱。",
+        "rating": 8.5,
+        "voteCount": 2,
+        "popularity": 7.2719,
+        "releaseDate": "2026-11-16",
+        "posterPath": "/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
+        "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,家庭",
+        "heat": 1568.41
+      },
+      {
+        "id": 286171,
+        "type": "tmdb",
+        "title": "尚公主",
+        "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
+        "rating": 6.85,
+        "voteCount": 10,
+        "popularity": 7.4979,
+        "releaseDate": "2026-10-23",
+        "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
+        "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 1426.74
+      },
+      {
+        "id": 339341,
+        "type": "tmdb",
+        "title": "风生水起",
+        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
+        "rating": 9,
+        "voteCount": 1,
+        "popularity": 5.4961,
+        "releaseDate": "2026-11-27",
+        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
+        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
+        "mediaType": "tv",
+        "genreTitle": "悬疑",
+        "heat": 1311.32
+      },
+      {
+        "id": 297253,
+        "type": "tmdb",
+        "title": "伟大的长征",
+        "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
+        "rating": 8,
+        "voteCount": 6,
+        "popularity": 6.8086,
+        "releaseDate": "2026-10-09",
+        "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
+        "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
+        "mediaType": "tv",
+        "genreTitle": "战争政治",
+        "heat": 1205.14
       },
       {
         "id": 279923,
@@ -606,7 +591,22 @@
         "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,犯罪",
-        "heat": 965.45
+        "heat": 1086.9
+      },
+      {
+        "id": 275297,
+        "type": "tmdb",
+        "title": "走马上任",
+        "description": "该剧讲述了在民国时期，本是兽医的王老五意外成为伏虎县县长，上任后状况不断一路披荆斩棘的荒诞诙谐故事。剧中以小人物为主角，向观众展现了在民国时期小人物铸就的大时代。",
+        "rating": 7.4,
+        "voteCount": 6,
+        "popularity": 4.0865,
+        "releaseDate": "2026-11-02",
+        "posterPath": "/6CT609w00EyrcUSZ4XFNfZJx19K.jpg",
+        "backdropPath": "/rnv1xmBVexTmObJXWb0NuVsg4y9.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,喜剧",
+        "heat": 1001.99
       }
     ],
     "mgtv": [
@@ -623,7 +623,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2179.01
+        "heat": 2263.5
       },
       {
         "id": 304452,
@@ -638,7 +638,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1783.38
+        "heat": 1849.29
       },
       {
         "id": 307853,
@@ -653,7 +653,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1632.29
+        "heat": 1692.94
       },
       {
         "id": 335024,
@@ -668,22 +668,7 @@
         "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1502.41
-      },
-      {
-        "id": 287994,
-        "type": "tmdb",
-        "title": "法医秦明之龙番往事",
-        "description": "“磕头机”上的亡魂、被恶犬分尸的男子、凶狠啃噬的鼠群……一张二十年前的油田工人合照成为惊悚的死亡预告。而照片上男人们的孩子们，一群共同长大的油田子弟，却被照片将命运紧紧纠缠，是偶然？是“天谴”？还是一场处心积虑的谋杀？法医秦明这次又该如何刺破迷雾？",
-        "rating": 8,
-        "voteCount": 1,
-        "popularity": 4.5194,
-        "releaseDate": "2026-09-22",
-        "posterPath": "/y862upNdtW5zu4VT6d0PQxJv5ov.jpg",
-        "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
-        "mediaType": "tv",
-        "genreTitle": "犯罪,悬疑",
-        "heat": 1346.92
+        "heat": 1561.99
       },
       {
         "id": 318349,
@@ -698,7 +683,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1242.02
+        "heat": 1397.86
       },
       {
         "id": 335739,
@@ -713,7 +698,22 @@
         "backdropPath": "/12BF9z7CRTtA2GDNoPt2tuXti7j.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1127.06
+        "heat": 1265.86
+      },
+      {
+        "id": 287994,
+        "type": "tmdb",
+        "title": "法医秦明之龙番往事",
+        "description": "“磕头机”上的亡魂、被恶犬分尸的男子、凶狠啃噬的鼠群……一张二十年前的油田工人合照成为惊悚的死亡预告。而照片上男人们的孩子们，一群共同长大的油田子弟，却被照片将命运紧紧纠缠，是偶然？是“天谴”？还是一场处心积虑的谋杀？法医秦明这次又该如何刺破迷雾？",
+        "rating": 8,
+        "voteCount": 1,
+        "popularity": 4.5194,
+        "releaseDate": "2026-09-22",
+        "posterPath": "/y862upNdtW5zu4VT6d0PQxJv5ov.jpg",
+        "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
+        "mediaType": "tv",
+        "genreTitle": "犯罪,悬疑",
+        "heat": 1159.6
       },
       {
         "id": 286988,
@@ -728,7 +728,7 @@
         "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 1024.36
+        "heat": 1060.44
       },
       {
         "id": 295599,
@@ -743,7 +743,7 @@
         "backdropPath": "/qKGSZaLLbfCaoTbE88oOwdAsTm8.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 888.83
+        "heat": 917.67
       },
       {
         "id": 336207,
@@ -758,27 +758,12 @@
         "backdropPath": "/eb3db3jCfQKCbAjuiWhCai2aMg7.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 798.6
+        "heat": 825.44
       }
     ]
   },
   "variety": {
     "all": [
-      {
-        "id": 231620,
-        "type": "tmdb",
-        "title": "现在就出发",
-        "description": "《现在就出发》是由腾讯视频出品，一生向扬联合出品出的户外真人秀 。节目一方面为观众展现了祖国引人入胜的山河风光、自然美景，另一方面展现出嘉宾们与大自然相处的生活观，带领观众一起逃离都市水泥森林，打造秘境里的充电之旅。",
-        "rating": 6.7,
-        "voteCount": 7,
-        "popularity": 67.4394,
-        "releaseDate": "2023-08-13",
-        "posterPath": "/dtW4geMnFX2YCx6n3Ao0LkR14Hu.jpg",
-        "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀,喜剧",
-        "heat": 2296.39
-      },
       {
         "id": 342259,
         "type": "tmdb",
@@ -792,7 +777,22 @@
         "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2107.74
+        "heat": 2403.29
+      },
+      {
+        "id": 231620,
+        "type": "tmdb",
+        "title": "现在就出发",
+        "description": "《现在就出发》是由腾讯视频出品，一生向扬联合出品出的户外真人秀 。节目一方面为观众展现了祖国引人入胜的山河风光、自然美景，另一方面展现出嘉宾们与大自然相处的生活观，带领观众一起逃离都市水泥森林，打造秘境里的充电之旅。",
+        "rating": 6.7,
+        "voteCount": 7,
+        "popularity": 67.4394,
+        "releaseDate": "2023-08-13",
+        "posterPath": "/dtW4geMnFX2YCx6n3Ao0LkR14Hu.jpg",
+        "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀,喜剧",
+        "heat": 2213.98
       },
       {
         "id": 338938,
@@ -807,7 +807,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1772.81
+        "heat": 1851.33
       },
       {
         "id": 257161,
@@ -822,7 +822,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 1613.54
+        "heat": 1684.76
       },
       {
         "id": 309100,
@@ -837,7 +837,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1462.34
+        "heat": 1525.84
       },
       {
         "id": 301355,
@@ -852,7 +852,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1194.38
+        "heat": 1147.9
       },
       {
         "id": 309015,
@@ -867,7 +867,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 996.38
+        "heat": 1037.29
       }
     ],
     "youku": [
@@ -884,7 +884,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1935.68
+        "heat": 2016.25
       },
       {
         "id": 341991,
@@ -899,7 +899,7 @@
         "backdropPath": "/91TQOsIF532X571wr9WsnBFxYoX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1642.98
+        "heat": 1705.95
       },
       {
         "id": 342697,
@@ -914,7 +914,7 @@
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1479.51
+        "heat": 1534.72
       },
       {
         "id": 339557,
@@ -929,7 +929,7 @@
         "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1363.29
+        "heat": 1414.07
       },
       {
         "id": 337555,
@@ -944,7 +944,7 @@
         "backdropPath": "/2aEVE1CH6TNdE5Om2xyhozvXCpK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,纪录片",
-        "heat": 1242.27
+        "heat": 1287.89
       },
       {
         "id": 306845,
@@ -959,7 +959,7 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1139.83
+        "heat": 1181.49
       },
       {
         "id": 341242,
@@ -974,7 +974,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 999.93
+        "heat": 1034.19
       },
       {
         "id": 297509,
@@ -989,7 +989,7 @@
         "backdropPath": "/9kejOOsiuaIlXHTebKIgadlFhSZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 769.09
+        "heat": 791.71
       }
     ],
     "iqiyi": [
@@ -1006,7 +1006,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2017.64
+        "heat": 2105.24
       },
       {
         "id": 255818,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1401.72
+        "heat": 1455.5
       },
       {
         "id": 299000,
@@ -1036,7 +1036,7 @@
         "backdropPath": "/7hfb8aTDgbkfkcPYrxTVWbLUNUX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1271.67
+        "heat": 1319.65
       },
       {
         "id": 300268,
@@ -1051,7 +1051,7 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1164.56
+        "heat": 1208.11
       },
       {
         "id": 329671,
@@ -1066,7 +1066,7 @@
         "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
         "mediaType": "tv",
         "genreTitle": "脱口秀",
-        "heat": 1072.1
+        "heat": 1112.19
       },
       {
         "id": 87150,
@@ -1081,7 +1081,7 @@
         "backdropPath": "/efbnA9CJSx1Y5KCWrdest8oeqQZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 964.04
+        "heat": 999.05
       },
       {
         "id": 331649,
@@ -1096,7 +1096,7 @@
         "backdropPath": "/rEC1GNGPobyBEHh6ZGpK8DeAtUS.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 873.05
+        "heat": 904.16
       }
     ],
     "tencent": [
@@ -1113,7 +1113,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2296.47
+        "heat": 2399.51
       },
       {
         "id": 257161,
@@ -1128,7 +1128,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 1895.36
+        "heat": 1978.95
       },
       {
         "id": 309015,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1489.98
+        "heat": 1551.12
       },
       {
         "id": 106621,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1278.81
+        "heat": 1328.65
       },
       {
         "id": 103147,
@@ -1173,7 +1173,7 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1090.21
+        "heat": 1128.23
       },
       {
         "id": 296202,
@@ -1188,7 +1188,7 @@
         "backdropPath": "/8KjVA97182D6RF1cDl6bE6o7zAz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 808.95
+        "heat": 834.21
       }
     ],
     "mgtv": [
@@ -1205,7 +1205,7 @@
         "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2284.46
+        "heat": 2403.55
       },
       {
         "id": 338938,
@@ -1220,7 +1220,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2082.44
+        "heat": 2174.8
       },
       {
         "id": 344323,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/rPqhgq9im3TjHR4ccwC9Ifg107D.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1709.87
+        "heat": 1788.09
       },
       {
         "id": 326406,
@@ -1250,7 +1250,7 @@
         "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1411.2
+        "heat": 1482
       },
       {
         "id": 135286,
@@ -1265,7 +1265,7 @@
         "backdropPath": "/epWsNjvB0GJp2YxwA1uQ9PSVMPl.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 1272.12
+        "heat": 1324.3
       },
       {
         "id": 345379,
@@ -1280,7 +1280,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1074.25
+        "heat": 1114.7
       },
       {
         "id": 279084,
@@ -1295,7 +1295,7 @@
         "backdropPath": "/nAZ4cDP3sazadKMFzTTAiMVrtFF.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 913.81
+        "heat": 948.31
       }
     ]
   }
