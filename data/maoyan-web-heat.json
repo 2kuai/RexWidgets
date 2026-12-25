@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:46:46.905+08:00",
+  "last_updated": "2026-12-25T18:47:44.186+08:00",
   "tv": {
     "all": [
       {
@@ -15,7 +15,7 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 6552.37
+        "heat": 6939.68
       },
       {
         "id": 294484,
@@ -30,7 +30,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 5980.2
+        "heat": 6327.18
       },
       {
         "id": 284200,
@@ -45,7 +45,7 @@
         "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5506.65
+        "heat": 5814.41
       },
       {
         "id": 279405,
@@ -60,7 +60,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 5041.95
+        "heat": 5325.6
       },
       {
         "id": 310818,
@@ -75,7 +75,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4520.54
+        "heat": 4764.64
       },
       {
         "id": 274660,
@@ -90,7 +90,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 4118.12
+        "heat": 4341.78
       },
       {
         "id": 304083,
@@ -105,7 +105,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3786.15
+        "heat": 3988.37
       },
       {
         "id": 254364,
@@ -120,7 +120,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 3445.38
+        "heat": 3622.47
       },
       {
         "id": 233970,
@@ -135,22 +135,22 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3102.82
+        "heat": 3270.02
       },
       {
-        "id": 254480,
+        "id": 203483,
         "type": "tmdb",
-        "title": "火场追凶",
-        "description": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。",
-        "rating": 8,
-        "voteCount": 1,
-        "popularity": 12.8251,
-        "releaseDate": "2026-12-11",
-        "posterPath": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
-        "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
+        "title": "两京十五日",
+        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
+        "rating": 6.692,
+        "voteCount": 13,
+        "popularity": 24.4591,
+        "releaseDate": "2026-11-20",
+        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
-        "genreTitle": "剧情,悬疑",
-        "heat": 2820.57
+        "genreTitle": "剧情,动作冒险",
+        "heat": 2968.09
       }
     ],
     "youku": [
@@ -167,7 +167,7 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 6552.37
+        "heat": 6939.68
       },
       {
         "id": 254364,
@@ -182,7 +182,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 5583.78
+        "heat": 5870.78
       },
       {
         "id": 254480,
@@ -197,7 +197,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 4954.24
+        "heat": 5209.62
       },
       {
         "id": 300451,
@@ -212,7 +212,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 4566.95
+        "heat": 4804.1
       },
       {
         "id": 300146,
@@ -227,7 +227,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3964.65
+        "heat": 4170.03
       },
       {
         "id": 279155,
@@ -236,13 +236,13 @@
         "description": "1994年，春江市税务稽查欧阳煦、刑警严平安与寻妻的周海洋，因一桩假发票案相识。时代浪潮之下，三人境遇迴异，命运逐渐分化。多年后，谷雨行动让他们再度相逢，昔日兄弟已然站在对立面。欧阳煦直面以周海洋为首骗税团伙及其背后保护伞，在情与法理之间艰难抉择。从一张发票入手，撕开贪欲面纱，最终清除罪恶，守护正义。",
         "rating": 7.2,
         "voteCount": 4,
-        "popularity": 6.742,
+        "popularity": 7.076,
         "releaseDate": "2026-11-05",
         "posterPath": "/tIPP497RKNKxbBATEziGHjciS35.jpg",
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑,犯罪",
-        "heat": 3648.69
+        "heat": 3830.19
       },
       {
         "id": 292044,
@@ -257,7 +257,7 @@
         "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3291.17
+        "heat": 3461.99
       },
       {
         "id": 346519,
@@ -272,7 +272,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 2910.8
+        "heat": 3065.3
       },
       {
         "id": 261315,
@@ -287,7 +287,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2652.5
+        "heat": 2799.02
       },
       {
         "id": 299952,
@@ -302,7 +302,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2431.58
+        "heat": 2549.98
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 6418.65
+        "heat": 6780.12
       },
       {
         "id": 310818,
@@ -334,7 +334,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5754.87
+        "heat": 6065.94
       },
       {
         "id": 233970,
@@ -349,7 +349,7 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5028.61
+        "heat": 5299.86
       },
       {
         "id": 203483,
@@ -364,22 +364,7 @@
         "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,动作冒险",
-        "heat": 4564.14
-      },
-      {
-        "id": 339341,
-        "type": "tmdb",
-        "title": "风生水起",
-        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
-        "rating": 9,
-        "voteCount": 1,
-        "popularity": 5.1607,
-        "releaseDate": "2026-11-27",
-        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
-        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
-        "mediaType": "tv",
-        "genreTitle": "悬疑",
-        "heat": 4055.58
+        "heat": 4810.5
       },
       {
         "id": 297253,
@@ -394,7 +379,22 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 3737.3
+        "heat": 4273.78
+      },
+      {
+        "id": 339341,
+        "type": "tmdb",
+        "title": "风生水起",
+        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
+        "rating": 9,
+        "voteCount": 1,
+        "popularity": 5.1607,
+        "releaseDate": "2026-11-27",
+        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
+        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
+        "mediaType": "tv",
+        "genreTitle": "悬疑",
+        "heat": 3936.93
       },
       {
         "id": 285625,
@@ -409,7 +409,7 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3133.58
+        "heat": 3303.54
       },
       {
         "id": 289080,
@@ -424,7 +424,7 @@
         "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2857.04
+        "heat": 3010.18
       },
       {
         "id": 279592,
@@ -439,7 +439,7 @@
         "backdropPath": "/2SUrwDFCZOncTvcShIihGEknBix.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2606.79
+        "heat": 2745.66
       }
     ],
     "tencent": [
@@ -456,7 +456,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 6481.33
+        "heat": 6857.73
       },
       {
         "id": 284200,
@@ -471,7 +471,7 @@
         "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5968.1
+        "heat": 6301.99
       },
       {
         "id": 274660,
@@ -486,7 +486,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5242.57
+        "heat": 5527.59
       },
       {
         "id": 304083,
@@ -501,7 +501,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4819.96
+        "heat": 5077.66
       },
       {
         "id": 294498,
@@ -516,7 +516,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 4181.05
+        "heat": 4406.67
       },
       {
         "id": 282326,
@@ -525,43 +525,28 @@
         "description": "大学士府长孙女沈嘉兰（谭松韵饰）与吏部尚书林昭祥（侯长荣饰）的长孙林锦岐（刘学义饰）订下婚约，然而朝堂风云突变，祖父沈大学士沈其翰（章申饰）被判谋逆之罪，沈家惨遭灭门。林家为自保与沈家退婚，另与御前新贵赵家结亲。沈嘉兰母亲崔氏（柯蓝饰）曾接济过的林家家奴许万全（陈创饰）、薛桂花（郭柯宇饰）夫妇用刚病亡的女儿许兰香替下嘉兰。嘉兰从此顶着许兰香的身份，成为林府的一名三等丫鬟。在艰难的境遇中，兰香没有向命运低头，始终为自己和家人的幸福生活努力着，反抗一切不公与压迫。最终，兰香凭借自己的善良与聪慧，突破阶级身份的束缚，赢得林锦岐倾心的同时也获得了林家上下的信服与尊重，成为林家的当家人，将命运牢牢掌控在自己的手中，为沈家洗刷冤屈、讨回公道。",
         "rating": 7.618,
         "voteCount": 17,
-        "popularity": 12.5617,
+        "popularity": 12.0223,
         "releaseDate": "2026-09-11",
         "posterPath": "/kfurXRMH1ZkUoyT5HN72zLTQxzZ.jpg",
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 3848.43
+        "heat": 4051.15
       },
       {
         "id": 286171,
         "type": "tmdb",
         "title": "尚公主",
         "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
-        "rating": 6.85,
-        "voteCount": 10,
-        "popularity": 6.8115,
+        "rating": 6.591,
+        "voteCount": 11,
+        "popularity": 6.3657,
         "releaseDate": "2026-10-23",
         "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
         "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3487.96
-      },
-      {
-        "id": 339341,
-        "type": "tmdb",
-        "title": "风生水起",
-        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
-        "rating": 9,
-        "voteCount": 1,
-        "popularity": 5.1607,
-        "releaseDate": "2026-11-27",
-        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
-        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
-        "mediaType": "tv",
-        "genreTitle": "悬疑",
-        "heat": 3185.72
+        "heat": 3675.86
       },
       {
         "id": 297253,
@@ -576,7 +561,22 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 2935.71
+        "heat": 3357.12
+      },
+      {
+        "id": 339341,
+        "type": "tmdb",
+        "title": "风生水起",
+        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
+        "rating": 9,
+        "voteCount": 1,
+        "popularity": 5.1607,
+        "releaseDate": "2026-11-27",
+        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
+        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
+        "mediaType": "tv",
+        "genreTitle": "悬疑",
+        "heat": 3092.52
       },
       {
         "id": 279923,
@@ -591,7 +591,7 @@
         "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,犯罪",
-        "heat": 2649.27
+        "heat": 2791.23
       }
     ],
     "mgtv": [
@@ -608,7 +608,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 6158.66
+        "heat": 6492.81
       },
       {
         "id": 346519,
@@ -623,7 +623,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 4717.85
+        "heat": 4968.04
       },
       {
         "id": 307853,
@@ -638,7 +638,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4301.1
+        "heat": 4529.98
       },
       {
         "id": 304452,
@@ -653,7 +653,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3962.76
+        "heat": 4172.78
       },
       {
         "id": 287994,
@@ -668,7 +668,7 @@
         "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
         "mediaType": "tv",
         "genreTitle": "犯罪,悬疑",
-        "heat": 3501.43
+        "heat": 3684.84
       },
       {
         "id": 318349,
@@ -683,7 +683,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3217.98
+        "heat": 3386.03
       },
       {
         "id": 286160,
@@ -698,7 +698,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 2901.86
+        "heat": 3061.59
       },
       {
         "id": 335739,
@@ -713,7 +713,7 @@
         "backdropPath": "/12BF9z7CRTtA2GDNoPt2tuXti7j.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2606.58
+        "heat": 2763.49
       },
       {
         "id": 286988,
@@ -728,7 +728,7 @@
         "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 2362.18
+        "heat": 2483.49
       },
       {
         "id": 335024,
@@ -743,7 +743,7 @@
         "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2110.28
+        "heat": 2213.73
       }
     ]
   },
@@ -762,22 +762,22 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6746.19
+        "heat": 7125.91
       },
       {
         "id": 346330,
         "type": "tmdb",
         "title": "一年一度笑声大会",
-        "description": "一档“真人纪实+8分钟喜剧舞台公演”的原创喜剧综艺，融合相声、小品、漫才、素描喜剧等多元喜剧门类，由五位女性艺人担任喜剧队长，并邀请开心麻花喜剧主创、喜剧演员、行业头部喜剧人、线下剧场演员及民间喜剧爱好者，围绕职场、家庭、青春、市井等贴近现实的题材进行创作。",
+        "description": "一年一度笑声大会是由爱奇艺与开心麻花联合出品的原创喜剧真人秀，陈歆宇执导。节目采用“真人纪实+8分钟喜剧舞台公演”双线结构，由董璇、蒋诗萌、林依晨、谢楠、袁咏仪五位女性队长各自组建战队，与28组喜剧演员围绕职场、家庭、青春、市井等现实题材创作作品；沈腾、马丽、常远、刘震云以“砸挂团”身份坐镇观演、即兴抛梗点评。节目不设淘汰与投票，以现场笑声及AI笑容捕捉作为评选参考，作品涵盖相声、小品、漫才、素描喜剧等门类。先导片于2026年12月24日上线，正片自2026年12月25日起每周五12:00在爱奇艺独播。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 0.9359,
+        "popularity": 2.7698,
         "releaseDate": "2026-12-25",
         "posterPath": "/eCcdTJlf3mEi52FSXv3oM7xvHOd.jpg",
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6166.77
+        "heat": 6513.3
       },
       {
         "id": 257161,
@@ -786,13 +786,13 @@
         "description": "《喜人奇妙夜》是由腾讯视频、米未联合出品的一档原创新喜剧综艺，黄渤、秦昊、贾冰、高圆圆、马东、金靖、宋木子将作为观众代表，除此之外，每期还有一位神秘观众代表，陪伴大家度过一个又一个的喜剧奇妙夜晚！节目秉持“只要大声笑，烦恼都丢掉”的宗旨，喜剧小队们将围绕最具热点和最有共鸣的情绪主题演绎喜剧作品，用喜剧解构一切！",
         "rating": 6.1,
         "voteCount": 8,
-        "popularity": 44.176,
+        "popularity": 45.2761,
         "releaseDate": "2024-06-28",
         "posterPath": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 5612.76
+        "heat": 5933.65
       },
       {
         "id": 338938,
@@ -807,7 +807,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5166.88
+        "heat": 5456.41
       },
       {
         "id": 301355,
@@ -822,7 +822,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4656.51
+        "heat": 4916.33
       },
       {
         "id": 309100,
@@ -837,7 +837,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3661.77
+        "heat": 3857.68
       },
       {
         "id": 309015,
@@ -852,7 +852,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3257.62
+        "heat": 3420.35
       },
       {
         "id": 239038,
@@ -867,7 +867,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2987.48
+        "heat": 2867.84
       }
     ],
     "youku": [
@@ -884,7 +884,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6424.73
+        "heat": 6783.2
       },
       {
         "id": 337555,
@@ -899,7 +899,7 @@
         "backdropPath": "/2aEVE1CH6TNdE5Om2xyhozvXCpK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,纪录片",
-        "heat": 3969.3
+        "heat": 4175.34
       },
       {
         "id": 339557,
@@ -914,7 +914,7 @@
         "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3649.27
+        "heat": 3838.51
       },
       {
         "id": 306845,
@@ -929,7 +929,7 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3323.14
+        "heat": 3491.02
       },
       {
         "id": 100833,
@@ -944,7 +944,7 @@
         "backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2981.29
+        "heat": 3128.17
       },
       {
         "id": 341242,
@@ -959,7 +959,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2697.36
+        "heat": 2829.01
       },
       {
         "id": 342697,
@@ -974,7 +974,7 @@
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2441.62
+        "heat": 2576.28
       },
       {
         "id": 341991,
@@ -989,7 +989,7 @@
         "backdropPath": "/91TQOsIF532X571wr9WsnBFxYoX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2242.91
+        "heat": 2363.89
       }
     ],
     "iqiyi": [
@@ -997,16 +997,16 @@
         "id": 346330,
         "type": "tmdb",
         "title": "一年一度笑声大会",
-        "description": "一档“真人纪实+8分钟喜剧舞台公演”的原创喜剧综艺，融合相声、小品、漫才、素描喜剧等多元喜剧门类，由五位女性艺人担任喜剧队长，并邀请开心麻花喜剧主创、喜剧演员、行业头部喜剧人、线下剧场演员及民间喜剧爱好者，围绕职场、家庭、青春、市井等贴近现实的题材进行创作。",
+        "description": "一年一度笑声大会是由爱奇艺与开心麻花联合出品的原创喜剧真人秀，陈歆宇执导。节目采用“真人纪实+8分钟喜剧舞台公演”双线结构，由董璇、蒋诗萌、林依晨、谢楠、袁咏仪五位女性队长各自组建战队，与28组喜剧演员围绕职场、家庭、青春、市井等现实题材创作作品；沈腾、马丽、常远、刘震云以“砸挂团”身份坐镇观演、即兴抛梗点评。节目不设淘汰与投票，以现场笑声及AI笑容捕捉作为评选参考，作品涵盖相声、小品、漫才、素描喜剧等门类。先导片于2026年12月24日上线，正片自2026年12月25日起每周五12:00在爱奇艺独播。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 0.9359,
+        "popularity": 2.7698,
         "releaseDate": "2026-12-25",
         "posterPath": "/eCcdTJlf3mEi52FSXv3oM7xvHOd.jpg",
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6683.53
+        "heat": 7059.8
       },
       {
         "id": 309100,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5052.25
+        "heat": 5323.07
       },
       {
         "id": 255818,
@@ -1036,7 +1036,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3356.45
+        "heat": 3529.12
       },
       {
         "id": 329671,
@@ -1051,22 +1051,7 @@
         "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
         "mediaType": "tv",
         "genreTitle": "脱口秀",
-        "heat": 2963.92
-      },
-      {
-        "id": 299000,
-        "type": "tmdb",
-        "title": "听，谁在唱歌",
-        "description": "当草原化作大地的舞台，起伏的草浪皆为音乐沸腾；当歌声冲向天际，云朵就是最好的听众；当节目发起人于适，音乐合伙人胡海泉、莫西子诗集结采风，乐器碰撞便能产生即兴的火花。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 2.1688,
-        "releaseDate": "2025-08-24",
-        "posterPath": "/nHHk2E4qBhbL1rwQ7CuTjI4urRK.jpg",
-        "backdropPath": "/7hfb8aTDgbkfkcPYrxTVWbLUNUX.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀",
-        "heat": 2717.47
+        "heat": 3113.82
       },
       {
         "id": 300268,
@@ -1081,7 +1066,22 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2501.9
+        "heat": 2851.81
+      },
+      {
+        "id": 299000,
+        "type": "tmdb",
+        "title": "听，谁在唱歌",
+        "description": "当草原化作大地的舞台，起伏的草浪皆为音乐沸腾；当歌声冲向天际，云朵就是最好的听众；当节目发起人于适，音乐合伙人胡海泉、莫西子诗集结采风，乐器碰撞便能产生即兴的火花。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 2.1688,
+        "releaseDate": "2025-08-24",
+        "posterPath": "/nHHk2E4qBhbL1rwQ7CuTjI4urRK.jpg",
+        "backdropPath": "/7hfb8aTDgbkfkcPYrxTVWbLUNUX.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀",
+        "heat": 2618.66
       },
       {
         "id": 87150,
@@ -1096,7 +1096,7 @@
         "backdropPath": "/efbnA9CJSx1Y5KCWrdest8oeqQZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2290.32
+        "heat": 2408.17
       }
     ],
     "tencent": [
@@ -1113,7 +1113,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6746.19
+        "heat": 7126.62
       },
       {
         "id": 257161,
@@ -1122,13 +1122,13 @@
         "description": "《喜人奇妙夜》是由腾讯视频、米未联合出品的一档原创新喜剧综艺，黄渤、秦昊、贾冰、高圆圆、马东、金靖、宋木子将作为观众代表，除此之外，每期还有一位神秘观众代表，陪伴大家度过一个又一个的喜剧奇妙夜晚！节目秉持“只要大声笑，烦恼都丢掉”的宗旨，喜剧小队们将围绕最具热点和最有共鸣的情绪主题演绎喜剧作品，用喜剧解构一切！",
         "rating": 6.1,
         "voteCount": 8,
-        "popularity": 44.176,
+        "popularity": 45.2761,
         "releaseDate": "2024-06-28",
         "posterPath": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6083.11
+        "heat": 6431.57
       },
       {
         "id": 309015,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4494.63
+        "heat": 4719.51
       },
       {
         "id": 106621,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3388.21
+        "heat": 3543.96
       },
       {
         "id": 103147,
@@ -1173,7 +1173,7 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2700.16
+        "heat": 2821.38
       },
       {
         "id": 296202,
@@ -1182,13 +1182,13 @@
         "description": "会玩爱玩的明星朋友们组成地球体验团，将沿着地球的脉络，探索新鲜的地球切面。用新鲜有趣的旅行方式，探索全世界的同频快乐。",
         "rating": 8.8,
         "voteCount": 6,
-        "popularity": 12.2276,
+        "popularity": 15.1699,
         "releaseDate": "2025-07-27",
         "posterPath": "/olnV8BefOFnj3U3qcvlYdylAzDq.jpg",
         "backdropPath": "/8KjVA97182D6RF1cDl6bE6o7zAz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2074.37
+        "heat": 2171.39
       }
     ],
     "mgtv": [
@@ -1205,7 +1205,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6578.28
+        "heat": 6946.97
       },
       {
         "id": 239038,
@@ -1220,7 +1220,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5247.75
+        "heat": 5459.7
       },
       {
         "id": 224755,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4150.12
+        "heat": 4366.8
       },
       {
         "id": 323399,
@@ -1250,7 +1250,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "纪录片",
-        "heat": 3672.99
+        "heat": 3868.13
       },
       {
         "id": 344323,
@@ -1265,7 +1265,7 @@
         "backdropPath": "/rPqhgq9im3TjHR4ccwC9Ifg107D.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3380.4
+        "heat": 3557.73
       },
       {
         "id": 342699,
@@ -1280,7 +1280,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2572.67
+        "heat": 2706.55
       },
       {
         "id": 135286,
@@ -1295,7 +1295,7 @@
         "backdropPath": "/epWsNjvB0GJp2YxwA1uQ9PSVMPl.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 2338.76
+        "heat": 2461.49
       }
     ]
   }
