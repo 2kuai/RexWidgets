@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T08:46:51.675+08:00",
+  "last_updated": "2026-12-25T09:46:59.125+08:00",
   "tv": {
     "all": [
       {
@@ -15,7 +15,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 2740.22
+        "heat": 3090.79
       },
       {
         "id": 284200,
@@ -30,7 +30,7 @@
         "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2526.23
+        "heat": 2847.45
       },
       {
         "id": 279405,
@@ -45,22 +45,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2321.4
-      },
-      {
-        "id": 310818,
-        "type": "tmdb",
-        "title": "云初令",
-        "description": "前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重生归来，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。",
-        "rating": 8,
-        "voteCount": 8,
-        "popularity": 122.2698,
-        "releaseDate": "2026-12-09",
-        "posterPath": "/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
-        "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 2112.63
+        "heat": 2616.53
       },
       {
         "id": 297430,
@@ -75,7 +60,22 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1938.24
+        "heat": 2372.15
+      },
+      {
+        "id": 310818,
+        "type": "tmdb",
+        "title": "云初令",
+        "description": "前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。她拼尽全力挣脱无限命运循环，重生归来，以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。",
+        "rating": 8,
+        "voteCount": 8,
+        "popularity": 122.2698,
+        "releaseDate": "2026-12-09",
+        "posterPath": "/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
+        "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 2184.17
       },
       {
         "id": 254364,
@@ -90,7 +90,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 1778.74
+        "heat": 2001.47
       },
       {
         "id": 274660,
@@ -105,7 +105,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 1626.85
+        "heat": 1829.59
       },
       {
         "id": 304083,
@@ -120,7 +120,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1497.29
+        "heat": 1683.71
       },
       {
         "id": 254480,
@@ -135,7 +135,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 1356.68
+        "heat": 1523.71
       },
       {
         "id": 300451,
@@ -150,7 +150,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 1249.03
+        "heat": 1402.63
       }
     ],
     "youku": [
@@ -167,7 +167,7 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2674.25
+        "heat": 3019.86
       },
       {
         "id": 254364,
@@ -182,7 +182,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2454.18
+        "heat": 2761.49
       },
       {
         "id": 254480,
@@ -197,7 +197,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2198.7
+        "heat": 2469.41
       },
       {
         "id": 300451,
@@ -212,7 +212,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 2024.24
+        "heat": 2273.18
       },
       {
         "id": 346519,
@@ -227,7 +227,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 1782.86
+        "heat": 1996.94
       },
       {
         "id": 300146,
@@ -242,22 +242,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1641.04
-      },
-      {
-        "id": 292044,
-        "type": "tmdb",
-        "title": "不为人知的故事",
-        "description": "文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤终其一生都无法修复，直到遇到了一名卧底于白吉贩毒集团的缉毒警陈铭生。两人的相遇在彼此内心都掀起了波澜，但因任务折戟，陈铭生不得不从杨昭生活中消失，这段戛然而止的情感在杨昭心里留下难以磨灭的印记。一年后，另一个城市中，杨昭偶然重逢了陈铭生，他失去了一条腿，成为一名不起眼的出租车司机。杨昭再也没有放开陈铭生，在他面前打开了真正的自己，让陈铭生走进了她的世界。然而一次旅行，陈铭生暴露了自己的身份，他重返缉毒前线，并约定完成任务后两人再也不会分开。然而，当杨昭再次得到陈铭生的消息，她赶到医院，亲眼看着挣扎在生死线上的陈铭生，不知等待他们的到底是怎样的结局……",
-        "rating": 6.4,
-        "voteCount": 6,
-        "popularity": 8.4194,
-        "releaseDate": "2026-11-26",
-        "posterPath": "/1oKugvOeI1T4qtAFs737n7n5uRj.jpg",
-        "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 1484.27
+        "heat": 1836.59
       },
       {
         "id": 279155,
@@ -272,7 +257,22 @@
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑,犯罪",
-        "heat": 1367.11
+        "heat": 1661.66
+      },
+      {
+        "id": 292044,
+        "type": "tmdb",
+        "title": "不为人知的故事",
+        "description": "文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤终其一生都无法修复，直到遇到了一名卧底于白吉贩毒集团的缉毒警陈铭生。两人的相遇在彼此内心都掀起了波澜，但因任务折戟，陈铭生不得不从杨昭生活中消失，这段戛然而止的情感在杨昭心里留下难以磨灭的印记。一年后，另一个城市中，杨昭偶然重逢了陈铭生，他失去了一条腿，成为一名不起眼的出租车司机。杨昭再也没有放开陈铭生，在他面前打开了真正的自己，让陈铭生走进了她的世界。然而一次旅行，陈铭生暴露了自己的身份，他重返缉毒前线，并约定完成任务后两人再也不会分开。然而，当杨昭再次得到陈铭生的消息，她赶到医院，亲眼看着挣扎在生死线上的陈铭生，不知等待他们的到底是怎样的结局……",
+        "rating": 6.4,
+        "voteCount": 6,
+        "popularity": 8.4194,
+        "releaseDate": "2026-11-26",
+        "posterPath": "/1oKugvOeI1T4qtAFs737n7n5uRj.jpg",
+        "backdropPath": "/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 1530.31
       },
       {
         "id": 299952,
@@ -287,7 +287,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1219.58
+        "heat": 1359.15
       },
       {
         "id": 261315,
@@ -302,7 +302,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1118.53
+        "heat": 1246.18
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 2726.76
+        "heat": 3073.63
       },
       {
         "id": 310818,
@@ -334,7 +334,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2481.53
+        "heat": 2780.73
       },
       {
         "id": 233970,
@@ -349,7 +349,7 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2179.05
+        "heat": 2444.87
       },
       {
         "id": 203483,
@@ -364,7 +364,7 @@
         "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,动作冒险",
-        "heat": 1992.09
+        "heat": 2232.62
       },
       {
         "id": 346519,
@@ -379,7 +379,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 1782.86
+        "heat": 1997.06
       },
       {
         "id": 297253,
@@ -394,7 +394,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 1642.85
+        "heat": 1837.71
       },
       {
         "id": 339341,
@@ -409,7 +409,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 1508.95
+        "heat": 1688.58
       },
       {
         "id": 285625,
@@ -424,7 +424,7 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1379.82
+        "heat": 1542.01
       },
       {
         "id": 279592,
@@ -439,7 +439,7 @@
         "backdropPath": "/2SUrwDFCZOncTvcShIihGEknBix.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1158.86
+        "heat": 1294.88
       }
     ],
     "tencent": [
@@ -456,7 +456,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 2740.22
+        "heat": 3090.98
       },
       {
         "id": 284200,
@@ -471,7 +471,7 @@
         "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2526.23
+        "heat": 2847.63
       },
       {
         "id": 274660,
@@ -486,7 +486,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2244.62
+        "heat": 2524.5
       },
       {
         "id": 304083,
@@ -501,7 +501,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2065.86
+        "heat": 2323.21
       },
       {
         "id": 282326,
@@ -516,22 +516,7 @@
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 1813.65
-      },
-      {
-        "id": 286171,
-        "type": "tmdb",
-        "title": "尚公主",
-        "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
-        "rating": 6.85,
-        "voteCount": 10,
-        "popularity": 6.8115,
-        "releaseDate": "2026-10-23",
-        "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
-        "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 1648.04
+        "heat": 2033.07
       },
       {
         "id": 294498,
@@ -546,7 +531,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 1519.25
+        "heat": 1858.51
       },
       {
         "id": 346519,
@@ -561,7 +546,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 1400.47
+        "heat": 1700.18
       },
       {
         "id": 297253,
@@ -576,7 +561,22 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 1290.49
+        "heat": 1564.51
+      },
+      {
+        "id": 286171,
+        "type": "tmdb",
+        "title": "尚公主",
+        "description": "剧集讲述了不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚携手共筑清平天下的故事，在层层爽点中打造极致人设，看乱世惊涛中少年人们搅动风云，奔赴理想。",
+        "rating": 6.85,
+        "voteCount": 10,
+        "popularity": 6.8115,
+        "releaseDate": "2026-10-23",
+        "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
+        "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 1442.86
       },
       {
         "id": 339341,
@@ -591,7 +591,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 1185.3
+        "heat": 1326.41
       }
     ],
     "mgtv": [
@@ -608,7 +608,7 @@
         "backdropPath": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 2636.96
+        "heat": 2965.32
       },
       {
         "id": 346519,
@@ -623,7 +623,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 2270
+        "heat": 2542.35
       },
       {
         "id": 307853,
@@ -638,7 +638,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1946.46
+        "heat": 2165.87
       },
       {
         "id": 304452,
@@ -653,7 +653,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1794.43
+        "heat": 1997.38
       },
       {
         "id": 318349,
@@ -668,7 +668,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1576.19
+        "heat": 1754.77
       },
       {
         "id": 286160,
@@ -683,7 +683,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 1434.63
+        "heat": 1587.4
       },
       {
         "id": 335739,
@@ -698,37 +698,7 @@
         "backdropPath": "/12BF9z7CRTtA2GDNoPt2tuXti7j.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1313.21
-      },
-      {
-        "id": 286988,
-        "type": "tmdb",
-        "title": "飞到我心上",
-        "description": "阮思娴因航空公司取消飞行员培训计划而辞职学飞，三年后以优异成绩毕业并踏上机长之路。与此同时，傅明予面临公司改革的重重阻碍，两人在梦想与现实的碰撞中经历误会与挑战，逐渐走向彼此理解。\n\n本片根据翘摇小说《降落我心上》改编。",
-        "rating": 5.8,
-        "voteCount": 13,
-        "popularity": 5.0682,
-        "releaseDate": "2026-08-31",
-        "posterPath": "/vnaO6MJVrGUb0DBqFpUy3K1j0KC.jpg",
-        "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,喜剧",
-        "heat": 1201.28
-      },
-      {
-        "id": 335024,
-        "type": "tmdb",
-        "title": "黑岛监狱",
-        "description": "凌东国刑警廉明为调查边境人口失踪案，前往黑岛监狱卧底；南岭国退役特种兵文傍则因营救雅醇母女被迫入狱。两人在狱中从敌对到合作，共同调查监狱背后的犯罪真相，并在各自身份暴露的危机中寻求生路。",
-        "rating": 8.5,
-        "voteCount": 2,
-        "popularity": 5.6552,
-        "releaseDate": "2026-09-23",
-        "posterPath": "/tJZPTF2kZSu1zMVlXGf9dUIh96Q.jpg",
-        "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 1096.62
+        "heat": 1455.18
       },
       {
         "id": 287994,
@@ -743,7 +713,37 @@
         "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
         "mediaType": "tv",
         "genreTitle": "犯罪,悬疑",
-        "heat": 999.06
+        "heat": 1342.34
+      },
+      {
+        "id": 286988,
+        "type": "tmdb",
+        "title": "飞到我心上",
+        "description": "阮思娴因航空公司取消飞行员培训计划而辞职学飞，三年后以优异成绩毕业并踏上机长之路。与此同时，傅明予面临公司改革的重重阻碍，两人在梦想与现实的碰撞中经历误会与挑战，逐渐走向彼此理解。\n\n本片根据翘摇小说《降落我心上》改编。",
+        "rating": 5.8,
+        "voteCount": 13,
+        "popularity": 5.0682,
+        "releaseDate": "2026-08-31",
+        "posterPath": "/vnaO6MJVrGUb0DBqFpUy3K1j0KC.jpg",
+        "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,喜剧",
+        "heat": 1225.34
+      },
+      {
+        "id": 335024,
+        "type": "tmdb",
+        "title": "黑岛监狱",
+        "description": "凌东国刑警廉明为调查边境人口失踪案，前往黑岛监狱卧底；南岭国退役特种兵文傍则因营救雅醇母女被迫入狱。两人在狱中从敌对到合作，共同调查监狱背后的犯罪真相，并在各自身份暴露的危机中寻求生路。",
+        "rating": 8.5,
+        "voteCount": 2,
+        "popularity": 5.6552,
+        "releaseDate": "2026-09-23",
+        "posterPath": "/tJZPTF2kZSu1zMVlXGf9dUIh96Q.jpg",
+        "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 1118.56
       }
     ]
   },
@@ -762,7 +762,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2823.74
+        "heat": 3189.45
       },
       {
         "id": 346330,
@@ -777,7 +777,7 @@
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2587.03
+        "heat": 2920.78
       },
       {
         "id": 338938,
@@ -792,7 +792,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2358.43
+        "heat": 2660.65
       },
       {
         "id": 257161,
@@ -807,7 +807,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2150.02
+        "heat": 2422.32
       },
       {
         "id": 301355,
@@ -822,7 +822,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1972.64
+        "heat": 2222.88
       },
       {
         "id": 309100,
@@ -837,7 +837,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1610.58
+        "heat": 1806.31
       },
       {
         "id": 239038,
@@ -852,7 +852,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1445.97
+        "heat": 1660.99
       },
       {
         "id": 309015,
@@ -867,7 +867,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1319.87
+        "heat": 1479.94
       }
     ],
     "youku": [
@@ -884,7 +884,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2721.71
+        "heat": 3066.97
       },
       {
         "id": 337555,
@@ -899,22 +899,7 @@
         "backdropPath": "/2aEVE1CH6TNdE5Om2xyhozvXCpK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,纪录片",
-        "heat": 1835.2
-      },
-      {
-        "id": 339557,
-        "type": "tmdb",
-        "title": "超正的我们",
-        "description": "一群自带锋芒、态度鲜明的新潮女孩正式集结，开启一场关于时尚与成长的生存实验。在这里，穿搭是她们的语言，风格是她们的立场。在一次次碰撞、试错与自我重塑中，她们不被定义，也不惧标签，最终成长为自带光芒、更有力量的新风格女孩！",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 0.3125,
-        "releaseDate": "2026-10-22",
-        "posterPath": "/f8XbZOPIpqBP1UG5VQed9cFTb5K.jpg",
-        "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀",
-        "heat": 1684.98
+        "heat": 2030.04
       },
       {
         "id": 306845,
@@ -929,7 +914,22 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1554.62
+        "heat": 1864.91
+      },
+      {
+        "id": 339557,
+        "type": "tmdb",
+        "title": "超正的我们",
+        "description": "一群自带锋芒、态度鲜明的新潮女孩正式集结，开启一场关于时尚与成长的生存实验。在这里，穿搭是她们的语言，风格是她们的立场。在一次次碰撞、试错与自我重塑中，她们不被定义，也不惧标签，最终成长为自带光芒、更有力量的新风格女孩！",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 0.3125,
+        "releaseDate": "2026-10-22",
+        "posterPath": "/f8XbZOPIpqBP1UG5VQed9cFTb5K.jpg",
+        "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀",
+        "heat": 1719.26
       },
       {
         "id": 100833,
@@ -944,7 +944,7 @@
         "backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1401.22
+        "heat": 1545.99
       },
       {
         "id": 341242,
@@ -959,7 +959,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1281.38
+        "heat": 1410.57
       },
       {
         "id": 342697,
@@ -974,7 +974,7 @@
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1155.24
+        "heat": 1272
       },
       {
         "id": 341991,
@@ -989,7 +989,7 @@
         "backdropPath": "/91TQOsIF532X571wr9WsnBFxYoX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1061.66
+        "heat": 1168.32
       }
     ],
     "iqiyi": [
@@ -1006,7 +1006,7 @@
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2803.82
+        "heat": 3166.14
       },
       {
         "id": 309100,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2222.17
+        "heat": 2492.67
       },
       {
         "id": 255818,
@@ -1036,22 +1036,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1527.78
-      },
-      {
-        "id": 329671,
-        "type": "tmdb",
-        "title": "杨澜访谈录",
-        "description": "阳光卫视制作的名牌访谈节目，由著名节目主持人杨澜于2001年创办并亲自主持，国内最早推出的高端访谈电视节目。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 0.651,
-        "releaseDate": "2005-07-23",
-        "posterPath": "/aXaZFNWPIz3903QVZuhlGHkWYiR.jpg",
-        "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
-        "mediaType": "tv",
-        "genreTitle": "脱口秀",
-        "heat": 1370.96
+        "heat": 1700.71
       },
       {
         "id": 299000,
@@ -1066,7 +1051,22 @@
         "backdropPath": "/7hfb8aTDgbkfkcPYrxTVWbLUNUX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1264.7
+        "heat": 1527.23
+      },
+      {
+        "id": 329671,
+        "type": "tmdb",
+        "title": "杨澜访谈录",
+        "description": "阳光卫视制作的名牌访谈节目，由著名节目主持人杨澜于2001年创办并亲自主持，国内最早推出的高端访谈电视节目。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 0.651,
+        "releaseDate": "2005-07-23",
+        "posterPath": "/aXaZFNWPIz3903QVZuhlGHkWYiR.jpg",
+        "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
+        "mediaType": "tv",
+        "genreTitle": "脱口秀",
+        "heat": 1404.43
       },
       {
         "id": 300268,
@@ -1081,22 +1081,22 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1157.1
+        "heat": 1282.11
       },
       {
-        "id": 341535,
+        "id": 87150,
         "type": "tmdb",
-        "title": "趁热打铁",
-        "description": "《趁热打铁》是爱奇艺推出的一档非遗体验类综艺节目，节目类型为非遗打铁X少年成长真人秀，聚焦山东章丘打铁非遗技艺的学习与传播。节目以纪实直播为载体，记录少年们挥锤锻打的过程。",
+        "title": "梦想改造家",
+        "description": "《梦想改造家》是东方卫视打造的一档大型装修真人秀节目。节目在全国范围内，遴选有居住困难的普通家庭，在限定费用中，通过设计师的匠心巧思，完成看似不可能完成的家装梦想。节目大胆突破了以色彩和软装为主的传统装修形式，革命性的聚焦在空间改变和功能实现上，狭小的空间，奇葩的房型，看似无法解决的居住困难，都由顶尖设计师在有限的资金，有限的空间里根据委托人的特殊需求进行彻底的改造，真正解决委托家庭的住房难题。它通过聚焦全国范围内不同地域特色的建筑物，不同类型和背景的家庭故事，揭示家给予人的意义，见证家装改造给予人的幸福。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 0.9335,
-        "releaseDate": "2026-11-11",
-        "posterPath": "/tRkf3CCDINww90kTUC8k234OuB5.jpg",
-        "backdropPath": "/5rVJvrYDFKNekafcbujAknOocsG.jpg",
+        "popularity": 6.0607,
+        "releaseDate": "2014-07-30",
+        "posterPath": "/rrg87cIKnTvy411Nx3MPjAb0hrD.jpg",
+        "backdropPath": "/efbnA9CJSx1Y5KCWrdest8oeqQZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1055.48
+        "heat": 1170.54
       }
     ],
     "tencent": [
@@ -1113,7 +1113,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2823.74
+        "heat": 3190.06
       },
       {
         "id": 257161,
@@ -1128,7 +1128,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 2525.45
+        "heat": 2845.84
       },
       {
         "id": 309015,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1973.66
+        "heat": 2213.43
       },
       {
         "id": 106621,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1527.56
+        "heat": 1707.69
       },
       {
         "id": 103147,
@@ -1173,7 +1173,7 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1279.1
+        "heat": 1417.86
       },
       {
         "id": 296202,
@@ -1188,7 +1188,7 @@
         "backdropPath": "/8KjVA97182D6RF1cDl6bE6o7zAz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1015.72
+        "heat": 1118.08
       }
     ],
     "mgtv": [
@@ -1205,7 +1205,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2770.42
+        "heat": 3125.84
       },
       {
         "id": 239038,
@@ -1220,7 +1220,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2343.55
+        "heat": 2692.51
       },
       {
         "id": 224755,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2010.6
+        "heat": 2248.95
       },
       {
         "id": 344323,
@@ -1244,13 +1244,13 @@
         "description": "湖南卫视、芒果TV联合推出的熟人社交轻喜剧旅综，由马思纯、李沁、张晚意三位「花少姐弟」限时组队出发，是国内首档「P人」旅行图鉴。节目延续花少自驾公路质感，没有固定行程，开启一场真正的随机旅行；途中以「游戏决定谁出钱」作为串接旅行的玩法，看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中完成一场说走就走的真实旅行。2026年12月4日起每周五22:00在湖南卫视播出。",
         "rating": 0,
         "voteCount": 0,
-        "popularity": 3.4186,
+        "popularity": 3.2632,
         "releaseDate": "2026-12-04",
         "posterPath": "/wDw3qkO0CEHWxaKmBLYathIKtsF.jpg",
         "backdropPath": "/rPqhgq9im3TjHR4ccwC9Ifg107D.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1798.17
+        "heat": 2003.13
       },
       {
         "id": 346346,
@@ -1265,7 +1265,7 @@
         "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1381.64
+        "heat": 1817.61
       },
       {
         "id": 342699,
@@ -1280,7 +1280,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1273.92
+        "heat": 1416.86
       },
       {
         "id": 342259,
@@ -1295,22 +1295,22 @@
         "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 1163.98
+        "heat": 1299.41
       },
       {
-        "id": 135286,
+        "id": 326406,
         "type": "tmdb",
-        "title": "好好生活",
-        "description": "　　吴忧领证当天因为车祸放了男友鸽子，男友分手出国，吴忧伤心寄情工作，却与“大魔王”何西亚擦出火花，两人斗智斗勇成为欢喜冤家，吴忧发现他竟然是自己遭遇车祸时的救命恩人，勇敢追爱。",
-        "rating": 6,
-        "voteCount": 3,
-        "popularity": 3.429,
-        "releaseDate": "2021-10-14",
-        "posterPath": "/n8iDqnNuUVSc4FUZsNDqyt2gsiJ.jpg",
-        "backdropPath": "/epWsNjvB0GJp2YxwA1uQ9PSVMPl.jpg",
+        "title": "快乐老家",
+        "description": "节目聚焦上世纪末的资深艺人老友团，以“旅居养老试验+跨世纪老友同行”为核心，真实记录老友同行的相处日常、性格碰撞与情感联结，挖掘旅居养老的全新可能性，打造兼具烟火气、治愈感与话题度的轻松慢旅居纪实体验，以岁月沉淀的真诚与松弛，呈现有笑、有泪、有温度的人间烟火。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 3.392,
+        "releaseDate": "2026-06-28",
+        "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
+        "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
         "mediaType": "tv",
-        "genreTitle": "剧情,喜剧",
-        "heat": 1072.32
+        "genreTitle": "真人秀",
+        "heat": 1190.89
       }
     ]
   }
