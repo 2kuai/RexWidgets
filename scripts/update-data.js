@@ -10,8 +10,8 @@
  *
  * 环境变量：
  *   TMDB_API_KEY    TMDB v3 API Key（api_key 查询参数鉴权），theater / cinema 都需要
- *   DOUBAN_API_KEY  豆瓣 API Key，仅 cinema 需要
- *   BASE_URL        豆瓣 API 地址，可选，默认 https://api.douban.com/v2/movie
+ *   （cinema 的豆瓣榜单走 frodo 接口 + 公开客户端常量签名，无需 DOUBAN_API_KEY；
+ *     老 api.douban.com 的公共 key 已于 2026-12-25 起被豆瓣整批回收）
  *   （maoyan 同样需要 TMDB_API_KEY，并需要 Playwright 的 Chromium：npx playwright install chromium）
  *
  * 通用策略（两个数据源一致）：
@@ -25,6 +25,7 @@
  */
 import axios from 'axios';
 import * as cheerio from 'cheerio';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,8 +35,14 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '..', 'data');
 
 const TMDB_API_KEY = process.env.TMDB_API_KEY;
-const DOUBAN_API_KEY = process.env.DOUBAN_API_KEY;
-const DOUBAN_BASE_URL = process.env.BASE_URL || 'https://api.douban.com/v2/movie';
+// 豆瓣 App frodo 接口的公开客户端常量（RSSHub / MoviePilot 等开源项目同款），
+// 请求需 HMAC-SHA1 签名：_sig = base64(HMAC_SHA1(secret, 'GET&' + quote(path) + '&' + ts))
+const FRODO_API_KEY = '0dad551ec0f84ed02907ff5c42e8ec70';
+const FRODO_API_SECRET = 'bf7dddc7c9cfe6f7';
+const FRODO_BASE_URL = 'https://frodo.douban.com';
+const FRODO_HEADERS = {
+  'User-Agent': 'api-client/1 com.douban.frodo/7.22.0.beta9(231) Android/23 product/Mate 40 vendor/HUAWEI model/Mate 40 brand/HUAWEI rom/android network/wifi platform/AndroidPad'
+};
 
 const TMDB_SEARCH_URL = 'https://api.themoviedb.org/3/search';
 const CONCURRENCY = 5;
@@ -294,43 +301,14 @@ async function updateTheater() {
 
 // 分类：豆瓣端点 -> 输出字段
 const MOVIE_CATEGORIES = [
-  { endpoint: 'in_theaters', key: 'now_playing', label: '正在热映', city: '杭州' },
-  { endpoint: 'coming_soon', key: 'coming_soon', label: '即将上映', city: '杭州' }
+  { endpoint: 'movie_showing', key: 'now_playing', label: '正在热映' },
+  { endpoint: 'movie_soon', key: 'coming_soon', label: '即将上映' }
 ];
 const CINEMA_DATA_FILE = path.join(DATA_DIR, 'cinema-movies.json');
-const DOUBAN_PAGE_SIZE = 100;
+const DOUBAN_PAGE_SIZE = 50; // frodo 单页上限 50
 
 // TMDB 严格匹配：只收标题严格一致的（title 全等或 original_title 全等），
 // TMDB 没封面时用豆瓣封面兜底；搜不到或不匹配就丢弃，不放宽。
-const doubanDetailCache = new Map();
-
-// 豆瓣详情：列表接口不带想看人数，匹配成功后按条目 id 多请求一次取 wish_count。
-// 失败返回空对象，wishCount 记 0，不拖垮条目。
-function fetchDoubanDetail(doubanId) {
-  if (!doubanId) return Promise.resolve({});
-  if (doubanDetailCache.has(doubanId)) return doubanDetailCache.get(doubanId);
-
-  const promise = (async () => {
-    try {
-      const res = await withRetry(`豆瓣详情「${doubanId}」`, () =>
-        axios.post(`${DOUBAN_BASE_URL}/subject/${doubanId}`, {
-          apikey: DOUBAN_API_KEY
-        }, {
-          headers: { 'User-Agent': 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X)' },
-          timeout: HTTP_TIMEOUT
-        })
-      );
-      return res.data || {};
-    } catch (error) {
-      console.warn(`豆瓣详情「${doubanId}」获取失败，按无详情处理：${error.message}`);
-      return {};
-    }
-  })();
-
-  doubanDetailCache.set(doubanId, promise);
-  return promise;
-}
-
 async function searchTmdbMovie(doubanItem) {
   const title = doubanItem.title;
   const originalTitle = doubanItem.original_title;
@@ -347,36 +325,40 @@ async function searchTmdbMovie(doubanItem) {
   const match = results.find(m => (m.title == title || m.original_title == originalTitle)) || null;
   if (!match) return null;
 
-  const detail = await fetchDoubanDetail(doubanItem.id);
-
   // 海报只用 TMDB 的：豆瓣图床（doubanio）有防盗链、无 Referer 请求被 418 拦截，
   // 客户端里根本显示不出来，宁可留空（可配合模块的「隐藏无封面资源」全局开关）
   return toMediaRecord(match, 'movie', MOVIE_GENRES, {
     releaseDate: match.release_date || doubanItem.year || '',
-    wishCount: typeof detail.wish_count === 'number' ? detail.wish_count : 0,
     posterPath: match.poster_path || '',
     backdropPath: match.backdrop_path || ''
   });
 }
 
-async function fetchDoubanSubjects(endpoint, city) {
+function frodoGet(pathname, params) {
+  const ts = String(Math.floor(Date.now() / 1000));
+  const sig = crypto.createHmac('sha1', FRODO_API_SECRET)
+    .update(`GET&${encodeURIComponent(pathname)}&${ts}`)
+    .digest('base64');
+  return axios.get(`${FRODO_BASE_URL}${pathname}`, {
+    params: { ...params, apikey: FRODO_API_KEY, _ts: ts, _sig: sig },
+    headers: FRODO_HEADERS,
+    timeout: HTTP_TIMEOUT
+  });
+}
+
+async function fetchDoubanSubjects(endpoint) {
   const allSubjects = [];
   let start = 0;
 
   while (true) {
     const res = await withRetry(`豆瓣 ${endpoint} [${start}]`, () =>
-      axios.post(`${DOUBAN_BASE_URL}/${endpoint}`, {
-        apikey: DOUBAN_API_KEY,
-        ...(city ? { city } : {}),
+      frodoGet(`/api/v2/subject_collection/${endpoint}/items`, {
         start,
         count: DOUBAN_PAGE_SIZE
-      }, {
-        headers: { 'User-Agent': 'Mozilla/5.0 (iPhone; CPU OS 17_0 like Mac OS X)' },
-        timeout: HTTP_TIMEOUT
       })
     );
 
-    const subjects = res.data?.subjects || [];
+    const subjects = res.data?.subject_collection_items || [];
     if (subjects.length === 0) break;
     allSubjects.push(...subjects);
 
@@ -398,7 +380,7 @@ async function fetchDoubanSubjects(endpoint, city) {
 
 async function buildMovieCategory(category) {
   console.log(`开始同步分类：${category.label}（${category.endpoint}）`);
-  const subjects = await fetchDoubanSubjects(category.endpoint, category.city);
+  const subjects = await fetchDoubanSubjects(category.endpoint);
   console.log(`${category.label}：种子 ${subjects.length} 条，开始匹配 TMDB`);
 
   let failed = 0;
@@ -426,8 +408,8 @@ async function buildMovieCategory(category) {
 }
 
 async function updateCinema() {
-  if (!TMDB_API_KEY || !DOUBAN_API_KEY) {
-    throw new Error('TMDB_API_KEY and DOUBAN_API_KEY environment variables are required.');
+  if (!TMDB_API_KEY) {
+    throw new Error('TMDB_API_KEY environment variable is required.');
   }
 
   const previous = readPrevious(CINEMA_DATA_FILE);
@@ -439,7 +421,7 @@ async function updateCinema() {
     try {
       const fresh = await buildMovieCategory(category);
       const prevList = Array.isArray(previous?.[category.key]) ? previous[category.key] : [];
-      // 零点豆瓣 in_theaters 按当日场次出数、条数会骤降（如 57→15），
+      // 零点豆瓣热映榜按当日场次出数、条数会骤降（如 57→15），
       // 新数据不足上一版一半视为异常：与上一版合并去重，避免榜单被掏空；
       // 中午数据正常后整表替换，不会残留旧片。
       if (prevList.length >= 20 && fresh.length < prevList.length / 2) {
@@ -464,8 +446,8 @@ async function updateCinema() {
     throw new Error('All movie categories failed to update.');
   }
 
-  // 零点过渡保护：上映日影片会先从 coming_soon 消失、又还没进
-  // in_theaters（如复仇者联盟5），两边都查不到。上一版待映里消失、
+  // 零点过渡保护：上映日影片会先从待映榜消失、又还没进
+  // 热映榜（如复仇者联盟5），两边都查不到。上一版待映里消失、
   // 且上映日在近两天到明天之间的，视为刚上映，补进正在热映最前面；
   // 中午数据正常后整表替换，不会残留。日期用上海时区，容忍 TMDB
   // 全球上映日与大陆上映日差一两天。
