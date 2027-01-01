@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T22:46:39.911+08:00",
+  "last_updated": "2027-01-01T23:46:45.589+08:00",
   "tv": {
     "all": [
       {
@@ -15,7 +15,7 @@
         "backdropPath": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
         "mediaType": "tv",
         "genreTitle": "科幻奇幻",
-        "heat": 9055.34
+        "heat": 9740.83
       },
       {
         "id": 286160,
@@ -30,7 +30,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 8102.23
+        "heat": 8713.19
       },
       {
         "id": 279405,
@@ -45,7 +45,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 7259.87
+        "heat": 7805.21
       },
       {
         "id": 294442,
@@ -60,7 +60,7 @@
         "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 6567.71
+        "heat": 7068.81
       },
       {
         "id": 284200,
@@ -75,7 +75,7 @@
         "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 6021.34
+        "heat": 6472.06
       },
       {
         "id": 294484,
@@ -90,22 +90,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 5519.59
-      },
-      {
-        "id": 297430,
-        "type": "tmdb",
-        "title": "紫色大丽花",
-        "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
-        "rating": 9.5,
-        "voteCount": 2,
-        "popularity": 37.7938,
-        "releaseDate": "2026-12-24",
-        "posterPath": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
-        "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 5073.89
+        "heat": 5941.09
       },
       {
         "id": 282894,
@@ -120,7 +105,22 @@
         "backdropPath": "/hYSTy2MTA8GpRUV8B1zz4Eb5VEQ.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4680.96
+        "heat": 5448.65
+      },
+      {
+        "id": 297430,
+        "type": "tmdb",
+        "title": "紫色大丽花",
+        "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
+        "rating": 9.5,
+        "voteCount": 2,
+        "popularity": 37.7938,
+        "releaseDate": "2026-12-24",
+        "posterPath": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+        "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 5020.07
       },
       {
         "id": 304083,
@@ -135,7 +135,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4194.69
+        "heat": 4506.04
       },
       {
         "id": 310818,
@@ -150,7 +150,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3828.33
+        "heat": 4115.56
       }
     ],
     "youku": [
@@ -167,7 +167,7 @@
         "backdropPath": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
         "mediaType": "tv",
         "genreTitle": "科幻奇幻",
-        "heat": 9056.48
+        "heat": 9740.83
       },
       {
         "id": 297430,
@@ -182,7 +182,7 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 7588.18
+        "heat": 8135.81
       },
       {
         "id": 254364,
@@ -197,7 +197,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 6233.02
+        "heat": 6683.06
       },
       {
         "id": 254480,
@@ -212,7 +212,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 5487.32
+        "heat": 5876.89
       },
       {
         "id": 279155,
@@ -227,7 +227,7 @@
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑,犯罪",
-        "heat": 4906.61
+        "heat": 5256.37
       },
       {
         "id": 300146,
@@ -242,7 +242,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4523.37
+        "heat": 4848.57
       },
       {
         "id": 346519,
@@ -257,7 +257,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 4061.6
+        "heat": 4354.01
       },
       {
         "id": 300451,
@@ -272,7 +272,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 3724.66
+        "heat": 3987.8
       },
       {
         "id": 261315,
@@ -287,7 +287,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3299.31
+        "heat": 3533.49
       },
       {
         "id": 299952,
@@ -302,7 +302,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2889.92
+        "heat": 3090.68
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 8528.64
+        "heat": 9168.15
       },
       {
         "id": 310818,
@@ -334,7 +334,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 7288.73
+        "heat": 7834.6
       },
       {
         "id": 347120,
@@ -349,22 +349,7 @@
         "backdropPath": "/tgCP5I9NVOPIS70Y1YMcM71QAEZ.jpg",
         "mediaType": "tv",
         "genreTitle": "科幻奇幻",
-        "heat": 6476.82
-      },
-      {
-        "id": 233970,
-        "type": "tmdb",
-        "title": "广州风云",
-        "description": "讲述了晚清时期一众粤商，在风云变幻的历史浪潮中的种种经历。意图在中西方文化的碰撞里，呈现民族精神的形与魂，在当下“文化出海”的浪潮中，弘扬我国的文化自信。",
-        "rating": 8.5,
-        "voteCount": 2,
-        "popularity": 16.3002,
-        "releaseDate": "2026-12-16",
-        "posterPath": "/wui5KRLYkY7vyfF0cvl1fCawoWd.jpg",
-        "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 5946.19
+        "heat": 6948.35
       },
       {
         "id": 203483,
@@ -379,7 +364,22 @@
         "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,动作冒险",
-        "heat": 5481.74
+        "heat": 6384.3
+      },
+      {
+        "id": 233970,
+        "type": "tmdb",
+        "title": "广州风云",
+        "description": "讲述了晚清时期一众粤商，在风云变幻的历史浪潮中的种种经历。意图在中西方文化的碰撞里，呈现民族精神的形与魂，在当下“文化出海”的浪潮中，弘扬我国的文化自信。",
+        "rating": 8.5,
+        "voteCount": 2,
+        "popularity": 16.3002,
+        "releaseDate": "2026-12-16",
+        "posterPath": "/wui5KRLYkY7vyfF0cvl1fCawoWd.jpg",
+        "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 5889.81
       },
       {
         "id": 297253,
@@ -394,7 +394,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 4938.43
+        "heat": 5296.77
       },
       {
         "id": 339341,
@@ -409,7 +409,7 @@
         "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 4498.15
+        "heat": 4822.03
       },
       {
         "id": 285625,
@@ -424,7 +424,7 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4084.29
+        "heat": 4385.51
       },
       {
         "id": 289080,
@@ -439,7 +439,7 @@
         "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3759.31
+        "heat": 4031.81
       }
     ],
     "tencent": [
@@ -456,7 +456,7 @@
         "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 8362.13
+        "heat": 8998.95
       },
       {
         "id": 284200,
@@ -471,7 +471,7 @@
         "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 7666.42
+        "heat": 8239.26
       },
       {
         "id": 294484,
@@ -486,7 +486,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 7027.59
+        "heat": 7563.3
       },
       {
         "id": 282894,
@@ -501,7 +501,7 @@
         "backdropPath": "/hYSTy2MTA8GpRUV8B1zz4Eb5VEQ.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 6459.26
+        "heat": 6936.4
       },
       {
         "id": 304083,
@@ -516,7 +516,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5788.26
+        "heat": 6217.12
       },
       {
         "id": 274660,
@@ -531,7 +531,7 @@
         "backdropPath": "/3XmiavEtaIyfYPDSEGBgy3ToXCV.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5147.66
+        "heat": 5524.84
       },
       {
         "id": 294498,
@@ -546,7 +546,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 4672.7
+        "heat": 5016.35
       },
       {
         "id": 286171,
@@ -561,7 +561,7 @@
         "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4231.21
+        "heat": 4541.64
       },
       {
         "id": 282326,
@@ -576,7 +576,7 @@
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 3588.39
+        "heat": 3852.44
       }
     ],
     "mgtv": [
@@ -593,7 +593,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 8782.28
+        "heat": 9443.34
       },
       {
         "id": 274660,
@@ -608,7 +608,7 @@
         "backdropPath": "/3XmiavEtaIyfYPDSEGBgy3ToXCV.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 7102.37
+        "heat": 7622.78
       },
       {
         "id": 346519,
@@ -623,7 +623,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 5603.91
+        "heat": 6007.35
       },
       {
         "id": 304452,
@@ -638,7 +638,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5055.67
+        "heat": 5418.76
       },
       {
         "id": 307853,
@@ -653,7 +653,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4657.41
+        "heat": 4991.72
       },
       {
         "id": 318349,
@@ -668,7 +668,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4295.12
+        "heat": 4603.35
       },
       {
         "id": 287994,
@@ -683,7 +683,7 @@
         "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
         "mediaType": "tv",
         "genreTitle": "犯罪,悬疑",
-        "heat": 3713.51
+        "heat": 4011.37
       },
       {
         "id": 286988,
@@ -698,7 +698,7 @@
         "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 3245.94
+        "heat": 3473.29
       },
       {
         "id": 331830,
@@ -713,7 +713,7 @@
         "backdropPath": "/qNxDl7QEzq5V0HfskA3xMzLbekg.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2839.92
+        "heat": 3036.55
       },
       {
         "id": 335024,
@@ -728,7 +728,7 @@
         "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2605.31
+        "heat": 2797.22
       }
     ]
   },
@@ -747,7 +747,7 @@
         "backdropPath": "/wGbeNbrvpzqnPF6QoWlHJALNipr.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 8986.13
+        "heat": 9665.72
       },
       {
         "id": 346330,
@@ -762,7 +762,7 @@
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 8278.32
+        "heat": 8904.26
       },
       {
         "id": 257161,
@@ -777,7 +777,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 7635.88
+        "heat": 8213.23
       },
       {
         "id": 231620,
@@ -792,37 +792,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6478.82
-      },
-      {
-        "id": 309100,
-        "type": "tmdb",
-        "title": "宇宙闪烁请注意",
-        "description": "黄晓明、黄子韬、刘耀文、邵子恒、王鹤棣、于洋「好友带你放肆玩」的“高能量熟人局”，一起发疯的爆笑旅行综艺！节目以明星好友结伴旅行为主线，用高能抽象游戏任务打造解压式快乐体验——和能让你笑到缺氧的人，去有趣的地方，做有意义的事！每期深入一个“活人朋友圈”的精神原乡，由该好友担任地陪，展开两天一夜的爆笑之旅。用最真实的互怼日常、最放飞的游戏挑战，让每个人都能在欢笑中找回痛快生活的能量，打造下一代全民追更的爆笑国民综艺！",
-        "rating": 8,
-        "voteCount": 3,
-        "popularity": 8.7143,
-        "releaseDate": "2025-12-27",
-        "posterPath": "/gpNhdNSr6wzPbAuw10bmyou4Pdt.jpg",
-        "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀",
-        "heat": 5482.49
-      },
-      {
-        "id": 239038,
-        "type": "tmdb",
-        "title": "爱的修学旅行",
-        "description": "邀请四组不同婚龄的夫妻和一组准夫妻代表，展开一场为期18天的家庭关系修学之旅，五组夫妻通过爱的联系修取学分，为亲密关系助力，修满即可毕业。",
-        "rating": 7,
-        "voteCount": 1,
-        "popularity": 11.4491,
-        "releaseDate": "2023-11-07",
-        "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
-        "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀",
-        "heat": 5051.11
+        "heat": 6966.7
       },
       {
         "id": 338938,
@@ -837,22 +807,37 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4633.52
+        "heat": 5942.45
       },
       {
-        "id": 346451,
+        "id": 309100,
         "type": "tmdb",
-        "title": "今天好好吃",
-        "description": "《今天好好吃》是腾讯视频推出的一档美食综艺节目。由《一饭封神》人气厨师黎子安带领一群“饭搭子”们，前往四个宝藏美食之乡，深入探索不同宝藏市井美食和宝藏食材，并用亲手收集到的食材和食谱，自给自足制作出兼具创意和接地气的“满足一餐”，在热腾腾的锅气与实实在在的咀嚼中，找回好好吃饭的生活松弛感。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 3.5254,
-        "releaseDate": "2026-12-30",
-        "posterPath": "/lglGawnWs6aekstoUhSo6IRem4r.jpg",
-        "backdropPath": "/1CwJowMnb5oGeA6dFvN9hdYZysg.jpg",
+        "title": "宇宙闪烁请注意",
+        "description": "黄晓明、黄子韬、刘耀文、邵子恒、王鹤棣、于洋「好友带你放肆玩」的“高能量熟人局”，一起发疯的爆笑旅行综艺！节目以明星好友结伴旅行为主线，用高能抽象游戏任务打造解压式快乐体验——和能让你笑到缺氧的人，去有趣的地方，做有意义的事！每期深入一个“活人朋友圈”的精神原乡，由该好友担任地陪，展开两天一夜的爆笑之旅。用最真实的互怼日常、最放飞的游戏挑战，让每个人都能在欢笑中找回痛快生活的能量，打造下一代全民追更的爆笑国民综艺！",
+        "rating": 8,
+        "voteCount": 3,
+        "popularity": 8.7143,
+        "releaseDate": "2025-12-27",
+        "posterPath": "/gpNhdNSr6wzPbAuw10bmyou4Pdt.jpg",
+        "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4261.83
+        "heat": 5445.7
+      },
+      {
+        "id": 239038,
+        "type": "tmdb",
+        "title": "爱的修学旅行",
+        "description": "邀请四组不同婚龄的夫妻和一组准夫妻代表，展开一场为期18天的家庭关系修学之旅，五组夫妻通过爱的联系修取学分，为亲密关系助力，修满即可毕业。",
+        "rating": 7,
+        "voteCount": 1,
+        "popularity": 11.4491,
+        "releaseDate": "2023-11-07",
+        "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
+        "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀",
+        "heat": 4988.39
       },
       {
         "id": 88580,
@@ -867,7 +852,22 @@
         "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3917.72
+        "heat": 4602.28
+      },
+      {
+        "id": 346451,
+        "type": "tmdb",
+        "title": "今天好好吃",
+        "description": "《今天好好吃》是腾讯视频推出的一档美食综艺节目。由《一饭封神》人气厨师黎子安带领一群“饭搭子”们，前往四个宝藏美食之乡，深入探索不同宝藏市井美食和宝藏食材，并用亲手收集到的食材和食谱，自给自足制作出兼具创意和接地气的“满足一餐”，在热腾腾的锅气与实实在在的咀嚼中，找回好好吃饭的生活松弛感。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 3.5254,
+        "releaseDate": "2026-12-30",
+        "posterPath": "/lglGawnWs6aekstoUhSo6IRem4r.jpg",
+        "backdropPath": "/1CwJowMnb5oGeA6dFvN9hdYZysg.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀",
+        "heat": 4228.45
       }
     ],
     "youku": [
@@ -884,7 +884,7 @@
         "backdropPath": "/wGbeNbrvpzqnPF6QoWlHJALNipr.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 8986.26
+        "heat": 9665.72
       },
       {
         "id": 88580,
@@ -899,7 +899,7 @@
         "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 7458.18
+        "heat": 8083.75
       },
       {
         "id": 301355,
@@ -914,7 +914,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6505.55
+        "heat": 6971.64
       },
       {
         "id": 306845,
@@ -929,7 +929,7 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4048.91
+        "heat": 4336.83
       },
       {
         "id": 342697,
@@ -944,7 +944,7 @@
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3406.87
+        "heat": 3644.45
       },
       {
         "id": 100833,
@@ -959,7 +959,7 @@
         "backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3140.15
+        "heat": 3354.75
       },
       {
         "id": 339557,
@@ -974,7 +974,7 @@
         "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2875.28
+        "heat": 3075.31
       },
       {
         "id": 341991,
@@ -989,7 +989,7 @@
         "backdropPath": "/91TQOsIF532X571wr9WsnBFxYoX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2642.85
+        "heat": 2826.5
       }
     ],
     "iqiyi": [
@@ -1006,7 +1006,7 @@
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 8972.16
+        "heat": 9650.42
       },
       {
         "id": 309100,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 7564.47
+        "heat": 8143.22
       },
       {
         "id": 300268,
@@ -1036,7 +1036,7 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4481.71
+        "heat": 4822.57
       },
       {
         "id": 255818,
@@ -1051,7 +1051,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4087
+        "heat": 4383.7
       },
       {
         "id": 341535,
@@ -1066,7 +1066,7 @@
         "backdropPath": "/5rVJvrYDFKNekafcbujAknOocsG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3352.57
+        "heat": 3574.62
       },
       {
         "id": 329671,
@@ -1081,7 +1081,7 @@
         "backdropPath": "/j3BbA5ruFDZsPOadhsKFfcxtR0I.jpg",
         "mediaType": "tv",
         "genreTitle": "脱口秀",
-        "heat": 3059.7
+        "heat": 3273.99
       }
     ],
     "tencent": [
@@ -1098,7 +1098,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 8969.39
+        "heat": 9647.41
       },
       {
         "id": 231620,
@@ -1113,7 +1113,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 8247.98
+        "heat": 8868.96
       },
       {
         "id": 346451,
@@ -1128,7 +1128,7 @@
         "backdropPath": "/1CwJowMnb5oGeA6dFvN9hdYZysg.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6907.06
+        "heat": 7427.13
       },
       {
         "id": 347124,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/rZcvOvWc0HQvGDWRFvqPqxh916J.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6323.26
+        "heat": 6806.53
       },
       {
         "id": 309015,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5094.55
+        "heat": 5483.68
       },
       {
         "id": 106621,
@@ -1173,7 +1173,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3795.49
+        "heat": 4079.77
       },
       {
         "id": 103147,
@@ -1188,25 +1188,10 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2610.6
+        "heat": 2816.08
       }
     ],
     "mgtv": [
-      {
-        "id": 239038,
-        "type": "tmdb",
-        "title": "爱的修学旅行",
-        "description": "邀请四组不同婚龄的夫妻和一组准夫妻代表，展开一场为期18天的家庭关系修学之旅，五组夫妻通过爱的联系修取学分，为亲密关系助力，修满即可毕业。",
-        "rating": 7,
-        "voteCount": 1,
-        "popularity": 11.4491,
-        "releaseDate": "2023-11-07",
-        "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
-        "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀",
-        "heat": 7553.29
-      },
       {
         "id": 338938,
         "type": "tmdb",
@@ -1220,7 +1205,22 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6928.84
+        "heat": 8198.98
+      },
+      {
+        "id": 239038,
+        "type": "tmdb",
+        "title": "爱的修学旅行",
+        "description": "邀请四组不同婚龄的夫妻和一组准夫妻代表，展开一场为期18天的家庭关系修学之旅，五组夫妻通过爱的联系修取学分，为亲密关系助力，修满即可毕业。",
+        "rating": 7,
+        "voteCount": 1,
+        "popularity": 11.4491,
+        "releaseDate": "2023-11-07",
+        "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
+        "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀",
+        "heat": 7459.38
       },
       {
         "id": 224755,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5834.84
+        "heat": 6267.7
       },
       {
         "id": 344323,
@@ -1250,7 +1250,7 @@
         "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4884.08
+        "heat": 5537.32
       },
       {
         "id": 326406,
@@ -1265,7 +1265,7 @@
         "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4459.05
+        "heat": 4777.29
       },
       {
         "id": 342259,
@@ -1280,7 +1280,7 @@
         "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4103.48
+        "heat": 4401.2
       },
       {
         "id": 347362,
@@ -1295,7 +1295,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3735.16
+        "heat": 4004.1
       },
       {
         "id": 347388,
@@ -1310,7 +1310,7 @@
         "backdropPath": "",
         "mediaType": "tv",
         "genreTitle": "真人秀,脱口秀",
-        "heat": 3446.35
+        "heat": 3694.5
       }
     ]
   }
