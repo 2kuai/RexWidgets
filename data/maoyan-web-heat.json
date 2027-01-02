@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T17:46:38.968+08:00",
+  "last_updated": "2027-01-02T18:46:44.823+08:00",
   "tv": {
     "all": [
       {
@@ -15,7 +15,7 @@
         "backdropPath": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
         "mediaType": "tv",
         "genreTitle": "科幻奇幻",
-        "heat": 6795.65
+        "heat": 7184.41
       },
       {
         "id": 286160,
@@ -30,7 +30,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 6251.1
+        "heat": 6596.67
       },
       {
         "id": 294442,
@@ -45,7 +45,7 @@
         "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5462.28
+        "heat": 5786.18
       },
       {
         "id": 284200,
@@ -60,7 +60,7 @@
         "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5039.11
+        "heat": 5316.68
       },
       {
         "id": 279405,
@@ -75,7 +75,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 4641.24
+        "heat": 4896.75
       },
       {
         "id": 294484,
@@ -90,7 +90,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 4135.88
+        "heat": 4377.29
       },
       {
         "id": 282894,
@@ -105,7 +105,7 @@
         "backdropPath": "/hYSTy2MTA8GpRUV8B1zz4Eb5VEQ.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3769.58
+        "heat": 3975.95
       },
       {
         "id": 304083,
@@ -120,22 +120,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3443.91
-      },
-      {
-        "id": 297430,
-        "type": "tmdb",
-        "title": "紫色大丽花",
-        "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
-        "rating": 9.5,
-        "voteCount": 2,
-        "popularity": 35.7475,
-        "releaseDate": "2026-12-24",
-        "posterPath": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
-        "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情",
-        "heat": 3159.21
+        "heat": 3621.83
       },
       {
         "id": 310818,
@@ -150,7 +135,22 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2908.08
+        "heat": 3322.39
+      },
+      {
+        "id": 297430,
+        "type": "tmdb",
+        "title": "紫色大丽花",
+        "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
+        "rating": 9.5,
+        "voteCount": 2,
+        "popularity": 35.7475,
+        "releaseDate": "2026-12-24",
+        "posterPath": "/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
+        "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情",
+        "heat": 3064.86
       }
     ],
     "youku": [
@@ -167,7 +167,7 @@
         "backdropPath": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
         "mediaType": "tv",
         "genreTitle": "科幻奇幻",
-        "heat": 6795.65
+        "heat": 7184.41
       },
       {
         "id": 297430,
@@ -182,7 +182,7 @@
         "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5549.04
+        "heat": 5834.42
       },
       {
         "id": 254364,
@@ -197,7 +197,7 @@
         "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 4639.5
+        "heat": 4880.2
       },
       {
         "id": 254480,
@@ -212,7 +212,7 @@
         "backdropPath": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 4111.76
+        "heat": 4323.85
       },
       {
         "id": 300146,
@@ -227,7 +227,7 @@
         "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3721.08
+        "heat": 3915.06
       },
       {
         "id": 279155,
@@ -242,7 +242,7 @@
         "backdropPath": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑,犯罪",
-        "heat": 3419.31
+        "heat": 3595.14
       },
       {
         "id": 346519,
@@ -257,7 +257,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 3078.27
+        "heat": 3233.78
       },
       {
         "id": 300451,
@@ -272,7 +272,7 @@
         "backdropPath": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑,剧情",
-        "heat": 2773.23
+        "heat": 2906.5
       },
       {
         "id": 261315,
@@ -287,7 +287,7 @@
         "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2520.74
+        "heat": 2651.02
       },
       {
         "id": 299952,
@@ -302,7 +302,7 @@
         "backdropPath": "/oUFUvEMCBP80e4eYsfVfxC8n7ih.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2191.4
+        "heat": 2301.18
       }
     ],
     "iqiyi": [
@@ -319,7 +319,7 @@
         "backdropPath": "/oZhY9CSogvkBTeSixwOALOxYTSL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,悬疑",
-        "heat": 6404.24
+        "heat": 6756.19
       },
       {
         "id": 310818,
@@ -334,37 +334,7 @@
         "backdropPath": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 5536.46
-      },
-      {
-        "id": 203483,
-        "type": "tmdb",
-        "title": "两京十五日",
-        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
-        "rating": 6.9,
-        "voteCount": 14,
-        "popularity": 13.1186,
-        "releaseDate": "2026-11-20",
-        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-        "mediaType": "tv",
-        "genreTitle": "剧情,动作冒险",
-        "heat": 4905.68
-      },
-      {
-        "id": 347120,
-        "type": "tmdb",
-        "title": "不羡鸳鸯只羡仙",
-        "description": "末日之战中，陆阳与上古魔头黄豆豆决战后被杀，却发现时光回溯回到他参加仙考的那一年。他凭借残缺记忆，本想避开仙考来改变悲剧命运，却意外召唤出上古魔头黄豆豆，被迫与其共生，二人从此命运相连。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 4.2511,
-        "releaseDate": "2026-12-30",
-        "posterPath": "/f5obrnUuZWmvrOJ8YACB3WIjUfQ.jpg",
-        "backdropPath": "/tgCP5I9NVOPIS70Y1YMcM71QAEZ.jpg",
-        "mediaType": "tv",
-        "genreTitle": "科幻奇幻",
-        "heat": 4519.26
+        "heat": 5835.66
       },
       {
         "id": 233970,
@@ -379,7 +349,37 @@
         "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4124.77
+        "heat": 5306.5
+      },
+      {
+        "id": 203483,
+        "type": "tmdb",
+        "title": "两京十五日",
+        "description": "该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。",
+        "rating": 6.9,
+        "voteCount": 14,
+        "popularity": 13.1186,
+        "releaseDate": "2026-11-20",
+        "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+        "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+        "mediaType": "tv",
+        "genreTitle": "剧情,动作冒险",
+        "heat": 4769.93
+      },
+      {
+        "id": 347120,
+        "type": "tmdb",
+        "title": "不羡鸳鸯只羡仙",
+        "description": "末日之战中，陆阳与上古魔头黄豆豆决战后被杀，却发现时光回溯回到他参加仙考的那一年。他凭借残缺记忆，本想避开仙考来改变悲剧命运，却意外召唤出上古魔头黄豆豆，被迫与其共生，二人从此命运相连。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 4.2511,
+        "releaseDate": "2026-12-30",
+        "posterPath": "/f5obrnUuZWmvrOJ8YACB3WIjUfQ.jpg",
+        "backdropPath": "/tgCP5I9NVOPIS70Y1YMcM71QAEZ.jpg",
+        "mediaType": "tv",
+        "genreTitle": "科幻奇幻",
+        "heat": 4398.09
       },
       {
         "id": 297253,
@@ -394,22 +394,7 @@
         "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
         "mediaType": "tv",
         "genreTitle": "战争政治",
-        "heat": 3672.6
-      },
-      {
-        "id": 339341,
-        "type": "tmdb",
-        "title": "风生水起",
-        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
-        "rating": 9,
-        "voteCount": 1,
-        "popularity": 5.5995,
-        "releaseDate": "2026-11-27",
-        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
-        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
-        "mediaType": "tv",
-        "genreTitle": "悬疑",
-        "heat": 3377.5
+        "heat": 3877
       },
       {
         "id": 285625,
@@ -424,7 +409,22 @@
         "backdropPath": "/nhQKKALP3SOi1Ft5MZU6KU05VcY.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3115.17
+        "heat": 3556.64
+      },
+      {
+        "id": 339341,
+        "type": "tmdb",
+        "title": "风生水起",
+        "description": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
+        "rating": 9,
+        "voteCount": 1,
+        "popularity": 5.5995,
+        "releaseDate": "2026-11-27",
+        "posterPath": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
+        "backdropPath": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
+        "mediaType": "tv",
+        "genreTitle": "悬疑",
+        "heat": 3272.42
       },
       {
         "id": 289080,
@@ -439,7 +439,7 @@
         "backdropPath": "/mj31Fi0rza3NfKhVRfBJDwRJy1w.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2837.8
+        "heat": 2996.87
       }
     ],
     "tencent": [
@@ -456,7 +456,7 @@
         "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 6416.73
+        "heat": 6796.56
       },
       {
         "id": 284200,
@@ -471,7 +471,7 @@
         "backdropPath": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5919.58
+        "heat": 6245.07
       },
       {
         "id": 294484,
@@ -486,7 +486,7 @@
         "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
         "mediaType": "tv",
         "genreTitle": "悬疑",
-        "heat": 5265.67
+        "heat": 5572.51
       },
       {
         "id": 282894,
@@ -501,7 +501,7 @@
         "backdropPath": "/hYSTy2MTA8GpRUV8B1zz4Eb5VEQ.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4799.28
+        "heat": 5061.58
       },
       {
         "id": 304083,
@@ -516,7 +516,7 @@
         "backdropPath": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 4384.66
+        "heat": 4610.77
       },
       {
         "id": 274660,
@@ -531,7 +531,7 @@
         "backdropPath": "/3XmiavEtaIyfYPDSEGBgy3ToXCV.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 3894.4
+        "heat": 4088.71
       },
       {
         "id": 294498,
@@ -546,7 +546,7 @@
         "backdropPath": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 3544.06
+        "heat": 3729.04
       },
       {
         "id": 286171,
@@ -561,7 +561,7 @@
         "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3217.9
+        "heat": 3386.31
       },
       {
         "id": 282326,
@@ -576,7 +576,7 @@
         "backdropPath": "/mZSewqVlY4F2F2Axm7hiG6KBOBp.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 2725.18
+        "heat": 2863.15
       }
     ],
     "mgtv": [
@@ -593,7 +593,7 @@
         "backdropPath": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,家庭",
-        "heat": 6775.55
+        "heat": 7149.46
       },
       {
         "id": 274660,
@@ -608,7 +608,7 @@
         "backdropPath": "/3XmiavEtaIyfYPDSEGBgy3ToXCV.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,科幻奇幻",
-        "heat": 5373.22
+        "heat": 5641.32
       },
       {
         "id": 346519,
@@ -623,7 +623,7 @@
         "backdropPath": "/qW8BMsjTdF8dw0rmUpxEKbqeQ7d.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,爱情",
-        "heat": 4247.56
+        "heat": 4461.74
       },
       {
         "id": 304452,
@@ -638,7 +638,7 @@
         "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3866.89
+        "heat": 4067.74
       },
       {
         "id": 307853,
@@ -653,7 +653,7 @@
         "backdropPath": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 3562.22
+        "heat": 3746.84
       },
       {
         "id": 287994,
@@ -668,7 +668,7 @@
         "backdropPath": "/8GW3Gw2QNluHkZs65JQZbWExmgJ.jpg",
         "mediaType": "tv",
         "genreTitle": "犯罪,悬疑",
-        "heat": 3050.29
+        "heat": 3202.58
       },
       {
         "id": 318349,
@@ -683,7 +683,7 @@
         "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2723.21
+        "heat": 2853.97
       },
       {
         "id": 286988,
@@ -698,7 +698,7 @@
         "backdropPath": "/aYtWVJ5mUkPRFghrCHbc3I2v4WE.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 2494.05
+        "heat": 2619.44
       },
       {
         "id": 331830,
@@ -713,22 +713,22 @@
         "backdropPath": "/qNxDl7QEzq5V0HfskA3xMzLbekg.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 2189.17
+        "heat": 2297.6
       },
       {
-        "id": 335739,
+        "id": 335024,
         "type": "tmdb",
-        "title": "你好，我是警察",
-        "description": "聚焦平安派出所一对搭档：新警徐小伦与迟迟未能转正的辅警谭大文。二人性格反差，携手处理各类基层纠纷案件。从一心想破大案，慢慢读懂基层烟火，在得失间成长，领悟“世上无小案，事事总关情”的真谛。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 0.8169,
-        "releaseDate": "2026-12-03",
-        "posterPath": "/1OS0ZOJmjuteaJHLDD0TdYPHvl2.jpg",
-        "backdropPath": "/12BF9z7CRTtA2GDNoPt2tuXti7j.jpg",
+        "title": "黑岛监狱",
+        "description": "凌东国刑警廉明为调查边境人口失踪案，前往黑岛监狱卧底；南岭国退役特种兵文傍则因营救雅醇母女被迫入狱。两人在狱中从敌对到合作，共同调查监狱背后的犯罪真相，并在各自身份暴露的危机中寻求生路。",
+        "rating": 8.5,
+        "voteCount": 2,
+        "popularity": 4.7455,
+        "releaseDate": "2026-09-23",
+        "posterPath": "/tJZPTF2kZSu1zMVlXGf9dUIh96Q.jpg",
+        "backdropPath": "/5C7EmWyoEmsnYmUHqaa5TrHaz6B.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情",
-        "heat": 1998.54
+        "heat": 2104.88
       }
     ]
   },
@@ -747,22 +747,7 @@
         "backdropPath": "/wGbeNbrvpzqnPF6QoWlHJALNipr.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6755.23
-      },
-      {
-        "id": 346330,
-        "type": "tmdb",
-        "title": "一年一度笑声大会",
-        "description": "一年一度笑声大会是由爱奇艺与开心麻花联合出品的原创喜剧真人秀，陈歆宇执导。节目采用“真人纪实+8分钟喜剧舞台公演”双线结构，由董璇、蒋诗萌、林依晨、谢楠、袁咏仪五位女性队长各自组建战队，与28组喜剧演员围绕职场、家庭、青春、市井等现实题材创作作品；沈腾、马丽、常远、刘震云以“砸挂团”身份坐镇观演、即兴抛梗点评。节目不设淘汰与投票，以现场笑声及AI笑容捕捉作为评选参考，作品涵盖相声、小品、漫才、素描喜剧等门类。先导片于2026年12月24日上线，正片自2026年12月25日起每周五12:00在爱奇艺独播。",
-        "rating": 0,
-        "voteCount": 0,
-        "popularity": 10.436,
-        "releaseDate": "2026-12-25",
-        "posterPath": "/eCcdTJlf3mEi52FSXv3oM7xvHOd.jpg",
-        "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
-        "mediaType": "tv",
-        "genreTitle": "真人秀,喜剧",
-        "heat": 6232.79
+        "heat": 7130.3
       },
       {
         "id": 257161,
@@ -777,7 +762,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 5749.18
+        "heat": 6576.88
       },
       {
         "id": 344323,
@@ -792,7 +777,22 @@
         "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5303.87
+        "heat": 6067.46
+      },
+      {
+        "id": 346330,
+        "type": "tmdb",
+        "title": "一年一度笑声大会",
+        "description": "一年一度笑声大会是由爱奇艺与开心麻花联合出品的原创喜剧真人秀，陈歆宇执导。节目采用“真人纪实+8分钟喜剧舞台公演”双线结构，由董璇、蒋诗萌、林依晨、谢楠、袁咏仪五位女性队长各自组建战队，与28组喜剧演员围绕职场、家庭、青春、市井等现实题材创作作品；沈腾、马丽、常远、刘震云以“砸挂团”身份坐镇观演、即兴抛梗点评。节目不设淘汰与投票，以现场笑声及AI笑容捕捉作为评选参考，作品涵盖相声、小品、漫才、素描喜剧等门类。先导片于2026年12月24日上线，正片自2026年12月25日起每周五12:00在爱奇艺独播。",
+        "rating": 0,
+        "voteCount": 0,
+        "popularity": 10.436,
+        "releaseDate": "2026-12-25",
+        "posterPath": "/eCcdTJlf3mEi52FSXv3oM7xvHOd.jpg",
+        "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
+        "mediaType": "tv",
+        "genreTitle": "真人秀,喜剧",
+        "heat": 5587.02
       },
       {
         "id": 309100,
@@ -807,7 +807,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4872.23
+        "heat": 5149.74
       },
       {
         "id": 231620,
@@ -822,7 +822,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 4492.54
+        "heat": 4744.86
       },
       {
         "id": 88580,
@@ -837,7 +837,7 @@
         "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4070.63
+        "heat": 4310.93
       },
       {
         "id": 135286,
@@ -852,7 +852,7 @@
         "backdropPath": "/epWsNjvB0GJp2YxwA1uQ9PSVMPl.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 3048.18
+        "heat": 3545.18
       }
     ],
     "youku": [
@@ -869,7 +869,7 @@
         "backdropPath": "/wGbeNbrvpzqnPF6QoWlHJALNipr.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6755.23
+        "heat": 7130.96
       },
       {
         "id": 88580,
@@ -884,7 +884,7 @@
         "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6087.01
+        "heat": 6446.94
       },
       {
         "id": 301355,
@@ -899,7 +899,7 @@
         "backdropPath": "/94U8sYU6ZLqlo4LWH7aE1JbwKVM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4406.27
+        "heat": 4634.84
       },
       {
         "id": 306845,
@@ -914,7 +914,7 @@
         "backdropPath": "/806WYIoWw8FEdsqJN1fb0d1BrPo.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3101.62
+        "heat": 3260.76
       },
       {
         "id": 342697,
@@ -929,7 +929,7 @@
         "backdropPath": "/rJ1LqeiZ82eMwsroRZizHPP9ZDz.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2630.19
+        "heat": 2760.63
       },
       {
         "id": 100833,
@@ -944,7 +944,7 @@
         "backdropPath": "/tDo8TmCGZv8xlvuej628rJptouM.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2405.19
+        "heat": 2524.27
       },
       {
         "id": 339557,
@@ -959,7 +959,7 @@
         "backdropPath": "/h0nNDO61q3lG2L7xzsqKZMXDyRs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2207.49
+        "heat": 2315.25
       }
     ],
     "iqiyi": [
@@ -976,7 +976,7 @@
         "backdropPath": "/3fKwKehBM3ZoB2PLQVHN1fJFnKO.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6755.23
+        "heat": 7113.17
       },
       {
         "id": 309100,
@@ -991,7 +991,7 @@
         "backdropPath": "/ynJTZETBCHeJ1iaElvq1wRd2G2a.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6202.72
+        "heat": 6556.46
       },
       {
         "id": 88580,
@@ -1006,7 +1006,7 @@
         "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5616.52
+        "heat": 5948.47
       },
       {
         "id": 300268,
@@ -1021,7 +1021,7 @@
         "backdropPath": "/wy09JpYFRNwz1C6IuoqcuX9o6xn.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3241.63
+        "heat": 3414.62
       },
       {
         "id": 255818,
@@ -1036,7 +1036,7 @@
         "backdropPath": "/ueh2qPd9kO2ebTWuZJVS3QjAQ1U.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2890.51
+        "heat": 3040.05
       },
       {
         "id": 341535,
@@ -1051,7 +1051,7 @@
         "backdropPath": "/5rVJvrYDFKNekafcbujAknOocsG.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2314.86
+        "heat": 2430.33
       }
     ],
     "tencent": [
@@ -1068,7 +1068,7 @@
         "backdropPath": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6753.23
+        "heat": 7128.67
       },
       {
         "id": 231620,
@@ -1083,7 +1083,7 @@
         "backdropPath": "/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,喜剧",
-        "heat": 6198.63
+        "heat": 6547.25
       },
       {
         "id": 346451,
@@ -1098,7 +1098,7 @@
         "backdropPath": "/1CwJowMnb5oGeA6dFvN9hdYZysg.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 5161.77
+        "heat": 5440.32
       },
       {
         "id": 347124,
@@ -1113,7 +1113,7 @@
         "backdropPath": "/rZcvOvWc0HQvGDWRFvqPqxh916J.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4719.5
+        "heat": 4583.67
       },
       {
         "id": 309015,
@@ -1128,7 +1128,7 @@
         "backdropPath": "/HgzdLlH4HAZ41OBwPENsy62F0O.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3866.33
+        "heat": 4077.76
       },
       {
         "id": 106621,
@@ -1143,7 +1143,7 @@
         "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2905.44
+        "heat": 3070.23
       },
       {
         "id": 103147,
@@ -1158,7 +1158,7 @@
         "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2028.37
+        "heat": 2130.03
       }
     ],
     "mgtv": [
@@ -1175,7 +1175,7 @@
         "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 6752.23
+        "heat": 7127.6
       },
       {
         "id": 135286,
@@ -1190,7 +1190,7 @@
         "backdropPath": "/epWsNjvB0GJp2YxwA1uQ9PSVMPl.jpg",
         "mediaType": "tv",
         "genreTitle": "剧情,喜剧",
-        "heat": 5354.17
+        "heat": 5746.21
       },
       {
         "id": 338938,
@@ -1205,7 +1205,7 @@
         "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4506
+        "heat": 4707.43
       },
       {
         "id": 239038,
@@ -1220,7 +1220,7 @@
         "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 4007.26
+        "heat": 4219.75
       },
       {
         "id": 224755,
@@ -1235,7 +1235,7 @@
         "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3631.96
+        "heat": 3831.78
       },
       {
         "id": 154770,
@@ -1250,7 +1250,7 @@
         "backdropPath": "/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 3342.44
+        "heat": 3505.38
       },
       {
         "id": 326406,
@@ -1265,7 +1265,7 @@
         "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2988.88
+        "heat": 3146.81
       },
       {
         "id": 342259,
@@ -1280,7 +1280,7 @@
         "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀",
-        "heat": 2736.79
+        "heat": 2886.88
       },
       {
         "id": 114473,
@@ -1295,7 +1295,7 @@
         "backdropPath": "/hHTfyEC8WWB8XZUkqFNidYDL8MP.jpg",
         "mediaType": "tv",
         "genreTitle": "真人秀,悬疑",
-        "heat": 2509.09
+        "heat": 2645.55
       }
     ]
   }
